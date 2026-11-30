@@ -4,4 +4,4 @@ Flux RSS du podcast : https://inukshukkanata-collab.github.io/coffre-fort-podcas
 
 - `episodes/` : les MP3
 - `scripts/` : les textes des épisodes
-- `outils/` : génération audio (Piper) et du flux
+- `outils/` : génération audio (Supertonic 3, repli Piper) et du flux
