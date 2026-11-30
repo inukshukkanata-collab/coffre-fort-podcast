@@ -3,7 +3,7 @@
 <channel><title>Coffre-Fort</title><link>https://inukshukkanata-collab.github.io/coffre-fort-podcast/</link><language>fr-ca</language>
 <atom:link href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.</description>
-<itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover.jpg"/><itunes:block>Yes</itunes:block>
+<itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
 <item><title>Épisode 1 : Vision, principes et carte du territoire</title><description>Pourquoi une application de patrimoine où aucune donnée ne quitte le Mac, les sept principes de sécurité, ce qu&#x27;on retient de Finary, Kubera, getquin, Sharesight, Portfolio Performance, Ghostfolio, Banktivity, Wealthica, ProjectionLab, Pralana, Sure et Wealthfolio, le moteur de recommandation en deux couches et le plan de la série.</description>
 <enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-001.mp3" length="10711567" type="audio/mpeg"/>

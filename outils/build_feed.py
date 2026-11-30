@@ -19,7 +19,7 @@ feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 <channel><title>Coffre-Fort</title><link>{base}/</link><language>fr-ca</language>
 <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.</description>
-<itunes:author>Coffre-Fort</itunes:author><itunes:image href="{base}/cover.jpg"/><itunes:block>Yes</itunes:block>
+<itunes:author>Coffre-Fort</itunes:author><itunes:image href="{base}/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
 {chr(10).join(items)}
 </channel></rss>'''
