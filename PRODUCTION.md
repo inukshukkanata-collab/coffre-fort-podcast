@@ -1,0 +1,43 @@
+# Guide de production d'un épisode de Coffre-Fort
+
+Exécuté chaque jour à 17 h (heure de l'Est) par une tâche planifiée. Tout se fait dans ce dépôt.
+
+## 1. Choisir l'épisode
+- Numéro N = (plus grand `num` dans `episodes.json`) + 1.
+- Sujet : ligne N de `plan-serie.md` (au-delà, voir la consigne en tête de ce fichier).
+- Lire le script précédent (`scripts/episode-<N-1>.md`, 3 chiffres) pour la continuité et le ton.
+
+## 2. Écrire le script : `scripts/episode-NNN.md`
+- Français, deux animateurs : THOMAS et ÉLISE. Une réplique par ligne au format `THOMAS: texte` ou `ÉLISE: texte`.
+- Sections avec `## Titre` (une pause est insérée entre sections).
+- 2 200 à 2 400 mots de répliques (environ 15 minutes). Vérifier avec : `grep -E "^(THOMAS|ÉLISE):" scripts/episode-NNN.md | wc -w`
+- Structure : ouverture et rappel de l'épisode précédent ; 4 à 6 sections de fond, concrètes et exactes ; exemple concret ; conclusion avec résumé et annonce du sujet N+1.
+- Principes à respecter : 100 % local sur Mac, aucune donnée ne sort, aucune connexion aux institutions financières ; IA locale et explicable ; pas de conseil financier personnalisé.
+- Écrire pour l'oreille : pas de listes à puces, pas de symboles, pas d'URL ; écrire les sigles avec des espaces (« C S V ») et les nombres en toutes lettres quand c'est ambigu.
+
+## 3. Générer l'audio
+```
+pip install -q piper-tts
+mkdir -p /tmp/tts && cd /tmp/tts
+for v in fr_FR-siwis-medium fr_FR-tom-medium; do
+  curl -sL -o $v.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-$v.tar.bz2 && tar xjf $v.tar.bz2
+done
+cd <dépôt>
+VOICES_DIR=/tmp/tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/coffre-fort-NNN.mp3 "Coffre-Fort, épisode N : <titre>" N
+ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/coffre-fort-NNN.mp3
+```
+- Durée visée : 14 à 16 minutes. Si elle est en dehors, ajuster le script et régénérer.
+- `outils/gen_audio.py` contient une table de prononciation (noms d'apps anglais) : l'enrichir si un nouveau nom anglais apparaît.
+
+## 4. Publier dans le flux
+- Ajouter à `episodes.json` : `{"num": N, "titre": "Épisode N : <titre>", "description": "<2 phrases>", "date": "<AAAA-MM-JJ>T17:00:00-05:00", "fichier": "coffre-fort-NNN.mp3"}` (utiliser -04:00 en heure d'été).
+- `python3 outils/build_feed.py . https://inukshukkanata-collab.github.io/coffre-fort-podcast`
+- Commit (« Épisode N : <titre> ») et push sur `main`. GitHub Pages publie en une à deux minutes.
+
+## 5. Envoyer l'e-mail
+- Gmail `send_message` à inukshuk.kanata@gmail.com.
+- Objet : `Coffre-Fort, épisode N : <titre>`
+- Corps en texte brut : une phrase d'intro avec la durée, le lien direct
+  `https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-NNN.mp3`,
+  « Au programme » en 4 à 6 tirets, et l'annonce de l'épisode suivant.
+- Les pièces jointes par référence de fichier sont refusées dans cet environnement : envoyer le lien.
