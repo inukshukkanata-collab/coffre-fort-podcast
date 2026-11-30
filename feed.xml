@@ -5,6 +5,10 @@
 <description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.</description>
 <itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Épisode 2 : Le modèle de menace</title><description>Contre quoi l&#x27;application doit-elle protéger vos données ? Les biens à protéger, sept adversaires (du vol du portable à l&#x27;injection d&#x27;instructions dans l&#x27;IA), les surfaces d&#x27;attaque, les contre-mesures, un scénario de vol complet et les limites assumées.</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-002.mp3" length="10605435" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-002</guid><pubDate>Mon, 30 Nov 2026 18:00:00 -0500</pubDate>
+<itunes:duration>14:43</itunes:duration><itunes:episode>2</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 1 : Vision, principes et carte du territoire</title><description>Pourquoi une application de patrimoine où aucune donnée ne quitte le Mac, les sept principes de sécurité, ce qu&#x27;on retient de Finary, Kubera, getquin, Sharesight, Portfolio Performance, Ghostfolio, Banktivity, Wealthica, ProjectionLab, Pralana, Sure et Wealthfolio, le moteur de recommandation en deux couches et le plan de la série.</description>
 <enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-001.mp3" length="10711567" type="audio/mpeg"/>
 <guid isPermaLink="false">coffre-fort-001</guid><pubDate>Mon, 30 Nov 2026 17:00:00 -0500</pubDate>

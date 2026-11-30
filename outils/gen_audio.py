@@ -1,14 +1,17 @@
-import re, sys, subprocess, os, wave
+import re, sys, subprocess, os, shutil
 script, out = sys.argv[1], sys.argv[2]
-V = {'THOMAS': '/tmp/tts/vits-piper-fr_FR-tom-medium/fr_FR-tom-medium.onnx',
-     'ÉLISE': '/tmp/tts/vits-piper-fr_FR-siwis-medium/fr_FR-siwis-medium.onnx'}
+title = sys.argv[3] if len(sys.argv)>3 else 'Coffre-Fort'
+track = sys.argv[4] if len(sys.argv)>4 else '1'
+VD = os.environ.get('VOICES_DIR','/tmp/tts')
+V = {'THOMAS': VD+'/vits-piper-fr_FR-tom-medium/fr_FR-tom-medium.onnx',
+     'ÉLISE': VD+'/vits-piper-fr_FR-siwis-medium/fr_FR-siwis-medium.onnx'}
 SUB = [('Coffre-Fort','Coffre-Fort'),('Finary','Finari'),('Kubera','Koubéra'),('getquin','guette-kouine'),
  ('Sharesight','Chère-saïte'),('Portfolio Performance','Portfolio Perforemance'),('Ghostfolio','Gostfolio'),
  ('Banktivity','Banque-tivité'),('Wealthica','Ouelthica'),('ProjectionLab','Projection Labe'),('Pralana','Pralana'),
  ('Wealthfolio','Ouelthfolio'),('Maybe Finance','Méï-bi Faïnance'),('Sure ','Chour '),('Sure,','Chour,'),
  ('macOS','mac O S'),('Touch ID','Toutch aï di'),('Apple Silicon','Apeul Silicone'),('Apple','Apeul'),
  ('Mac','Mac'),('CELIAPP','céli-app'),('CELI','céli'),('REER','R E E R'),('Monte-Carlo','Monté-Carlo')]
-tmp='/tmp/tts/seg'; os.makedirs(tmp, exist_ok=True)
+tmp='/tmp/tts-seg'; shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
 segs=[]
 for line in open(script, encoding='utf-8'):
     line=line.strip()
@@ -31,5 +34,5 @@ for i,(who,t) in enumerate(segs):
 with open(f'{tmp}/list.txt','w') as l:
     for f in files: l.write(f"file '{f}'\n")
 subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',f'{tmp}/list.txt','-af','loudnorm=I=-16:TP=-1.5:LRA=11','-ar','44100','-ac','1','-codec:a','libmp3lame','-b:a','96k',
-  '-metadata','title=Coffre-Fort, épisode 1 : vision, principes et carte du territoire','-metadata','artist=Coffre-Fort','-metadata','track=1',out],check=True)
+  '-metadata','title='+title,'-metadata','artist=Coffre-Fort','-metadata','track='+track,out],check=True)
 print(len(segs),'segments')
