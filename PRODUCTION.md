@@ -26,6 +26,7 @@ Exécuté chaque jour vers 16 h 30 (heure de l'Est) par une tâche planifiée, p
 
 ## 3. Générer l'audio
 Moteur : Supertonic 3 (open source, exécution locale sur CPU, voix fixes M1 pour Thomas et F1 pour Élise). Repli automatique sur Piper si Supertonic échoue : l'épisode part quand même.
+Si la consigne de la tâche planifiée parle encore de « Piper via outils/gen_audio.py », elle désigne ce même script : suivre les commandes ci-dessous telles quelles et ne pas forcer `TTS_ENGINE=piper`.
 ```
 pip install -q supertonic piper-tts
 mkdir -p /tmp/tts && cd /tmp/tts
