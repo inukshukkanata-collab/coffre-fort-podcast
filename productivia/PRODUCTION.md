@@ -25,7 +25,7 @@ Faire découvrir chaque jour jusqu'à **5 nouveaux outils d'IA** à travers des 
 ## 3. Script : `scripts/episode-NNN.md`
 - Français, deux animateurs : ANTOINE et CAMILLE. Une réplique par ligne : `ANTOINE: texte` ou `CAMILLE: texte`. Sections `## Titre` (virgule musicale entre sections).
 - Structure : ouverture (rappel de la méthode en 3 phrases, combien d'outils aujourd'hui et pourquoi) ; une section par outil couvrant les 25 critères à l'oral, verdict à la fin ; éventuellement un « point confidentialité » ; conclusion avec récapitulatif des verdicts et ce qu'on suivra demain.
-- 2 600 à 3 000 mots de répliques (15 à 20 min). `grep -E "^(ANTOINE|CAMILLE):" scripts/episode-NNN.md | wc -w`
+- 3 000 à 3 200 mots de répliques : environ 15 min 30 à 16 min 30 avec Gemini, 19 à 20 min avec Supertonic (repli). `grep -E "^(ANTOINE|CAMILLE):" scripts/episode-NNN.md | wc -w`
 - Écrire pour l'oreille : pas de listes, pas d'URL, pas de symboles ; sigles espacés (« M C P », « C S V ») ; dates et prix en toutes lettres ; devise toujours précisée (dollars américains, euros…).
 
 ## 4. Audio
@@ -39,8 +39,9 @@ cd <dépôt>/productivia
 VOICES_DIR=/tmp/tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/productivia-NNN.mp3 "Productiv'IA, épisode N : <titre>" N
 ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/productivia-NNN.mp3
 ```
-- Voix fixes Supertonic 3 (ANTOINE = M2, CAMILLE = F2), repli Piper automatique. Habillage musical propre à l'émission (`outils/musique.py`, fa majeur).
-- Durée visée 15 à 20 min ; sinon ajuster le script et régénérer.
+- Moteur principal : Gemini TTS via le module partagé `../outils/gemini_tts.py` (voix fixes ANTOINE = Puck, CAMILLE = Kore, distinctes de Coffre-Fort). La clé est un secret réseau de l'environnement (jamais dans le dépôt). Repli automatique sur Supertonic 3 (ANTOINE = M2, CAMILLE = F2), puis Piper. Indiquer dans le résumé final quel moteur a servi (dernière ligne affichée par le script). Habillage musical propre à l'émission (`outils/musique.py`, fa majeur).
+- Durée visée 15 à 20 min ; sinon ajuster le script et régénérer (chaque génération Gemini consomme deux ou trois requêtes du quota gratuit : éviter les régénérations inutiles).
+- La table de prononciation `SUB` ne sert qu'à Supertonic et Piper ; Gemini reçoit le texte brut.
 - Enrichir la table de prononciation `SUB` de `outils/gen_audio.py` pour chaque nouveau nom anglais (ordre : expressions longues avant les mots courts).
 
 ## 5. Publication

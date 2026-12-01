@@ -2,10 +2,11 @@
 
 Usage : python3 outils/gen_audio.py <script.md> <sortie.mp3> [titre] [numéro]
 
-Moteur principal : Supertonic 3 (open source, ONNX, CPU, français naturel).
-Repli automatique : Piper (voix tom et siwis) si Supertonic est absent ou échoue.
+Moteur principal : Gemini TTS (Google AI Studio, offre gratuite, dialogue à deux voix expressif),
+via outils/gemini_tts.py (module partagé à la racine du dépôt). Clé : secret réseau de l'environnement cloud, jamais dans le dépôt.
+Repli automatique : Supertonic 3 (open source, CPU), puis Piper.
 Variables d'environnement :
-  TTS_ENGINE   auto (défaut) | supertonic | piper
+  TTS_ENGINE   auto (défaut) | gemini | supertonic | piper
   VOICES_DIR   dossier des voix Piper (défaut /tmp/tts), utilisé seulement en repli
   NO_MUSIC=1   désactive le générique (tests)
 
@@ -24,6 +25,7 @@ ENGINE = os.environ.get('TTS_ENGINE', 'auto')
 VD = os.environ.get('VOICES_DIR', '/tmp/tts')
 
 # Voix fixes : ne pas changer d'un épisode à l'autre.
+GEMINI_VOICES = {'ANTOINE': 'Puck', 'CAMILLE': 'Kore'}
 SUPERTONIC_VOICES = {'ANTOINE': 'M2', 'CAMILLE': 'F2'}
 SUPERTONIC_SPEED = {'ANTOINE': 1.08, 'CAMILLE': 1.10}
 PIPER_VOICES = {'ANTOINE': VD + '/vits-piper-fr_FR-tom-medium/fr_FR-tom-medium.onnx',
@@ -67,6 +69,68 @@ def parse():
             t = t.replace(a, b)
         segs.append((m.group(1), t.strip()))
     return segs
+
+
+def parse_sections():
+    """Texte brut (sans la table de prononciation, inutile pour Gemini), groupé par section."""
+    secs = [[]]
+    for line in open(script, encoding='utf-8'):
+        line = line.strip()
+        if line.startswith('## ') and secs[-1]:
+            secs.append([])
+            continue
+        m = re.match(r'^(ANTOINE|CAMILLE):\s*(.+)$', line)
+        if m:
+            secs[-1].append((m.group(1), m.group(2).replace('*', '').strip()))
+    return [s for s in secs if s]
+
+
+def mix_blocks(blocks, music=True):
+    """Montage pour Gemini : le dialogue arrive déjà joué ; on ajoute générique, virgules entre blocs et fin."""
+    events = []
+    if music:
+        import musique
+        intro, virgule, outro = musique.intro(), musique.virgule(), musique.outro()
+        g = np.full(len(intro), 0.7, dtype=np.float32)
+        a, b = int(3.3 * SR), int(4.0 * SR)
+        g[a:b] = np.linspace(0.7, 0.15, b - a); g[b:] = 0.15
+        g[-int(2 * SR):] *= np.linspace(1, 0, int(2 * SR))
+        events.append((0.0, intro * g[:, None]))
+        cur = 3.6
+    else:
+        cur = 0.3
+    for k, w in enumerate(blocks):
+        w = trim(w)
+        if k:
+            cur += 0.35
+            if music:
+                events.append((cur, virgule)); cur += 1.7
+            else:
+                cur += 1.0
+        events.append((cur, np.stack([w, w], axis=1)))
+        cur += len(w) / SR
+    if music:
+        g = np.ones(len(outro), dtype=np.float32)
+        a, b = int(2.5 * SR), int(3.3 * SR)
+        g[:a] = 0.12; g[a:b] = np.linspace(0.12, 0.5, b - a); g[b:] = 0.5
+        events.append((max(0.0, cur - 2.5), outro * g[:, None]))
+    return render(events)
+
+
+def render(events):
+    total = max(s + len(x) / SR for s, x in events) + 0.5
+    buf = np.zeros((int(total * SR), 2), dtype=np.float32)
+    for s, x in events:
+        i = int(s * SR)
+        buf[i:i + len(x)] += x
+    peak = np.abs(buf).max()
+    if peak > 0.98:
+        buf *= 0.98 / peak
+    path = f'{tmp}/full.wav'
+    with wave.open(path, 'wb') as f:
+        f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR)
+        f.writeframes((buf * 32767).astype('<i2').tobytes())
+    return path
 
 
 def synth_supertonic(segs):
@@ -169,37 +233,41 @@ def mix(segs, clips, seed, music=True):
         a, b = int(2.5 * SR), int(3.3 * SR)              # sous la dernière réplique, puis remonte
         g[:a] = 0.12; g[a:b] = np.linspace(0.12, 0.5, b - a); g[b:] = 0.5
         events.append((max(0.0, end_voice - 2.5), outro * g[:, None]))
-    total = max(s + len(x) / SR for s, x in events) + 0.5
-    buf = np.zeros((int(total * SR), 2), dtype=np.float32)
-    for s, x in events:
-        i = int(s * SR)
-        buf[i:i + len(x)] += x
-    peak = np.abs(buf).max()
-    if peak > 0.98:
-        buf *= 0.98 / peak
-    path = f'{tmp}/full.wav'
-    with wave.open(path, 'wb') as f:
-        f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR)
-        f.writeframes((buf * 32767).astype('<i2').tobytes())
-    return path
+    return render(events)
 
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+_here = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(_here, '..', '..', 'outils'))   # gemini_tts.py partagé
+sys.path.insert(0, _here)                                        # musique.py propre à l'émission (prioritaire)
+music = not os.environ.get('NO_MUSIC')
 segs = parse()
-clips, used = None, None
-if ENGINE in ('auto', 'supertonic'):
+wav, used = None, None
+if ENGINE in ('auto', 'gemini'):
     try:
-        clips = synth_supertonic(segs)
-        used = 'supertonic'
+        import gemini_tts
+        blocks = gemini_tts.synthesize(gemini_tts.split(parse_sections()), GEMINI_VOICES,
+                                       log=lambda m: print(m, file=sys.stderr))
+        wav = mix_blocks(blocks, music)
+        used = 'gemini'
     except Exception as e:
-        if ENGINE == 'supertonic':
+        if ENGINE == 'gemini':
             raise
-        print(f'AVERTISSEMENT : Supertonic a échoué ({e!r}), repli sur Piper.', file=sys.stderr)
-if clips is None:
-    clips = synth_piper(segs)
-    used = 'piper'
+        print(f'AVERTISSEMENT : Gemini a échoué ({e}), repli sur Supertonic.', file=sys.stderr)
+if wav is None:
+    clips = None
+    if ENGINE in ('auto', 'gemini', 'supertonic'):
+        try:
+            clips = synth_supertonic(segs)
+            used = 'supertonic'
+        except Exception as e:
+            if ENGINE == 'supertonic':
+                raise
+            print(f'AVERTISSEMENT : Supertonic a échoué ({e!r}), repli sur Piper.', file=sys.stderr)
+    if clips is None:
+        clips = synth_piper(segs)
+        used = 'piper'
+    wav = mix(segs, clips, seed=zlib.crc32(os.path.basename(script).encode()), music=music)
 
-wav = mix(segs, clips, seed=zlib.crc32(os.path.basename(script).encode()), music=not os.environ.get('NO_MUSIC'))
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav,
                 '-af', 'highpass=f=50,loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-ac', '2',
                 '-codec:a', 'libmp3lame', '-b:a', '128k',
