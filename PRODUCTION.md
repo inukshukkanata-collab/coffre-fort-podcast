@@ -10,7 +10,7 @@ Exécuté chaque jour vers 16 h 30 (heure de l'Est) par une tâche planifiée, p
 ## 2. Écrire le script : `scripts/episode-NNN.md`
 - Français, deux animateurs : THOMAS et ÉLISE. Une réplique par ligne au format `THOMAS: texte` ou `ÉLISE: texte`.
 - Sections avec `## Titre` (une pause est insérée entre sections).
-- 2 500 à 2 700 mots de répliques (environ 15 minutes avec les voix Supertonic et le montage enrichi : l'épisode 4, 2 564 mots, dure 14 min 56 s). Vérifier avec : `grep -E "^(THOMAS|ÉLISE):" scripts/episode-NNN.md | wc -w`
+- 2 800 à 3 000 mots de répliques (environ 15 minutes avec les voix Gemini : 2 564 mots donnent 13 min 15 s ; en repli Supertonic, l'épisode durera un peu plus, c'est accepté). Vérifier avec : `grep -E "^(THOMAS|ÉLISE):" scripts/episode-NNN.md | wc -w`
 - Structure : ouverture et rappel de l'épisode précédent ; 4 à 6 sections de fond, concrètes et exactes ; exemple concret ; conclusion avec résumé et annonce du sujet N+1.
 - Principes à respecter : 100 % local sur Mac, aucune donnée ne sort, aucune connexion aux institutions financières ; IA locale et explicable ; pas de conseil financier personnalisé.
 - Écrire pour l'oreille : pas de listes à puces, pas de symboles, pas d'URL ; écrire les sigles avec des espaces (« C S V ») et les nombres en toutes lettres quand c'est ambigu.
@@ -25,8 +25,9 @@ Exécuté chaque jour vers 16 h 30 (heure de l'Est) par une tâche planifiée, p
 - Ponctuation utile à la voix : « ? » pour une vraie intonation de question, « … » pour une hésitation, « ! » avec parcimonie. Pas de parenthèses ni de tirets incises (la voix ne les rend pas).
 
 ## 3. Générer l'audio
-Moteur : Supertonic 3 (open source, exécution locale sur CPU, voix fixes M1 pour Thomas et F1 pour Élise). Repli automatique sur Piper si Supertonic échoue : l'épisode part quand même.
-Si la consigne de la tâche planifiée parle encore de « Piper via outils/gen_audio.py », elle désigne ce même script : suivre les commandes ci-dessous telles quelles et ne pas forcer `TTS_ENGINE=piper`.
+Moteur principal : **Gemini TTS** (Google AI Studio, offre gratuite), qui joue tout le dialogue à deux voix de façon expressive : Thomas = voix Charon, Élise = voix Aoede (`outils/gemini_tts.py`, modèle `gemini-3.8-flash-tts`, puis `gemini-3.1-flash-tts-preview`). La clé n'est jamais dans le dépôt : elle est enregistrée comme secret réseau de l'environnement cloud (hôte `generativelanguage.googleapis.com`, en-tête `x-goog-api-key`) et ajoutée automatiquement aux requêtes. Ne jamais demander, afficher ni écrire la clé.
+Repli automatique si Gemini échoue (clé absente, quota épuisé, erreur) : Supertonic 3, puis Piper. L'épisode part quand même.
+Si la consigne de la tâche planifiée parle encore de « Piper via outils/gen_audio.py », elle désigne ce même script : suivre les commandes ci-dessous telles quelles et ne pas forcer `TTS_ENGINE`.
 ```
 pip install -q supertonic piper-tts
 mkdir -p /tmp/tts && cd /tmp/tts
@@ -37,10 +38,10 @@ cd <dépôt>
 VOICES_DIR=/tmp/tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/coffre-fort-NNN.mp3 "Coffre-Fort, épisode N : <titre>" N
 ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/coffre-fort-NNN.mp3
 ```
-- Compter environ 4 à 5 minutes de génération pour 15 minutes d'audio (le modèle, environ 400 Mo, se télécharge depuis Hugging Face au premier lancement).
-- La dernière ligne affichée indique le moteur utilisé (`moteur : supertonic` ou `moteur : piper`). Si c'est Piper, publier quand même et le signaler en une phrase dans le résumé final de l'exécution (pas dans l'e-mail).
-- Montage automatique (rien à faire) : générique d'ouverture et de fin, courte virgule musicale à chaque `## Titre`, réactions courtes (quatre mots ou moins) qui chevauchent légèrement la réplique précédente, silences variés. D'où l'intérêt d'écrire de vraies réactions courtes sur leur propre ligne.
-- Durée visée : 14 à 16 minutes. Si elle est en dehors, ajuster le script et régénérer (une seule fois au maximum, pour rester dans l'horaire).
+- Compter environ 2 minutes avec Gemini (deux ou trois requêtes), 4 à 5 minutes en repli Supertonic.
+- La dernière ligne affichée indique le moteur utilisé (`moteur : gemini`, `moteur : supertonic` ou `moteur : piper`). Si ce n'est pas Gemini, publier quand même et le signaler en une phrase dans le résumé final de l'exécution (pas dans l'e-mail).
+- Montage automatique (rien à faire) : générique d'ouverture et de fin, courte virgule musicale entre les blocs (Gemini) ou à chaque `## Titre` (repli), réactions courtes (quatre mots ou moins) qui chevauchent légèrement la réplique précédente, silences variés. D'où l'intérêt d'écrire de vraies réactions courtes sur leur propre ligne.
+- Durée visée : 13 à 17 minutes. Si elle est en dehors, ajuster le script et régénérer (une seule fois au maximum, pour rester dans l'horaire).
 - `outils/gen_audio.py` contient une table de prononciation (noms d'apps anglais) : l'enrichir si un nouveau nom anglais apparaît.
 
 ## 4. Publier dans le flux
