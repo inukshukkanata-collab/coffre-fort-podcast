@@ -47,5 +47,26 @@
     "description": "Estimer honnêtement ce qui n'a pas de cours de bourse : immobilier (évaluation municipale, ventes comparables, frais de vente), hypothèque calculée selon les règles canadiennes, véhicules, objets de valeur, biens à l'étranger, cryptomonnaies, prêts aux proches et régimes de retraite, sans jamais de connexion.",
     "date": "2026-12-01T12:20:00-05:00",
     "fichier": "coffre-fort-007.mp3"
+  },
+  {
+    "num": 8,
+    "titre": "Épisode 8 : Mesurer la performance",
+    "description": "Rendement pondéré dans le temps ou taux de rendement interne : pourquoi deux mesures, quand utiliser chacune, comparer à un indice de rendement total, décomposer la performance entre cours, dividendes, devises et frais, et ne jamais annualiser moins d'un an.",
+    "date": "2026-12-01T16:00:00-05:00",
+    "fichier": "coffre-fort-008.mp3"
+  },
+  {
+    "num": 9,
+    "titre": "Épisode 9 : Devises et effets de change",
+    "description": "Le rendement en deux étages, les taux des banques centrales importés en fichier, la marge de change cachée, devise de cotation contre exposition réelle, fonds couverts, gains en capital calculés en dollars canadiens et retenue sur les dividendes américains selon le compte.",
+    "date": "2026-12-01T16:05:00-05:00",
+    "fichier": "coffre-fort-009.mp3"
+  },
+  {
+    "num": 10,
+    "titre": "Épisode 10 : Dividendes et revenus passifs",
+    "description": "Les trois dates d'un dividende, rendement courant et rendement sur coût, la baisse du prix à la date ex-dividende, les pièges à rendement, le réinvestissement et le coût de base, la fiscalité canadienne et le remboursement de capital, et un tableau des revenus inspiré de getquin.",
+    "date": "2026-12-01T16:10:00-05:00",
+    "fichier": "coffre-fort-010.mp3"
   }
 ]
