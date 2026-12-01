@@ -10,7 +10,7 @@ Exécuté chaque jour vers 16 h 30 (heure de l'Est) par une tâche planifiée, p
 ## 2. Écrire le script : `scripts/episode-NNN.md`
 - Français, deux animateurs : THOMAS et ÉLISE. Une réplique par ligne au format `THOMAS: texte` ou `ÉLISE: texte`.
 - Sections avec `## Titre` (une pause est insérée entre sections).
-- 2 000 à 2 200 mots de répliques (environ 15 minutes avec les voix Supertonic). Vérifier avec : `grep -E "^(THOMAS|ÉLISE):" scripts/episode-NNN.md | wc -w`
+- 2 200 à 2 400 mots de répliques (environ 15 minutes avec les voix Supertonic : l'épisode 3, 2 310 mots, dure 15 min 22 s). Vérifier avec : `grep -E "^(THOMAS|ÉLISE):" scripts/episode-NNN.md | wc -w`
 - Structure : ouverture et rappel de l'épisode précédent ; 4 à 6 sections de fond, concrètes et exactes ; exemple concret ; conclusion avec résumé et annonce du sujet N+1.
 - Principes à respecter : 100 % local sur Mac, aucune donnée ne sort, aucune connexion aux institutions financières ; IA locale et explicable ; pas de conseil financier personnalisé.
 - Écrire pour l'oreille : pas de listes à puces, pas de symboles, pas d'URL ; écrire les sigles avec des espaces (« C S V ») et les nombres en toutes lettres quand c'est ambigu.
