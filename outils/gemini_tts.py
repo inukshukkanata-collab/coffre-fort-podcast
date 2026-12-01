@@ -52,7 +52,7 @@ def _call(model, lines, voices):
     try:
         d = json.load(urllib.request.urlopen(req, timeout=300))
     except urllib.error.HTTPError as e:
-        raise GeminiError(f'{model}: HTTP {e.code} {e.read()[:300].decode(errors="replace")}') from None
+        raise GeminiError(f'{model}: HTTP {e.code} {e.read()[:1500].decode(errors="replace")}') from None
     except Exception as e:
         raise GeminiError(f'{model}: {e!r}') from None
     try:
@@ -88,7 +88,7 @@ def synthesize(chunks, voices, log=print):
                         log(f'Gemini {model} : bloc {i + 1}/{len(chunks)} en {time.time() - t0:.0f} s')
                         break
                     except GeminiError as e:
-                        if 'HTTP 429' in str(e) and attempt == 0:   # limite par minute : on patiente une fois
+                        if 'HTTP 429' in str(e) and 'PerDay' not in str(e) and attempt == 0:   # limite par minute : on patiente une fois
                             log('Gemini : quota par minute atteint, nouvel essai dans 65 s')
                             time.sleep(65)
                             continue
