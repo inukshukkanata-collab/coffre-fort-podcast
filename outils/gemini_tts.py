@@ -15,6 +15,8 @@ import base64, json, os, subprocess, time, unicodedata, urllib.error, urllib.req
 import numpy as np
 
 API = 'https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent'
+# Offre gratuite : 10 requêtes par jour et par modèle (constaté le 30 novembre 2026), quota remis à zéro
+# vers 3 h, heure de l'Est. Blocs de 1 500 mots : deux requêtes par épisode, quatre par jour pour les deux émissions.
 MODELS = [m for m in os.environ.get('GEMINI_TTS_MODELS', 'gemini-3.8-flash-tts,gemini-3.1-flash-tts-preview').split(',') if m]
 SR = 44100
 
@@ -103,7 +105,7 @@ def synthesize(chunks, voices, log=print):
     raise GeminiError(' | '.join(errors))
 
 
-def split(sections, max_words=1100):
+def split(sections, max_words=1500):
     """Regroupe des sections consécutives en blocs d'au plus max_words mots (une section n'est jamais coupée,
     sauf si elle dépasse seule la limite)."""
     chunks, cur, n = [], [], 0

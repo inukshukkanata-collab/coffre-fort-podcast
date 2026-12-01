@@ -5,6 +5,10 @@
 <description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.</description>
 <itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Épisode 5 : Catégoriser et dédoublonner, sans nuage</title><description>Transformer une liste de transactions en information, entièrement sur le Mac : catégories à deux niveaux, nettoyage des libellés, règles créées à partir de vos corrections, apprentissage sur l&#x27;appareil avec seuil de confiance et assistant local qui ne fait que suggérer. Et la chasse au double comptage : transferts, paiements de carte, placements et remboursements.</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-005.mp3" length="14140972" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-005</guid><pubDate>Mon, 30 Nov 2026 23:55:00 -0500</pubDate>
+<itunes:duration>14:43</itunes:duration><itunes:episode>5</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 4 : Importer sans connexion</title><description>Remplir la base sans jamais se connecter à sa banque : les formats C S V, O F X et Q I F, la lecture des relevés P D F avec la reconnaissance de texte d&#x27;Apple sur le Mac, la réconciliation des soldes et la détection prudente des doublons. Premier épisode avec le nouvel habillage musical.</description>
 <enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-004.mp3" length="14339902" type="audio/mpeg"/>
 <guid isPermaLink="false">coffre-fort-004</guid><pubDate>Mon, 30 Nov 2026 22:00:00 -0500</pubDate>

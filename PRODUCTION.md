@@ -3,6 +3,7 @@
 Exécuté chaque jour vers 16 h 30 (heure de l'Est) par une tâche planifiée, pour un envoi vers 17 h. Tout se fait dans ce dépôt.
 
 ## 1. Choisir l'épisode
+- Garde-fou « un seul épisode par jour » : la date du jour s'entend en heure de l'Est (`TZ=America/Toronto date +%F`), comparée aux dix premiers caractères du champ `date` de `episodes.json` (qui sont déjà en heure de l'Est). Ne jamais utiliser la date UTC : un épisode envoyé en soirée porte une date UTC du lendemain.
 - Numéro N = (plus grand `num` dans `episodes.json`) + 1.
 - Sujet : ligne N de `plan-serie.md` (au-delà, voir la consigne en tête de ce fichier).
 - Lire le script précédent (`scripts/episode-<N-1>.md`, 3 chiffres) pour la continuité et le ton.
@@ -38,7 +39,8 @@ cd <dépôt>
 VOICES_DIR=/tmp/tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/coffre-fort-NNN.mp3 "Coffre-Fort, épisode N : <titre>" N
 ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/coffre-fort-NNN.mp3
 ```
-- Compter environ 2 minutes avec Gemini (deux ou trois requêtes), 4 à 5 minutes en repli Supertonic.
+- Quota gratuit Gemini : 10 requêtes par jour et par modèle, partagé avec Productiv'IA. Ne générer qu'une fois si possible ; une régénération coûte deux requêtes de plus.
+- Compter environ 2 à 5 minutes avec Gemini (deux requêtes), 4 à 5 minutes en repli Supertonic.
 - La dernière ligne affichée indique le moteur utilisé (`moteur : gemini`, `moteur : supertonic` ou `moteur : piper`). Si ce n'est pas Gemini, publier quand même et le signaler en une phrase dans le résumé final de l'exécution (pas dans l'e-mail).
 - Montage automatique (rien à faire) : générique d'ouverture et de fin, courte virgule musicale entre les blocs (Gemini) ou à chaque `## Titre` (repli), réactions courtes (quatre mots ou moins) qui chevauchent légèrement la réplique précédente, silences variés. D'où l'intérêt d'écrire de vraies réactions courtes sur leur propre ligne.
 - Durée visée : 13 à 17 minutes. Si elle est en dehors, ajuster le script et régénérer (une seule fois au maximum, pour rester dans l'horaire).

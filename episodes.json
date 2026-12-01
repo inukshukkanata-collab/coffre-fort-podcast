@@ -26,5 +26,12 @@
     "description": "Remplir la base sans jamais se connecter à sa banque : les formats C S V, O F X et Q I F, la lecture des relevés P D F avec la reconnaissance de texte d'Apple sur le Mac, la réconciliation des soldes et la détection prudente des doublons. Premier épisode avec le nouvel habillage musical.",
     "date": "2026-11-30T22:00:00-05:00",
     "fichier": "coffre-fort-004.mp3"
+  },
+  {
+    "num": 5,
+    "titre": "Épisode 5 : Catégoriser et dédoublonner, sans nuage",
+    "description": "Transformer une liste de transactions en information, entièrement sur le Mac : catégories à deux niveaux, nettoyage des libellés, règles créées à partir de vos corrections, apprentissage sur l'appareil avec seuil de confiance et assistant local qui ne fait que suggérer. Et la chasse au double comptage : transferts, paiements de carte, placements et remboursements.",
+    "date": "2026-11-30T23:55:00-05:00",
+    "fichier": "coffre-fort-005.mp3"
   }
 ]
