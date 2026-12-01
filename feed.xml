@@ -5,6 +5,14 @@
 <description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.</description>
 <itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Épisode 7 : Les actifs hors bourse</title><description>Estimer honnêtement ce qui n&#x27;a pas de cours de bourse : immobilier (évaluation municipale, ventes comparables, frais de vente), hypothèque calculée selon les règles canadiennes, véhicules, objets de valeur, biens à l&#x27;étranger, cryptomonnaies, prêts aux proches et régimes de retraite, sans jamais de connexion.</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-007.mp3" length="13235235" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-007</guid><pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
+<itunes:duration>13:47</itunes:duration><itunes:episode>7</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Épisode 6 : Le tableau de bord de valeur nette</title><description>L&#x27;écran principal de l&#x27;application, inspiré de Kubera et Finary : la valeur nette décomposée entre épargne et effet des marchés, une courbe qui n&#x27;invente rien, la répartition par classe d&#x27;actifs, devise et liquidité, la fraîcheur des données, le mode discret et un bilan mensuel qui respecte votre attention.</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-006.mp3" length="16571815" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-006</guid><pubDate>Tue, 01 Dec 2026 12:15:00 -0500</pubDate>
+<itunes:duration>17:15</itunes:duration><itunes:episode>6</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 5 : Catégoriser et dédoublonner, sans nuage</title><description>Transformer une liste de transactions en information, entièrement sur le Mac : catégories à deux niveaux, nettoyage des libellés, règles créées à partir de vos corrections, apprentissage sur l&#x27;appareil avec seuil de confiance et assistant local qui ne fait que suggérer. Et la chasse au double comptage : transferts, paiements de carte, placements et remboursements.</description>
 <enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-005.mp3" length="14140972" type="audio/mpeg"/>
 <guid isPermaLink="false">coffre-fort-005</guid><pubDate>Mon, 30 Nov 2026 23:55:00 -0500</pubDate>
