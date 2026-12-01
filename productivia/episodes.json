@@ -149,5 +149,42 @@
         "url": "https://microsoft.com/en-us/microsoft-365/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance"
       }
     ]
+  },
+  {
+    "num": 4,
+    "titre": "Épisode 4 : Documents, présentations et un agent qui vous écrit le premier",
+    "description": "Format de 20 minutes centré sur les cas pratiques. Claude Docs, Slides et Design dans toutes les conversations, avec quatre cas concrets et des exports Word, PowerPoint et P D F (à tester), puis Claude Duet, l'agent proactif qui vous envoie un briefing et demande votre accord avant d'agir (à surveiller au Canada et en France, où il n'est pas disponible). Plus l'astuce de la modification sur place, un flux de travail pour préparer une réunion importante, et pourquoi rien sur Microsoft 365 Premium aujourd'hui.",
+    "date": "2026-12-01T11:45:00-05:00",
+    "fichier": "productivia-004.mp3",
+    "sources": [
+      {
+        "titre": "Anthropic : artefacts, Docs, Slides et Design",
+        "url": "https://claude.com/features/artifacts"
+      },
+      {
+        "titre": "Anthropic : aide Claude Docs",
+        "url": "https://support.claude.com/en/articles/16923645"
+      },
+      {
+        "titre": "Anthropic : Cowork et la discussion ne font plus qu'un (16 sept. 2026)",
+        "url": "https://claude.com/resources/articles/cowork-is-now-claude"
+      },
+      {
+        "titre": "Anthropic : Claude Duet (21 oct. 2026)",
+        "url": "https://claude.com/resources/articles/claude-duet"
+      },
+      {
+        "titre": "Anthropic : aide Claude Duet",
+        "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      },
+      {
+        "titre": "Anthropic : sécurité et confidentialité de Claude Duet",
+        "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+      },
+      {
+        "titre": "Anthropic : notes de version de Claude",
+        "url": "https://support.claude.com/en/articles/12138966-release-notes"
+      }
+    ]
   }
 ]

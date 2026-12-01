@@ -17,3 +17,6 @@ Une ligne par outil : épisode, date de la nouveauté, verdict. Ne pas re-prése
 | 3 | Cowork dans chaque conversation Claude (Anthropic) | Tâches complètes, dossiers locaux, fichiers Excel avec formules, tâches planifiées | 2026-09-16 | À TESTER | — |
 | 3 | Copilot dans Excel avec Microsoft 365 Premium (Microsoft) | Budgets, tendances ; compétence de nettoyage des données (oct., offre incertaine) | 2026-10 | À TESTER (abonnés) / PAS PRIORITAIRE (seule raison) | Liste exacte des fonctions grand public ; Copilot Code pour Premium (« plus tard cette année ») |
 | 3 | Point confidentialité : sujets sensibles dans la mémoire de Claude | Réglage | 2026-08-25 | (point confidentialité) | — |
+| 4 | Claude Docs, Slides et Design dans les conversations (Anthropic) | Documents, présentations, visuels ; exports Word, PowerPoint, PDF, Google | 2026-09-16 | À TESTER | — |
+| 4 | Claude Duet (Anthropic) | Agent proactif, briefing, validation avant action | 2026-10-21 | À SURVEILLER (Canada, France) | Ouverture au Canada ; fin de la préversion |
+| 4 | Astuce : modifier un brouillon sur place (Anthropic) | Surligner pour ne modifier qu'un passage | 2026-06-12 | (astuce) | — |

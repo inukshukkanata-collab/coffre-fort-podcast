@@ -4,11 +4,12 @@
 Flux : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/feed.xml
 
 ## 0. La promesse (consignes de l'auditeur, à respecter strictement)
-Faire découvrir chaque jour jusqu'à **5 nouveaux outils ou nouvelles fonctionnalités d'IA** à travers des cas d'usage concrets de productivité personnelle. 15 à 20 minutes.
+Faire découvrir chaque jour jusqu'à **5 nouveaux outils ou nouvelles fonctionnalités d'IA** à travers des cas d'usage concrets de productivité personnelle. **Environ 20 minutes** (19 à 21 min).
 
 **Ligne éditoriale ajustée le 1er décembre 2026 (demande de l'auditeur, à partir de l'épisode 3) :**
 - **Privilégier Claude (offre Pro) et Copilot dans Microsoft 365 (offre grand public Premium)**, pour que l'auditeur apprenne chaque jour de nouvelles fonctionnalités de ces deux abonnements. Viser au moins deux éléments sur trois issus de Claude Pro ou de Microsoft 365 Premium ; les autres outils restent possibles s'ils sont vraiment importants.
-- **Accent sur les finances personnelles et la gestion de patrimoine** (budget, dépenses, impôts, placements, allocation, dettes, retraite, paperasse du foyer), **sans s'y limiter** (courriel, documents, organisation, apprentissage…). Chaque fonctionnalité reçoit au moins un cas d'usage concret, idéalement financier, avec un exemple chiffré fictif quand c'est utile (étiquette CALCUL). Rappeler qu'il ne s'agit pas de conseil financier personnalisé.
+- **Finances personnelles en retrait (ajusté le 1er décembre 2026, à partir de l'épisode 4)** : le thème reste à l'esprit (au plus un cas d'usage financier par épisode environ, quand il est naturel), mais n'est plus le fil rouge. Couvrir largement la productivité personnelle : courriel, agenda, documents, présentations, réunions, organisation, recherche, apprentissage, paperasse, projets personnels. Si un cas financier est utilisé, rappeler qu'il ne s'agit pas de conseil financier personnalisé.
+- **Insister sur les cas d'usage et cas pratiques** : c'est le cœur de l'émission. Pour chaque fonctionnalité, au moins **deux cas pratiques détaillés** (situation, demande exacte formulée à l'outil, résultat attendu, vérification à faire, piège à éviter), avec le « avant / après ». Ajouter un « pas à pas pour l'essayer ce soir ». Les 25 critères restent tous couverts dans la fiche écrite ; à l'oral, les traiter plus brièvement (en regroupant ceux qui sont non trouvés) pour laisser la place aux cas pratiques.
 - L'auditeur vit au Canada (heure de l'Est) : toujours préciser la disponibilité au Canada et en France, et les prix en dollars canadiens quand la page officielle canadienne les donne.
 - Vérifier que la fonctionnalité est bien incluse dans l'offre visée (Pro pour Claude ; Premium grand public pour Microsoft, à ne pas confondre avec les licences professionnelles Microsoft 365 Copilot) ; sinon le dire (INCERTITUDE).
 - Sources, par ordre de préférence : 1. annonces officielles des éditeurs ; 2. documentation officielle ; 3. notes de version ; 4. pages tarifaires officielles ; 5. documentation sécurité / confidentialité ; 6. blogs techniques officiels ; 7. démonstrations officielles ; 8. tests indépendants reconnus si nécessaire. La presse sert seulement à **repérer** ; chaque fait cité doit être confirmé sur une source officielle (sinon : « selon tel média », et étiquette INCERTITUDE).
@@ -30,8 +31,8 @@ Faire découvrir chaque jour jusqu'à **5 nouveaux outils ou nouvelles fonctionn
 
 ## 3. Script : `scripts/episode-NNN.md`
 - Français, deux animateurs : ANTOINE et CAMILLE. Une réplique par ligne : `ANTOINE: texte` ou `CAMILLE: texte`. Sections `## Titre` (virgule musicale entre sections).
-- Structure : ouverture (rappel de la méthode en 3 phrases, combien d'outils aujourd'hui et pourquoi) ; une section par outil couvrant les 25 critères à l'oral, verdict à la fin ; si utile, un « flux de travail de la semaine » qui enchaîne les fonctionnalités sur un cas financier concret (modèle : épisode 3) et un « point confidentialité » ; conclusion avec récapitulatif des verdicts et ce qu'on suivra demain.
-- 3 000 à 3 200 mots de répliques : environ 15 min 30 à 16 min 30 avec Gemini, 19 à 20 min avec Supertonic (repli). `grep -E "^(ANTOINE|CAMILLE):" scripts/episode-NNN.md | wc -w`
+- Structure : ouverture (rappel de la méthode en 3 phrases, combien d'outils aujourd'hui et pourquoi) ; une section par outil couvrant les 25 critères à l'oral, verdict à la fin ; si utile, un « flux de travail de la semaine » qui enchaîne les fonctionnalités sur un cas pratique concret (modèle : épisodes 3 et 4) et un « point confidentialité » ; conclusion avec récapitulatif des verdicts et ce qu'on suivra demain.
+- 3 700 à 3 900 mots de répliques : environ 20 min avec Gemini (repli Supertonic : environ 24 min, accepté si Gemini est indisponible). `grep -E "^(ANTOINE|CAMILLE):" scripts/episode-NNN.md | wc -w`
 - Écrire pour l'oreille : pas de listes, pas d'URL, pas de symboles ; sigles espacés (« M C P », « C S V ») ; dates et prix en toutes lettres ; devise toujours précisée (dollars américains, euros…).
 
 ## 4. Audio
@@ -46,7 +47,7 @@ VOICES_DIR=/tmp/tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/
 ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/productivia-NNN.mp3
 ```
 - Moteur principal : Gemini TTS via le module partagé `../outils/gemini_tts.py` (voix fixes ANTOINE = Puck, CAMILLE = Kore, distinctes de Coffre-Fort). La clé est un secret réseau de l'environnement (jamais dans le dépôt). Repli automatique sur Supertonic 3 (ANTOINE = M2, CAMILLE = F2), puis Piper. Indiquer dans le résumé final quel moteur a servi (dernière ligne affichée par le script). Habillage musical propre à l'émission (`outils/musique.py`, fa majeur).
-- Durée visée 15 à 20 min ; sinon ajuster le script et régénérer (chaque génération Gemini consomme deux ou trois requêtes du quota gratuit : éviter les régénérations inutiles).
+- Durée visée environ 20 min (19 à 21 min) ; sinon ajuster le script et régénérer (chaque génération Gemini consomme deux ou trois requêtes du quota gratuit : éviter les régénérations inutiles).
 - La table de prononciation `SUB` ne sert qu'à Supertonic et Piper ; Gemini reçoit le texte brut.
 - Enrichir la table de prononciation `SUB` de `outils/gen_audio.py` pour chaque nouveau nom anglais (ordre : expressions longues avant les mots courts).
 
