@@ -49,9 +49,8 @@ SUB = [("Productiv'IA", "Productiv-I-A"), ('Amazon Web Services', 'Amazone Ouèb
        ('Plus', 'Pleusse'), ('macOS', 'mac O S'), ('iPhone', 'aïe-Phone'), ('iPad', 'aïe-Pad'), ('Mac', 'Mac')]
 
 SR = 44100
-tmp = '/tmp/tts-seg-productivia'
-shutil.rmtree(tmp, ignore_errors=True)
-os.makedirs(tmp)
+import tempfile
+tmp = tempfile.mkdtemp(prefix='tts-seg-productivia-')   # dossier propre à chaque exécution (générations en parallèle possibles)
 
 
 def parse():
