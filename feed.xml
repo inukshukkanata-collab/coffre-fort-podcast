@@ -5,6 +5,10 @@
 <description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.</description>
 <itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Épisode 4 : Importer sans connexion</title><description>Remplir la base sans jamais se connecter à sa banque : les formats C S V, O F X et Q I F, la lecture des relevés P D F avec la reconnaissance de texte d&#x27;Apple sur le Mac, la réconciliation des soldes et la détection prudente des doublons. Premier épisode avec le nouvel habillage musical.</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-004.mp3" length="14339902" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-004</guid><pubDate>Mon, 30 Nov 2026 22:00:00 -0500</pubDate>
+<itunes:duration>14:56</itunes:duration><itunes:episode>4</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 3 : Le modèle de données</title><description>Comment représenter comptes, actifs, transactions, lots fiscaux et devises sans se piéger pour les années à venir. Événements plutôt que soldes, partie double, montants exacts avec leur devise, et un exemple complet de calcul du prix de base rajusté.</description>
 <enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-003.mp3" length="11070312" type="audio/mpeg"/>
 <guid isPermaLink="false">coffre-fort-003</guid><pubDate>Mon, 30 Nov 2026 19:00:00 -0500</pubDate>

@@ -7,8 +7,13 @@ Repli automatique : Piper (voix tom et siwis) si Supertonic est absent ou échou
 Variables d'environnement :
   TTS_ENGINE   auto (défaut) | supertonic | piper
   VOICES_DIR   dossier des voix Piper (défaut /tmp/tts), utilisé seulement en repli
+  NO_MUSIC=1   désactive le générique (tests)
+
+Montage : générique d'ouverture et de fin, virgule musicale entre les sections
+(outils/musique.py, synthétisée, sans droits), réactions courtes qui chevauchent
+légèrement la réplique précédente, silences variés, voix légèrement spatialisées.
 """
-import os, re, shutil, subprocess, sys, wave
+import os, re, shutil, subprocess, sys, wave, zlib
 
 import numpy as np
 
@@ -57,86 +62,140 @@ def parse():
     return segs
 
 
-def gap_after(text, next_text):
-    """Silence entre deux répliques : court pour les réactions, plus long après un développement."""
-    n = len(next_text.split()) if next_text else 99
-    if n <= 4:            # relance ou réaction courte : enchaînement rapide
-        return 0.12
-    if len(text.split()) <= 4:
-        return 0.2
-    return 0.35
-
-
 def synth_supertonic(segs):
+    """Renvoie une liste alignée sur segs : tableau mono float32 à 44,1 kHz, ou None pour une pause."""
     from supertonic import TTS
     tts = TTS(model='supertonic-3')
+    if tts.sample_rate != SR:
+        raise RuntimeError(f'fréquence inattendue {tts.sample_rate}')
     styles = {k: tts.get_voice_style(v) for k, v in SUPERTONIC_VOICES.items()}
-    chunks = []
-    lines = [s for s in segs]
-    for i, (who, t) in enumerate(lines):
+    clips = []
+    for i, (who, t) in enumerate(segs):
         if who == 'PAUSE':
-            chunks.append(np.zeros(int(t * SR), dtype=np.float32))
+            clips.append(None)
             continue
         wav, _ = tts.synthesize(t, voice_style=styles[who], lang='fr', total_steps=10,
                                 speed=SUPERTONIC_SPEED[who], silence_duration=0.22)
         w = np.asarray(wav, dtype=np.float32).reshape(-1)
-        if tts.sample_rate != SR:
-            raise RuntimeError(f'fréquence inattendue {tts.sample_rate}')
         if not np.isfinite(w).all() or np.abs(w).max() < 1e-3:
             raise RuntimeError(f'audio vide ou invalide à la réplique {i}')
-        chunks.append(w)
-        nxt = next((x for x in lines[i + 1:]), None)
-        nxt_t = nxt[1] if nxt and nxt[0] != 'PAUSE' else None
-        chunks.append(np.zeros(int(gap_after(t, nxt_t) * SR), dtype=np.float32))
-    audio = np.concatenate(chunks)
-    pcm = (np.clip(audio, -1, 1) * 32767).astype('<i2')
-    path = f'{tmp}/full.wav'
-    with wave.open(path, 'wb') as f:
-        f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes(pcm.tobytes())
-    return path
+        clips.append(w)
+    return clips
 
 
 def synth_piper(segs):
-    files = []
+    clips = []
     for i, (who, t) in enumerate(segs):
-        f = f'{tmp}/{i:03d}.wav'
         if who == 'PAUSE':
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=22050:cl=mono',
-                            '-t', str(t), f], check=True)
-        else:
-            raw = f'{tmp}/{i:03d}_raw.wav'
-            subprocess.run([sys.executable, '-m', 'piper', '-m', PIPER_VOICES[who], '--sentence-silence', '0.35',
-                            '--length-scale', '1.05' if who == 'THOMAS' else '1.0', '-f', raw],
-                           input=t.encode(), check=True, capture_output=True)
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', raw, '-af', 'apad=pad_dur=0.45',
-                            '-ar', '22050', '-ac', '1', f], check=True)
-        files.append(f)
-    with open(f'{tmp}/list.txt', 'w') as l:
-        for f in files:
-            l.write(f"file '{f}'\n")
+            clips.append(None)
+            continue
+        raw = f'{tmp}/{i:03d}_raw.wav'
+        subprocess.run([sys.executable, '-m', 'piper', '-m', PIPER_VOICES[who], '--sentence-silence', '0.3',
+                        '--length-scale', '1.05' if who == 'THOMAS' else '1.0', '-f', raw],
+                       input=t.encode(), check=True, capture_output=True)
+        pcm = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', raw, '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-'],
+                             check=True, capture_output=True).stdout
+        clips.append(np.frombuffer(pcm, dtype=np.float32).copy())
+    return clips
+
+
+def trim(w, thr=0.008, keep=0.04):
+    idx = np.nonzero(np.abs(w) > thr)[0]
+    if len(idx) == 0:
+        return w
+    k = int(keep * SR)
+    return w[max(0, idx[0] - k): idx[-1] + k]
+
+
+def words(t):
+    return len(t.split())
+
+
+def mix(segs, clips, seed, music=True):
+    """Assemble la conversation sur une ligne de temps stéréo."""
+    rng = np.random.default_rng(seed)
+    PAN = {'THOMAS': -0.18, 'ÉLISE': 0.18}
+    events = []                      # (début en s, tableau stéréo)
+    if music:
+        import musique
+        intro, virgule, outro = musique.intro(), musique.virgule(), musique.outro()
+        # Le générique joue seul ~3,5 s puis passe sous la voix et s'éteint.
+        g = np.full(len(intro), 0.7, dtype=np.float32)
+        a, b = int(3.3 * SR), int(4.0 * SR)
+        g[a:b] = np.linspace(0.7, 0.15, b - a); g[b:] = 0.15
+        g[-int(2 * SR):] *= np.linspace(1, 0, int(2 * SR))
+        events.append((0.0, intro * g[:, None]))
+        cur = 3.6
+    else:
+        cur = 0.3
+    prev_t = ''
+    for i, ((who, t), w) in enumerate(zip(segs, clips)):
+        if who == 'PAUSE':
+            cur += 0.35
+            if music:
+                events.append((cur, virgule))
+                cur += 1.7
+            else:
+                cur += 1.0
+            prev_t = ''
+            continue
+        w = trim(w)
+        if prev_t:
+            if words(t) <= 4:                                    # réaction : chevauche un peu
+                gap = -rng.uniform(0.04, 0.16)
+            elif words(prev_t) <= 4:                             # après une réaction : enchaîne vite
+                gap = rng.uniform(0.08, 0.22)
+            elif prev_t.rstrip().endswith('?'):                  # réponse à une question
+                gap = rng.uniform(0.15, 0.32)
+            elif re.match(r'^(Hmm|Euh|Bon|Alors|Attends)', t) and rng.random() < 0.5:
+                gap = rng.uniform(0.5, 0.75)                     # temps de réflexion
+            else:
+                gap = rng.uniform(0.22, 0.48)
+            cur = max(0.0, cur + gap)
+        l, r = np.cos((PAN[who] + 1) * np.pi / 4), np.sin((PAN[who] + 1) * np.pi / 4)
+        events.append((cur, np.stack([w * l * 1.41, w * r * 1.41], axis=1)))
+        cur += len(w) / SR
+        prev_t = t
+    end_voice = cur
+    if music:
+        g = np.ones(len(outro), dtype=np.float32)
+        a, b = int(2.5 * SR), int(3.3 * SR)              # sous la dernière réplique, puis remonte
+        g[:a] = 0.12; g[a:b] = np.linspace(0.12, 0.5, b - a); g[b:] = 0.5
+        events.append((max(0.0, end_voice - 2.5), outro * g[:, None]))
+    total = max(s + len(x) / SR for s, x in events) + 0.5
+    buf = np.zeros((int(total * SR), 2), dtype=np.float32)
+    for s, x in events:
+        i = int(s * SR)
+        buf[i:i + len(x)] += x
+    peak = np.abs(buf).max()
+    if peak > 0.98:
+        buf *= 0.98 / peak
     path = f'{tmp}/full.wav'
-    subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'{tmp}/list.txt',
-                    path], check=True)
+    with wave.open(path, 'wb') as f:
+        f.setnchannels(2); f.setsampwidth(2); f.setframerate(SR)
+        f.writeframes((buf * 32767).astype('<i2').tobytes())
     return path
 
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 segs = parse()
-used = None
+clips, used = None, None
 if ENGINE in ('auto', 'supertonic'):
     try:
-        wav = synth_supertonic(segs)
+        clips = synth_supertonic(segs)
         used = 'supertonic'
     except Exception as e:
         if ENGINE == 'supertonic':
             raise
         print(f'AVERTISSEMENT : Supertonic a échoué ({e!r}), repli sur Piper.', file=sys.stderr)
-if used is None:
-    wav = synth_piper(segs)
+if clips is None:
+    clips = synth_piper(segs)
     used = 'piper'
 
+wav = mix(segs, clips, seed=zlib.crc32(os.path.basename(script).encode()), music=not os.environ.get('NO_MUSIC'))
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', wav,
-                '-af', 'highpass=f=60,loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-ac', '1',
-                '-codec:a', 'libmp3lame', '-b:a', '96k',
+                '-af', 'highpass=f=50,loudnorm=I=-16:TP=-1.5:LRA=11', '-ar', '44100', '-ac', '2',
+                '-codec:a', 'libmp3lame', '-b:a', '128k',
                 '-metadata', 'title=' + title, '-metadata', 'artist=Coffre-Fort', '-metadata', 'track=' + track,
                 out], check=True)
 print(f'{len(segs)} segments, moteur : {used}')
