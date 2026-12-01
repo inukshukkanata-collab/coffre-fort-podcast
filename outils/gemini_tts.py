@@ -5,7 +5,8 @@ Partagé par Coffre-Fort et Productiv'IA. Aucune clé dans ce fichier ni dans le
   (hôte generativelanguage.googleapis.com, en-tête x-goog-api-key) et le proxy l'ajoute ;
 - soit les variables d'environnement GEMINI_API_KEY (et éventuellement GEMINI_API_KEY_2, une seconde clé
   d'un autre projet Google pour doubler le quota gratuit) sont définies dans l'environnement cloud.
-Ordre d'essai : modèle 3.8 avec la clé 1, puis la clé 2, puis modèle 3.1 avec la clé 1, puis la clé 2.
+Ordre d'essai : modèle 3.8 avec chaque clé tour à tour, puis modèle 3.1 avec chaque clé.
+GEMINI_TTS_MODELS=gemini-3.8-flash-tts limite au seul modèle 3.8 (aucun repli sur 3.1).
 
 synthesize(chunks, voices) -> liste de tableaux numpy mono float32 à 44,1 kHz, un par bloc.
   chunks : liste de blocs, chaque bloc = liste de (locuteur, texte), locuteur tel que dans `voices`.
@@ -46,10 +47,19 @@ def _body(model, lines, voices):
 
 
 def _keys():
-    """Clés disponibles, dans l'ordre : GEMINI_API_KEY puis GEMINI_API_KEY_2. Sans variable, une seule
+    """Toutes les clés disponibles, dans l'ordre : GEMINI_API_KEY, GEMINI_API_KEY_2, _3, _4…
+    (les noms sans le G initial, EMINI_API_KEY_N, sont aussi acceptés). Sans aucune variable, une seule
     « clé » vide : le secret réseau de l'environnement ajoute alors l'en-tête."""
-    ks = [os.environ.get(v, '').strip() for v in ('GEMINI_API_KEY', 'GEMINI_API_KEY_2')]
-    ks = [k for k in ks if k]
+    import re
+    found = {}
+    for name, val in os.environ.items():
+        m = re.fullmatch(r'G?EMINI_API_KEY(?:_(\d+))?', name)
+        if m and val.strip():
+            found.setdefault(int(m.group(1) or 1), val.strip())
+    ks = []
+    for _, v in sorted(found.items()):
+        if v not in ks:
+            ks.append(v)
     return ks or ['']
 
 
