@@ -13,7 +13,7 @@ Faire découvrir chaque jour jusqu'à **5 nouveaux outils d'IA** à travers des 
 - À l'oral, étiquettes explicites : « Fait vérifié : … », « Déclaration de l'éditeur : … » (+ dire si un benchmark indépendant existe), « Résultat indépendant : … », « Calcul : … », « Hypothèse : … », « Incertitude : … ».
 
 ## 1. Numéro et continuité
-- N = (plus grand `num` dans `episodes.json`) + 1. Si un épisode porte déjà la date du jour (heure de l'Est), ne rien faire.
+- N = (plus grand `num` dans `episodes.json`) + 1. Si un épisode porte déjà la date du jour en heure de l'Est (`TZ=America/Toronto date +%F`, comparée aux dix premiers caractères du champ `date` de `episodes.json`), ne rien faire. Le champ `date` s'écrit toujours avec la date et le décalage de l'heure de l'Est (-05:00 ou -04:00).
 - Lire `outils-traites.md` (ne pas répéter un outil sans nouveauté réelle ; revérifier les « À SURVEILLER ») et le script précédent pour le ton.
 
 ## 2. Veille (avant d'écrire)
