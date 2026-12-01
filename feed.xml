@@ -5,6 +5,18 @@
 <description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.</description>
 <itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Épisode 10 : Dividendes et revenus passifs</title><description>Les trois dates d&#x27;un dividende, rendement courant et rendement sur coût, la baisse du prix à la date ex-dividende, les pièges à rendement, le réinvestissement et le coût de base, la fiscalité canadienne et le remboursement de capital, et un tableau des revenus inspiré de getquin.</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-010.mp3" length="13542862" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-010</guid><pubDate>Tue, 01 Dec 2026 16:10:00 -0500</pubDate>
+<itunes:duration>14:06</itunes:duration><itunes:episode>10</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Épisode 9 : Devises et effets de change</title><description>Le rendement en deux étages, les taux des banques centrales importés en fichier, la marge de change cachée, devise de cotation contre exposition réelle, fonds couverts, gains en capital calculés en dollars canadiens et retenue sur les dividendes américains selon le compte.</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-009.mp3" length="13392393" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-009</guid><pubDate>Tue, 01 Dec 2026 16:05:00 -0500</pubDate>
+<itunes:duration>13:56</itunes:duration><itunes:episode>9</itunes:episode><itunes:explicit>false</itunes:explicit></item>
+<item><title>Épisode 8 : Mesurer la performance</title><description>Rendement pondéré dans le temps ou taux de rendement interne : pourquoi deux mesures, quand utiliser chacune, comparer à un indice de rendement total, décomposer la performance entre cours, dividendes, devises et frais, et ne jamais annualiser moins d&#x27;un an.</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-008.mp3" length="12919258" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-008</guid><pubDate>Tue, 01 Dec 2026 16:00:00 -0500</pubDate>
+<itunes:duration>13:27</itunes:duration><itunes:episode>8</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 7 : Les actifs hors bourse</title><description>Estimer honnêtement ce qui n&#x27;a pas de cours de bourse : immobilier (évaluation municipale, ventes comparables, frais de vente), hypothèque calculée selon les règles canadiennes, véhicules, objets de valeur, biens à l&#x27;étranger, cryptomonnaies, prêts aux proches et régimes de retraite, sans jamais de connexion.</description>
 <enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-007.mp3" length="13235235" type="audio/mpeg"/>
 <guid isPermaLink="false">coffre-fort-007</guid><pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
