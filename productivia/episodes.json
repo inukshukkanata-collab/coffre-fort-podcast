@@ -100,5 +100,54 @@
         "url": "http://workspaceupdates.googleblog.com/2026/11/new-study-enhancements-for-flashcards-in-Gemini-Notebook.html"
       }
     ]
+  },
+  {
+    "num": 3,
+    "titre": "Épisode 3 : Claude, Copilot et vos finances personnelles",
+    "description": "Nouvelle ligne éditoriale : fenêtre de six mois, priorité à Claude Pro et à Microsoft 365 Premium, accent sur les finances personnelles. Personal Finance dans Claude (à tester aux États-Unis, à surveiller au Canada et en France), Cowork dans chaque conversation pour préparer ses impôts (à tester), Copilot dans Excel avec Microsoft 365 Premium (à tester pour les abonnés), un flux de travail de fin de mois et le réglage des sujets sensibles dans la mémoire de Claude. Pas de conseil financier personnalisé.",
+    "date": "2026-12-01T10:30:00-05:00",
+    "fichier": "productivia-003.mp3",
+    "sources": [
+      {
+        "titre": "Anthropic : Introducing Personal Finance in Claude (5 nov. 2026)",
+        "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+      },
+      {
+        "titre": "Anthropic : aide Personal Finance",
+        "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-with-claude"
+      },
+      {
+        "titre": "Anthropic : Cowork et la discussion ne font plus qu'un (16 sept. 2026)",
+        "url": "https://claude.com/resources/articles/cowork-is-now-claude"
+      },
+      {
+        "titre": "Anthropic : aide Cowork dans Claude",
+        "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude"
+      },
+      {
+        "titre": "Anthropic : notes de version de Claude",
+        "url": "https://support.claude.com/en/articles/12138966-release-notes"
+      },
+      {
+        "titre": "Microsoft : Microsoft 365 Premium (Canada)",
+        "url": "https://www.microsoft.com/en-ca/microsoft-365/premium-upgrade"
+      },
+      {
+        "titre": "Microsoft : prix des offres pour particuliers",
+        "url": "https://www.microsoft.com/microsoft-365-copilot/pricing/individuals"
+      },
+      {
+        "titre": "Microsoft : présentation de Microsoft 365 Premium",
+        "url": "https://support.microsoft.com/en-US/Office/introducing-microsoft-365-premium"
+      },
+      {
+        "titre": "Microsoft : nouveautés de Copilot, octobre 2026",
+        "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what's-new-in-microsoft-copilot--october-2026/4568528"
+      },
+      {
+        "titre": "Microsoft : Copilot dans Excel pour la finance (25 juin 2026)",
+        "url": "https://microsoft.com/en-us/microsoft-365/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance"
+      }
+    ]
   }
 ]

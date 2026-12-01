@@ -13,3 +13,7 @@ Une ligne par outil : épisode, date de la nouveauté, verdict. Ne pas re-prése
 | 2 | Installer comme application (Anthropic) | Artefacts installés comme apps Mac / Windows | 2026-11-24 | À TESTER | Fin de la bêta, sécurité des permissions |
 | 2 | Serveurs MCP et CLI de Google Workspace (Google) | GA, paliers d'utilisation, contrôles d'administration | 2026-11-24 | À TESTER | Keep MCP ; obligation au 1er février 2027 ; facturation au 1er avril 2027 |
 | 2 | En bref : fiches Gemini Notebook ; fichiers et compétences des connecteurs Claude ; récapitulatif mensuel Claude | Nouveautés modestes | 2026-11-24 | (en bref) | — |
+| 3 | Personal Finance dans Claude (Anthropic) | Comptes reliés via Plaid, lecture seule, questions sur son argent | 2026-11-05 | À TESTER (É.-U.) / À SURVEILLER (Canada, France) | Ouverture hors des États-Unis |
+| 3 | Cowork dans chaque conversation Claude (Anthropic) | Tâches complètes, dossiers locaux, fichiers Excel avec formules, tâches planifiées | 2026-09-16 | À TESTER | — |
+| 3 | Copilot dans Excel avec Microsoft 365 Premium (Microsoft) | Budgets, tendances ; compétence de nettoyage des données (oct., offre incertaine) | 2026-10 | À TESTER (abonnés) / PAS PRIORITAIRE (seule raison) | Liste exacte des fonctions grand public ; Copilot Code pour Premium (« plus tard cette année ») |
+| 3 | Point confidentialité : sujets sensibles dans la mémoire de Claude | Réglage | 2026-08-25 | (point confidentialité) | — |

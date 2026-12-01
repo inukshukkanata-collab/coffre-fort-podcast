@@ -4,9 +4,15 @@
 Flux : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/feed.xml
 
 ## 0. La promesse (consignes de l'auditeur, à respecter strictement)
-Faire découvrir chaque jour jusqu'à **5 nouveaux outils d'IA** à travers des cas d'usage concrets de productivité personnelle. 15 à 20 minutes.
+Faire découvrir chaque jour jusqu'à **5 nouveaux outils ou nouvelles fonctionnalités d'IA** à travers des cas d'usage concrets de productivité personnelle. 15 à 20 minutes.
+
+**Ligne éditoriale ajustée le 1er décembre 2026 (demande de l'auditeur, à partir de l'épisode 3) :**
+- **Privilégier Claude (offre Pro) et Copilot dans Microsoft 365 (offre grand public Premium)**, pour que l'auditeur apprenne chaque jour de nouvelles fonctionnalités de ces deux abonnements. Viser au moins deux éléments sur trois issus de Claude Pro ou de Microsoft 365 Premium ; les autres outils restent possibles s'ils sont vraiment importants.
+- **Accent sur les finances personnelles et la gestion de patrimoine** (budget, dépenses, impôts, placements, allocation, dettes, retraite, paperasse du foyer), **sans s'y limiter** (courriel, documents, organisation, apprentissage…). Chaque fonctionnalité reçoit au moins un cas d'usage concret, idéalement financier, avec un exemple chiffré fictif quand c'est utile (étiquette CALCUL). Rappeler qu'il ne s'agit pas de conseil financier personnalisé.
+- L'auditeur vit au Canada (heure de l'Est) : toujours préciser la disponibilité au Canada et en France, et les prix en dollars canadiens quand la page officielle canadienne les donne.
+- Vérifier que la fonctionnalité est bien incluse dans l'offre visée (Pro pour Claude ; Premium grand public pour Microsoft, à ne pas confondre avec les licences professionnelles Microsoft 365 Copilot) ; sinon le dire (INCERTITUDE).
 - Sources, par ordre de préférence : 1. annonces officielles des éditeurs ; 2. documentation officielle ; 3. notes de version ; 4. pages tarifaires officielles ; 5. documentation sécurité / confidentialité ; 6. blogs techniques officiels ; 7. démonstrations officielles ; 8. tests indépendants reconnus si nécessaire. La presse sert seulement à **repérer** ; chaque fait cité doit être confirmé sur une source officielle (sinon : « selon tel média », et étiquette INCERTITUDE).
-- Priorité temporelle : dernières 24 h, puis 7 derniers jours, exceptionnellement 30 jours pour une nouveauté importante non encore traitée (vérifier `outils-traites.md`).
+- Fenêtre de découverte : **jusqu'à 6 mois** en arrière. Priorité aux nouveautés des dernières 24 h et 7 jours quand elles existent ; sinon, puiser dans les fonctionnalités des 6 derniers mois non encore traitées (vérifier `outils-traites.md`). Toujours dire à l'antenne la date de lancement.
 - **Ne jamais remplir artificiellement.** S'il n'y a pas cinq nouveautés réellement importantes, en présenter moins et le dire à l'antenne.
 - **Ne jamais inventer un prix.** Si non vérifiable sur la page tarifaire officielle : « Prix non vérifié au moment de l'enregistrement. »
 - Sécurité non publique : « Information de sécurité non trouvée dans les sources publiques consultées. »
@@ -17,14 +23,14 @@ Faire découvrir chaque jour jusqu'à **5 nouveaux outils d'IA** à travers des 
 - Lire `outils-traites.md` (ne pas répéter un outil sans nouveauté réelle ; revérifier les « À SURVEILLER ») et le script précédent pour le ton.
 
 ## 2. Veille (avant d'écrire)
-- Recherches web en mode « extended » : annonces IA des dernières 24 h et 7 jours (assistants, courriel, notes, agenda, documents, réunions, navigateurs, recherche, tâches, automatisation personnelle), plus les notes de version des grands éditeurs (OpenAI, Anthropic, Google / Gemini / Workspace, Microsoft 365 Copilot, Apple, Amazon, Notion, Mistral, Perplexity, etc.) et les nouveaux outils.
+- Commencer par les notes de version officielles de Claude (support.claude.com, article « Release notes ») et les nouveautés de Copilot grand public / Microsoft 365 Premium (blogue Microsoft Copilot, page Premium, centre d'aide), sur 6 mois ; puis recherches web en mode « extended » : annonces IA des dernières 24 h et 7 jours (assistants, courriel, notes, agenda, documents, réunions, navigateurs, recherche, tâches, automatisation personnelle), plus les notes de version des grands éditeurs (OpenAI, Anthropic, Google / Gemini / Workspace, Microsoft 365 Copilot, Apple, Amazon, Notion, Mistral, Perplexity, etc.) et les nouveaux outils.
 - Lire les pages officielles avec l'agent `web-fetch` (plusieurs URL par agent, demander des citations courtes, les dates exactes, et de signaler ce qui est absent). Ne jamais deviner une URL : seulement celles trouvées par la recherche.
-- Écarter : outils pour développeurs purs, levées de fonds, rumeurs, modèles sans usage concret, mises à jour mineures.
+- Écarter : fonctions réservées aux entreprises quand l'auditeur ne peut pas y accéder (sauf mention brève), outils pour développeurs purs, levées de fonds, rumeurs, modèles sans usage concret, mises à jour mineures.
 - Pour chaque outil retenu, remplir la fiche des 25 critères dans `sources/episode-NNN.md` (modèle : `sources/episode-001.md`) : nom et éditeur ; nouveauté exacte ; date ; problème résolu ; cible ; cas concret ; avant / après ; maturité ; géographie ; Mac / Windows / Web / mobile ; intégrations ; prix ; essai ; limites gratuites ; sécurité ; confidentialité ; entraînement sur les données ; stockage ; conformité ; limites techniques ; limites opérationnelles ; risques ; apprentissage ; intérêt ; verdict À TESTER / À SURVEILLER / PAS PRIORITAIRE. Lister aussi les candidats écartés et pourquoi.
 
 ## 3. Script : `scripts/episode-NNN.md`
 - Français, deux animateurs : ANTOINE et CAMILLE. Une réplique par ligne : `ANTOINE: texte` ou `CAMILLE: texte`. Sections `## Titre` (virgule musicale entre sections).
-- Structure : ouverture (rappel de la méthode en 3 phrases, combien d'outils aujourd'hui et pourquoi) ; une section par outil couvrant les 25 critères à l'oral, verdict à la fin ; éventuellement un « point confidentialité » ; conclusion avec récapitulatif des verdicts et ce qu'on suivra demain.
+- Structure : ouverture (rappel de la méthode en 3 phrases, combien d'outils aujourd'hui et pourquoi) ; une section par outil couvrant les 25 critères à l'oral, verdict à la fin ; si utile, un « flux de travail de la semaine » qui enchaîne les fonctionnalités sur un cas financier concret (modèle : épisode 3) et un « point confidentialité » ; conclusion avec récapitulatif des verdicts et ce qu'on suivra demain.
 - 3 000 à 3 200 mots de répliques : environ 15 min 30 à 16 min 30 avec Gemini, 19 à 20 min avec Supertonic (repli). `grep -E "^(ANTOINE|CAMILLE):" scripts/episode-NNN.md | wc -w`
 - Écrire pour l'oreille : pas de listes, pas d'URL, pas de symboles ; sigles espacés (« M C P », « C S V ») ; dates et prix en toutes lettres ; devise toujours précisée (dollars américains, euros…).
 
