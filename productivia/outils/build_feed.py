@@ -1,0 +1,44 @@
+"""Génère feed.xml pour Productiv'IA (émission distincte de Coffre-Fort).
+Usage : python3 outils/build_feed.py <dossier productivia> <url_base>
+Le dossier contient cover.jpg, episodes/*.mp3, episodes.json
+(liste : num, titre, description, date ISO, fichier, sources [liste de {titre, url}])."""
+import json, os, sys, subprocess, html
+from email.utils import format_datetime
+from datetime import datetime
+site, base = sys.argv[1], sys.argv[2].rstrip('/')
+eps = json.load(open(os.path.join(site, 'episodes.json'), encoding='utf-8'))
+def dur(p):
+    return int(float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', p])))
+def cdata(s):
+    return '<![CDATA[' + s.replace(']]>', ']]]]><![CDATA[>') + ']]>'
+items = []
+for e in sorted(eps, key=lambda e: e['num'], reverse=True):
+    p = os.path.join(site, 'episodes', e['fichier']); d = dur(p)
+    src = e.get('sources', [])
+    txt = e['description'] + ('\n\nSources :\n' + '\n'.join(f"- {s['titre']} : {s['url']}" for s in src) if src else '')
+    rich = '<p>' + html.escape(e['description']) + '</p>' + (
+        '<p>Sources :</p><ul>' + ''.join(f'<li><a href="{html.escape(s["url"])}">{html.escape(s["titre"])}</a></li>' for s in src) + '</ul>' if src else '')
+    items.append(f'''<item><title>{html.escape(e["titre"])}</title>
+<description>{html.escape(txt)}</description><content:encoded>{cdata(rich)}</content:encoded>
+<itunes:summary>{html.escape(e["description"])}</itunes:summary>
+<enclosure url="{base}/episodes/{e["fichier"]}" length="{os.path.getsize(p)}" type="audio/mpeg"/>
+<guid isPermaLink="false">productivia-{e["num"]:03d}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
+<itunes:duration>{d}</itunes:duration><itunes:episode>{e["num"]}</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item>''')
+desc = ("Chaque jour, jusqu'à cinq nouveaux outils d'intelligence artificielle pour la productivité personnelle, "
+        "présentés à travers des cas d'usage concrets. Sources officielles uniquement (annonces, documentation, notes de version, "
+        "pages tarifaires, pages sécurité), faits vérifiés distingués des déclarations des éditeurs, aucun prix inventé, "
+        "et un verdict pour chaque outil : à tester, à surveiller ou pas prioritaire.")
+feed = f'''<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<channel><title>Productiv'IA</title><link>{base}/</link><language>fr</language>
+<atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>
+<description>{html.escape(desc)}</description><itunes:summary>{html.escape(desc)}</itunes:summary>
+<itunes:subtitle>5 outils d'IA par jour, cas d'usage concrets, sources vérifiées</itunes:subtitle>
+<itunes:author>Productiv'IA</itunes:author><itunes:image href="{base}/cover.jpg"/>
+<image><url>{base}/cover.jpg</url><title>Productiv'IA</title><link>{base}/</link></image>
+<itunes:category text="Technology"/><itunes:category text="Business"/>
+<itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+{chr(10).join(items)}
+</channel></rss>'''
+open(os.path.join(site, 'feed.xml'), 'w', encoding='utf-8').write(feed)
+print('feed.xml :', len(eps), 'épisode(s)')

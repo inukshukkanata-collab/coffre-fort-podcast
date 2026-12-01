@@ -1,0 +1,58 @@
+# Guide de production d'un épisode de Productiv'IA
+
+Émission distincte de Coffre-Fort, dans le même dépôt (dossier `productivia/`). Exécuté chaque jour par une tâche planifiée, pour un envoi vers 17 h (heure de l'Est).
+Flux : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/feed.xml
+
+## 0. La promesse (consignes de l'auditeur, à respecter strictement)
+Faire découvrir chaque jour jusqu'à **5 nouveaux outils d'IA** à travers des cas d'usage concrets de productivité personnelle. 15 à 20 minutes.
+- Sources, par ordre de préférence : 1. annonces officielles des éditeurs ; 2. documentation officielle ; 3. notes de version ; 4. pages tarifaires officielles ; 5. documentation sécurité / confidentialité ; 6. blogs techniques officiels ; 7. démonstrations officielles ; 8. tests indépendants reconnus si nécessaire. La presse sert seulement à **repérer** ; chaque fait cité doit être confirmé sur une source officielle (sinon : « selon tel média », et étiquette INCERTITUDE).
+- Priorité temporelle : dernières 24 h, puis 7 derniers jours, exceptionnellement 30 jours pour une nouveauté importante non encore traitée (vérifier `outils-traites.md`).
+- **Ne jamais remplir artificiellement.** S'il n'y a pas cinq nouveautés réellement importantes, en présenter moins et le dire à l'antenne.
+- **Ne jamais inventer un prix.** Si non vérifiable sur la page tarifaire officielle : « Prix non vérifié au moment de l'enregistrement. »
+- Sécurité non publique : « Information de sécurité non trouvée dans les sources publiques consultées. »
+- À l'oral, étiquettes explicites : « Fait vérifié : … », « Déclaration de l'éditeur : … » (+ dire si un benchmark indépendant existe), « Résultat indépendant : … », « Calcul : … », « Hypothèse : … », « Incertitude : … ».
+
+## 1. Numéro et continuité
+- N = (plus grand `num` dans `episodes.json`) + 1. Si un épisode porte déjà la date du jour (heure de l'Est), ne rien faire.
+- Lire `outils-traites.md` (ne pas répéter un outil sans nouveauté réelle ; revérifier les « À SURVEILLER ») et le script précédent pour le ton.
+
+## 2. Veille (avant d'écrire)
+- Recherches web en mode « extended » : annonces IA des dernières 24 h et 7 jours (assistants, courriel, notes, agenda, documents, réunions, navigateurs, recherche, tâches, automatisation personnelle), plus les notes de version des grands éditeurs (OpenAI, Anthropic, Google / Gemini / Workspace, Microsoft 365 Copilot, Apple, Amazon, Notion, Mistral, Perplexity, etc.) et les nouveaux outils.
+- Lire les pages officielles avec l'agent `web-fetch` (plusieurs URL par agent, demander des citations courtes, les dates exactes, et de signaler ce qui est absent). Ne jamais deviner une URL : seulement celles trouvées par la recherche.
+- Écarter : outils pour développeurs purs, levées de fonds, rumeurs, modèles sans usage concret, mises à jour mineures.
+- Pour chaque outil retenu, remplir la fiche des 25 critères dans `sources/episode-NNN.md` (modèle : `sources/episode-001.md`) : nom et éditeur ; nouveauté exacte ; date ; problème résolu ; cible ; cas concret ; avant / après ; maturité ; géographie ; Mac / Windows / Web / mobile ; intégrations ; prix ; essai ; limites gratuites ; sécurité ; confidentialité ; entraînement sur les données ; stockage ; conformité ; limites techniques ; limites opérationnelles ; risques ; apprentissage ; intérêt ; verdict À TESTER / À SURVEILLER / PAS PRIORITAIRE. Lister aussi les candidats écartés et pourquoi.
+
+## 3. Script : `scripts/episode-NNN.md`
+- Français, deux animateurs : ANTOINE et CAMILLE. Une réplique par ligne : `ANTOINE: texte` ou `CAMILLE: texte`. Sections `## Titre` (virgule musicale entre sections).
+- Structure : ouverture (rappel de la méthode en 3 phrases, combien d'outils aujourd'hui et pourquoi) ; une section par outil couvrant les 25 critères à l'oral, verdict à la fin ; éventuellement un « point confidentialité » ; conclusion avec récapitulatif des verdicts et ce qu'on suivra demain.
+- 2 600 à 3 000 mots de répliques (15 à 20 min). `grep -E "^(ANTOINE|CAMILLE):" scripts/episode-NNN.md | wc -w`
+- Écrire pour l'oreille : pas de listes, pas d'URL, pas de symboles ; sigles espacés (« M C P », « C S V ») ; dates et prix en toutes lettres ; devise toujours précisée (dollars américains, euros…).
+
+## 4. Audio
+```
+pip install -q supertonic piper-tts
+mkdir -p /tmp/tts && cd /tmp/tts
+for v in fr_FR-siwis-medium fr_FR-tom-medium; do
+  curl -sL -o $v.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-$v.tar.bz2 && tar xjf $v.tar.bz2
+done
+cd <dépôt>/productivia
+VOICES_DIR=/tmp/tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/productivia-NNN.mp3 "Productiv'IA, épisode N : <titre>" N
+ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/productivia-NNN.mp3
+```
+- Voix fixes Supertonic 3 (ANTOINE = M2, CAMILLE = F2), repli Piper automatique. Habillage musical propre à l'émission (`outils/musique.py`, fa majeur).
+- Durée visée 15 à 20 min ; sinon ajuster le script et régénérer.
+- Enrichir la table de prononciation `SUB` de `outils/gen_audio.py` pour chaque nouveau nom anglais (ordre : expressions longues avant les mots courts).
+
+## 5. Publication
+- Ajouter à `episodes.json` : `{"num": N, "titre": "Épisode N : <titre>", "description": "<2 à 3 phrases avec les outils et leurs verdicts>", "date": "<AAAA-MM-JJ>T17:00:00-05:00", "fichier": "productivia-NNN.mp3", "sources": [{"titre": "...", "url": "..."}]}` (-04:00 en heure d'été). Les sources (officielles en priorité) apparaissent dans la description de l'épisode.
+- Mettre à jour `outils-traites.md`.
+- `python3 outils/build_feed.py . https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia`
+- Commit (« Productiv'IA, épisode N : <titre> ») et push sur `main`. GitHub Pages publie en une à deux minutes. Vérifier que le MP3 et le flux répondent HTTP 200.
+
+## 6. E-mail
+- Gmail `send_message` à inukshuk.kanata@gmail.com uniquement.
+- Objet : `Productiv'IA, épisode N : <titre>`
+- Corps en texte brut : une phrase d'intro avec la durée et le nombre d'outils, le lien direct
+  `https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/episodes/productivia-NNN.mp3`,
+  « Au programme » avec un tiret par outil (nom, éditeur, verdict), puis les sources principales.
+- Pas de pièce jointe (refusées dans cet environnement) : envoyer le lien.
