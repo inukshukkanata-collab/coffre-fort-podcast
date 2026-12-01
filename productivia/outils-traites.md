@@ -20,3 +20,11 @@ Une ligne par outil : épisode, date de la nouveauté, verdict. Ne pas re-prése
 | 4 | Claude Docs, Slides et Design dans les conversations (Anthropic) | Documents, présentations, visuels ; exports Word, PowerPoint, PDF, Google | 2026-09-16 | À TESTER | — |
 | 4 | Claude Duet (Anthropic) | Agent proactif, briefing, validation avant action | 2026-10-21 | À SURVEILLER (Canada, France) | Ouverture au Canada ; fin de la préversion |
 | 4 | Astuce : modifier un brouillon sur place (Anthropic) | Surligner pour ne modifier qu'un passage | 2026-06-12 | (astuce) | — |
+| 5 | Applications ouvertes en entier dans Claude (Anthropic) | Notion, Confluence, Box, Canva, Adobe… à côté de la conversation, Claude travaille dedans | 2026-11-10 | À TESTER | Figma, Harvey, Shopify ; mobile |
+| 5 | Compétences personnalisées de Claude (Anthropic) | Compétences importées en zip ou enregistrées à l'écran (Mac) | 2026-10-30 | À TESTER | Enregistrement sur Windows |
+| 6 | Mémoire de Claude en sujets, recherche, mémoire par projet (Anthropic) | Sujets modifiables, révision en arrière-plan, exclusions | 2026-07-10 / 2026-08-25 | À TESTER | — |
+| 6 | Rappels de pause et heures calmes (Anthropic) | Bien-être : rappels, heures calmes, récapitulatif | 2026-07-09 | À TESTER | Fin de la bêta ; suppression des anciens récapitulatifs dès le 7 déc. |
+| 6 | Astuce : canal de mise à jour de Claude Desktop (Anthropic) | Stable / Dernière version | 2026-11-17 | (astuce) | — |
+| 7 | Tâches dans Gemini (Google) | Mode Tâche gratuit dans 6 pays dont le Canada ; appels, textos, paiements aux É.-U. | 2026-11-17 | À TESTER (Canada) / À SURVEILLER (avancé, France) | Fonctions avancées au Canada |
+| 7 | Sites interactifs dans Gemini Notebook (Google) | « make me a site » à partir des sources | 2026-11-16 | À TESTER | Mobile ; mise à jour automatique |
+| 7 | En bref : Live Dictation et Space dans ChatGPT (OpenAI) | Source secondaire | 2026-11-18 / 2026-11-20 | (en bref, à vérifier) | Lire les notes de version officielles |

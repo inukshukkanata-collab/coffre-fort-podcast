@@ -211,5 +211,55 @@
     "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
    }
   ]
+ },
+ {
+  "num": 6,
+  "titre": "Épisode 6 : Ce que Claude retient de vous, et le temps que vous lui donnez",
+  "description": "La mémoire de Claude en sujets modifiables, la recherche dans les anciennes conversations et la mémoire par projet, avec six cas pratiques et ce que Claude ne retient jamais (à reprendre en main). Puis les rappels de pause et les heures calmes (à tester). Plus le canal de mise à jour de l'application de bureau et un audit de mémoire mensuel en quinze minutes.",
+  "date": "2026-12-01T15:45:00-05:00",
+  "fichier": "productivia-006.mp3",
+  "sources": [
+   {
+    "titre": "Anthropic : notes de version de Claude",
+    "url": "https://support.claude.com/en/articles/12138966-release-notes"
+   },
+   {
+    "titre": "Anthropic : recherche dans les conversations et mémoire",
+    "url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context"
+   },
+   {
+    "titre": "Anthropic : rappels de pause et heures calmes",
+    "url": "https://support.claude.com/en/articles/15672868-set-break-reminders-and-quiet-hours"
+   },
+   {
+    "titre": "Anthropic : récapitulatif mensuel",
+    "url": "https://support.claude.com/en/articles/15672559-see-your-monthly-recap"
+   },
+   {
+    "titre": "Anthropic : installer Claude Desktop (canal de mise à jour)",
+    "url": "https://support.claude.com/en/articles/10065433-install-claude-desktop"
+   }
+  ]
+ },
+ {
+  "num": 7,
+  "titre": "Épisode 7 : Gemini passe de la discussion à l'action",
+  "description": "Les tâches dans Gemini, gratuites au Canada depuis le 17 novembre : trois cas pratiques et une méthode pour formuler une tâche (à tester au Canada ; appels, textos et paiements réservés aux États-Unis, à surveiller). Puis Gemini Notebook, qui transforme vos sources en sites interactifs (à tester). En bref, la dictée en direct et Space dans ChatGPT (source secondaire), et comment choisir entre Gemini et Claude.",
+  "date": "2026-12-01T16:00:00-05:00",
+  "fichier": "productivia-007.mp3",
+  "sources": [
+   {
+    "titre": "Google : Put Gemini to work for you (17 nov. 2026)",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/"
+   },
+   {
+    "titre": "Google Workspace Updates : sites interactifs dans Gemini Notebook (18 nov. 2026)",
+    "url": "http://workspaceupdates.googleblog.com/2026/11/transform-your-notes-and-research-into-dynamic-tools-with-Gemini-Notebook.html"
+   },
+   {
+    "titre": "Releasebot : notes de version de ChatGPT (source secondaire)",
+    "url": "https://releasebot.io/updates/openai/chatgpt"
+   }
+  ]
  }
 ]
