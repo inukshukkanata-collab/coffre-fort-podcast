@@ -3,7 +3,9 @@
 Partagé par Coffre-Fort et Productiv'IA. Aucune clé dans ce fichier ni dans le dépôt :
 - soit la clé est enregistrée comme secret réseau de l'environnement cloud
   (hôte generativelanguage.googleapis.com, en-tête x-goog-api-key) et le proxy l'ajoute ;
-- soit la variable d'environnement GEMINI_API_KEY est définie (tests locaux).
+- soit les variables d'environnement GEMINI_API_KEY (et éventuellement GEMINI_API_KEY_2, une seconde clé
+  d'un autre projet Google pour doubler le quota gratuit) sont définies dans l'environnement cloud.
+Ordre d'essai : modèle 3.8 avec la clé 1, puis la clé 2, puis modèle 3.1 avec la clé 1, puis la clé 2.
 
 synthesize(chunks, voices) -> liste de tableaux numpy mono float32 à 44,1 kHz, un par bloc.
   chunks : liste de blocs, chaque bloc = liste de (locuteur, texte), locuteur tel que dans `voices`.
@@ -43,10 +45,18 @@ def _body(model, lines, voices):
     return {'contents': [{'role': 'user', 'parts': parts}], 'generationConfig': gen}
 
 
-def _call(model, lines, voices):
+def _keys():
+    """Clés disponibles, dans l'ordre : GEMINI_API_KEY puis GEMINI_API_KEY_2. Sans variable, une seule
+    « clé » vide : le secret réseau de l'environnement ajoute alors l'en-tête."""
+    ks = [os.environ.get(v, '').strip() for v in ('GEMINI_API_KEY', 'GEMINI_API_KEY_2')]
+    ks = [k for k in ks if k]
+    return ks or ['']
+
+
+def _call(model, lines, voices, key=''):
     headers = {'Content-Type': 'application/json'}
-    if os.environ.get('GEMINI_API_KEY'):
-        headers['x-goog-api-key'] = os.environ['GEMINI_API_KEY']
+    if key:
+        headers['x-goog-api-key'] = key
     req = urllib.request.Request(API.format(model), data=json.dumps(_body(model, lines, voices)).encode(),
                                  headers=headers)
     try:
@@ -77,15 +87,20 @@ def synthesize(chunks, voices, log=print):
     if len(voices) != 2:
         raise GeminiError('il faut exactement deux locuteurs')
     errors = []
-    for model in MODELS:
-        out = []
+    keys = _keys()
+    combos = [(m, k, n + 1) for m in MODELS for n, k in enumerate(keys)]
+    done = {}                                    # blocs déjà réussis par modèle (une autre clé, même rendu)
+    for model, key, kn in combos:
+        out = done.setdefault(model, [])
         try:
             for i, lines in enumerate(chunks):
+                if i < len(out):
+                    continue
                 for attempt in range(2):
                     try:
                         t0 = time.time()
-                        out.append(_call(model, lines, voices))
-                        log(f'Gemini {model} : bloc {i + 1}/{len(chunks)} en {time.time() - t0:.0f} s')
+                        out.append(_call(model, lines, voices, key))
+                        log(f'Gemini {model} (clé {kn}) : bloc {i + 1}/{len(chunks)} en {time.time() - t0:.0f} s')
                         break
                     except GeminiError as e:
                         if 'HTTP 429' in str(e) and 'PerDay' not in str(e) and attempt == 0:   # limite par minute : on patiente une fois
@@ -98,10 +113,9 @@ def synthesize(chunks, voices, log=print):
                         raise
             return out
         except GeminiError as e:
-            errors.append(str(e))
-            log(f'AVERTISSEMENT : {e}')
-            if 'HTTP 401' in str(e) or 'HTTP 403' in str(e):
-                break                                              # clé absente ou refusée : inutile d'insister
+            errors.append(f'clé {kn} : {e}')
+            log(f'AVERTISSEMENT (clé {kn}) : {str(e)[:300]}')
+            # Clé refusée ou quota du jour épuisé : on passe à la clé suivante, puis au modèle suivant.
     raise GeminiError(' | '.join(errors))
 
 

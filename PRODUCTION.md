@@ -39,7 +39,7 @@ cd <dépôt>
 VOICES_DIR=/tmp/tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/coffre-fort-NNN.mp3 "Coffre-Fort, épisode N : <titre>" N
 ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/coffre-fort-NNN.mp3
 ```
-- Quota gratuit Gemini : 10 requêtes par jour et par modèle, partagé avec Productiv'IA. Ne générer qu'une fois si possible ; une régénération coûte deux requêtes de plus.
+- Quota gratuit Gemini : 10 requêtes par jour et par modèle et par clé, partagé avec Productiv'IA. Une seconde clé (variable GEMINI_API_KEY_2) prend le relais automatiquement quand la première est épuisée. Ne générer qu'une fois si possible ; une régénération coûte deux requêtes de plus.
 - Compter environ 2 à 5 minutes avec Gemini (deux requêtes), 4 à 5 minutes en repli Supertonic.
 - La dernière ligne affichée indique le moteur utilisé (`moteur : gemini`, `moteur : supertonic` ou `moteur : piper`). Si ce n'est pas Gemini, publier quand même et le signaler en une phrase dans le résumé final de l'exécution (pas dans l'e-mail).
 - Montage automatique (rien à faire) : générique d'ouverture et de fin, courte virgule musicale entre les blocs (Gemini) ou à chaque `## Titre` (repli), réactions courtes (quatre mots ou moins) qui chevauchent légèrement la réplique précédente, silences variés. D'où l'intérêt d'écrire de vraies réactions courtes sur leur propre ligne.
