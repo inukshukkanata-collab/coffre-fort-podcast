@@ -14,9 +14,10 @@ for e in sorted(eps, key=lambda e: e['num'], reverse=True):
     items.append(f'''<item><title>{html.escape(e["titre"])}</title><description>{html.escape(e["description"] + chr(10) + chr(10) + "Partager cet épisode : " + base + "/e/" + format(e["num"], "03d") + ".html")}</description>
 <enclosure url="{base}/episodes/{e["fichier"]}" length="{os.path.getsize(p)}" type="audio/mpeg"/>
 <guid isPermaLink="false">coffre-fort-{e["num"]:03d}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
+<content:encoded><![CDATA[<p>{html.escape(e["description"])}</p><p><a href="{base}/e/{e["num"]:03d}.html">Partager cet épisode</a></p>]]></content:encoded>
 <itunes:duration>{d//60}:{d%60:02d}</itunes:duration><itunes:episode>{e["num"]}</itunes:episode><itunes:explicit>false</itunes:explicit></item>''')
 feed = f'''<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel><title>Coffre-Fort</title><link>{base}/</link><language>fr-ca</language>
 <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.
