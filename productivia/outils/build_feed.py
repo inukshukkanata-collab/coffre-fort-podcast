@@ -16,8 +16,9 @@ durees = {}
 for e in sorted(eps, key=lambda e: e['num'], reverse=True):
     p = os.path.join(site, 'episodes', e['fichier']); d = dur(p); durees[e['num']] = d
     src = e.get('sources', [])
-    txt = e['description'] + ('\n\nSources :\n' + '\n'.join(f"- {s['titre']} : {s['url']}" for s in src) if src else '')
-    rich = '<p>' + html.escape(e['description']) + '</p>' + (
+    part = f"{base}/e/{e['num']:03d}.html"
+    txt = e['description'] + f'\n\nPartager cet épisode : {part}' + ('\n\nSources :\n' + '\n'.join(f"- {s['titre']} : {s['url']}" for s in src) if src else '')
+    rich = '<p>' + html.escape(e['description']) + '</p>' + f'<p><a href="{part}">Partager cet épisode</a></p>' + (
         '<p>Sources :</p><ul>' + ''.join(f'<li><a href="{html.escape(s["url"])}">{html.escape(s["titre"])}</a></li>' for s in src) + '</ul>' if src else '')
     items.append(f'''<item><title>{html.escape(e["titre"])}</title>
 <description>{html.escape(txt)}</description><content:encoded>{cdata(rich)}</content:encoded>

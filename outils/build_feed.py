@@ -11,7 +11,7 @@ items = []
 durees = {}
 for e in sorted(eps, key=lambda e: e['num'], reverse=True):
     p = os.path.join(site, 'episodes', e['fichier']); d = dur(p); durees[e['num']] = d
-    items.append(f'''<item><title>{html.escape(e["titre"])}</title><description>{html.escape(e["description"])}</description>
+    items.append(f'''<item><title>{html.escape(e["titre"])}</title><description>{html.escape(e["description"] + chr(10) + chr(10) + "Partager cet épisode : " + base + "/e/" + format(e["num"], "03d") + ".html")}</description>
 <enclosure url="{base}/episodes/{e["fichier"]}" length="{os.path.getsize(p)}" type="audio/mpeg"/>
 <guid isPermaLink="false">coffre-fort-{e["num"]:03d}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
 <itunes:duration>{d//60}:{d%60:02d}</itunes:duration><itunes:episode>{e["num"]}</itunes:episode><itunes:explicit>false</itunes:explicit></item>''')
