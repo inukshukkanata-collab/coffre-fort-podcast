@@ -8,9 +8,10 @@ eps = json.load(open(os.path.join(site, 'episodes.json'), encoding='utf-8'))
 def dur(p):
     return int(float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p])))
 items = []
+durees = {}
 for e in sorted(eps, key=lambda e: e['num'], reverse=True):
-    p = os.path.join(site, 'episodes', e['fichier']); d = dur(p)
-    items.append(f'''<item><title>{html.escape(e["titre"])}</title><description>{html.escape(e["description"])}</description>
+    p = os.path.join(site, 'episodes', e['fichier']); d = dur(p); durees[e['num']] = d
+    items.append(f'''<item><title>{html.escape(e["titre"])}</title><description>{html.escape(e["description"] + chr(10) + chr(10) + "Partager cet épisode : " + base + "/e/" + format(e["num"], "03d") + ".html")}</description>
 <enclosure url="{base}/episodes/{e["fichier"]}" length="{os.path.getsize(p)}" type="audio/mpeg"/>
 <guid isPermaLink="false">coffre-fort-{e["num"]:03d}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
 <itunes:duration>{d//60}:{d%60:02d}</itunes:duration><itunes:episode>{e["num"]}</itunes:episode><itunes:explicit>false</itunes:explicit></item>''')
@@ -25,3 +26,8 @@ feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 </channel></rss>'''
 open(os.path.join(site, 'feed.xml'), 'w', encoding='utf-8').write(feed)
 print('feed.xml:', len(eps), 'épisode(s)')
+
+# Pages web de partage (index.html et e/NNN.html)
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from pages import build_pages
+build_pages(site, base, 'coffre-fort', eps, durees, '')

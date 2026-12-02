@@ -12,11 +12,13 @@ def dur(p):
 def cdata(s):
     return '<![CDATA[' + s.replace(']]>', ']]]]><![CDATA[>') + ']]>'
 items = []
+durees = {}
 for e in sorted(eps, key=lambda e: e['num'], reverse=True):
-    p = os.path.join(site, 'episodes', e['fichier']); d = dur(p)
+    p = os.path.join(site, 'episodes', e['fichier']); d = dur(p); durees[e['num']] = d
     src = e.get('sources', [])
-    txt = e['description'] + ('\n\nSources :\n' + '\n'.join(f"- {s['titre']} : {s['url']}" for s in src) if src else '')
-    rich = '<p>' + html.escape(e['description']) + '</p>' + (
+    part = f"{base}/e/{e['num']:03d}.html"
+    txt = e['description'] + f'\n\nPartager cet épisode : {part}' + ('\n\nSources :\n' + '\n'.join(f"- {s['titre']} : {s['url']}" for s in src) if src else '')
+    rich = '<p>' + html.escape(e['description']) + '</p>' + f'<p><a href="{part}">Partager cet épisode</a></p>' + (
         '<p>Sources :</p><ul>' + ''.join(f'<li><a href="{html.escape(s["url"])}">{html.escape(s["titre"])}</a></li>' for s in src) + '</ul>' if src else '')
     items.append(f'''<item><title>{html.escape(e["titre"])}</title>
 <description>{html.escape(txt)}</description><content:encoded>{cdata(rich)}</content:encoded>
@@ -42,3 +44,8 @@ feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 </channel></rss>'''
 open(os.path.join(site, 'feed.xml'), 'w', encoding='utf-8').write(feed)
 print('feed.xml :', len(eps), 'épisode(s)')
+
+# Pages web de partage (index.html et e/NNN.html)
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'outils'))
+from pages import build_pages
+build_pages(site, base, 'productivia', eps, durees, '../')
