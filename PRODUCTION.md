@@ -1,6 +1,6 @@
 # Guide de production d'un épisode de Coffre-Fort
 
-Exécuté chaque jour vers 16 h 30 (heure de l'Est) par une tâche planifiée, pour un envoi vers 17 h. Tout se fait dans ce dépôt.
+Exécuté chaque jour vers 15 h 12 (heure de l'Est) par une tâche planifiée, pour un envoi avant 17 h. Cadence (demande de l'utilisateur du 2 décembre 2026) : un seul épisode d'environ 20 minutes par jour. Tout se fait dans ce dépôt.
 
 ## 1. Choisir l'épisode
 - Garde-fou « un seul épisode par jour » : la date du jour s'entend en heure de l'Est (`TZ=America/Toronto date +%F`), comparée aux dix premiers caractères du champ `date` de `episodes.json` (qui sont déjà en heure de l'Est). Ne jamais utiliser la date UTC : un épisode envoyé en soirée porte une date UTC du lendemain.
@@ -11,8 +11,8 @@ Exécuté chaque jour vers 16 h 30 (heure de l'Est) par une tâche planifiée, p
 ## 2. Écrire le script : `scripts/episode-NNN.md`
 - Français, deux animateurs : THOMAS et ÉLISE. Une réplique par ligne au format `THOMAS: texte` ou `ÉLISE: texte`.
 - Sections avec `## Titre` (une pause est insérée entre sections).
-- 2 800 à 3 000 mots de répliques (environ 15 minutes avec les voix Gemini : 2 564 mots donnent 13 min 15 s ; en repli Supertonic, l'épisode durera un peu plus, c'est accepté). Vérifier avec : `grep -E "^(THOMAS|ÉLISE):" scripts/episode-NNN.md | wc -w`
-- Structure : ouverture et rappel de l'épisode précédent ; 4 à 6 sections de fond, concrètes et exactes ; exemple concret ; conclusion avec résumé et annonce du sujet N+1.
+- 3 700 à 3 900 mots de répliques (environ 20 minutes avec les voix Gemini : 2 564 mots donnent 13 min 15 s). Vérifier avec : `grep -E "^(THOMAS|ÉLISE):" scripts/episode-NNN.md | wc -w`
+- Structure : ouverture et rappel de l'épisode précédent ; 5 à 7 sections de fond, concrètes et exactes ; exemple concret ; conclusion avec résumé et annonce du sujet N+1.
 - Principes à respecter : 100 % local sur Mac, aucune donnée ne sort, aucune connexion aux institutions financières ; IA locale et explicable ; pas de conseil financier personnalisé.
 - Écrire pour l'oreille : pas de listes à puces, pas de symboles, pas d'URL ; écrire les sigles avec des espaces (« C S V ») et les nombres en toutes lettres quand c'est ambigu.
 
@@ -26,9 +26,8 @@ Exécuté chaque jour vers 16 h 30 (heure de l'Est) par une tâche planifiée, p
 - Ponctuation utile à la voix : « ? » pour une vraie intonation de question, « … » pour une hésitation, « ! » avec parcimonie. Pas de parenthèses ni de tirets incises (la voix ne les rend pas).
 
 ## 3. Générer l'audio
-Moteur principal : **Gemini TTS** (Google AI Studio, offre gratuite), qui joue tout le dialogue à deux voix de façon expressive : Thomas = voix Charon, Élise = voix Aoede (`outils/gemini_tts.py`, modèle `gemini-3.8-flash-tts`, puis `gemini-3.1-flash-tts-preview`). La clé n'est jamais dans le dépôt : elle est enregistrée comme secret réseau de l'environnement cloud (hôte `generativelanguage.googleapis.com`, en-tête `x-goog-api-key`) et ajoutée automatiquement aux requêtes. Ne jamais demander, afficher ni écrire la clé.
-Repli automatique si Gemini échoue (clé absente, quota épuisé, erreur) : Supertonic 3, puis Piper. L'épisode part quand même.
-Si la consigne de la tâche planifiée parle encore de « Piper via outils/gen_audio.py », elle désigne ce même script : suivre les commandes ci-dessous telles quelles et ne pas forcer `TTS_ENGINE`.
+Moteur principal : **Gemini TTS** (Google AI Studio, offre gratuite), qui joue tout le dialogue à deux voix de façon expressive : Thomas = voix Charon, Élise = voix Aoede (`outils/gemini_tts.py`, modèle `gemini-3.8-flash-tts` uniquement). La clé n'est jamais dans le dépôt : elle est enregistrée comme secret réseau de l'environnement cloud (hôte `generativelanguage.googleapis.com`, en-tête `x-goog-api-key`) et ajoutée automatiquement aux requêtes. Ne jamais demander, afficher ni écrire la clé.
+Règle stricte de l'utilisateur : uniquement les voix Gemini 3.8 de l'émission. Toujours lancer l'audio avec `TTS_ENGINE=gemini GEMINI_TTS_MODELS=gemini-3.8-flash-tts` : aucun repli sur Gemini 3.1, Supertonic ou Piper. Si toutes les clés sont épuisées, ne pas publier l'épisode et le signaler dans le résumé final.
 ```
 pip install -q supertonic piper-tts
 mkdir -p /tmp/tts && cd /tmp/tts
@@ -36,14 +35,14 @@ for v in fr_FR-siwis-medium fr_FR-tom-medium; do
   curl -sL -o $v.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-$v.tar.bz2 && tar xjf $v.tar.bz2
 done
 cd <dépôt>
-VOICES_DIR=/tmp/tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/coffre-fort-NNN.mp3 "Coffre-Fort, épisode N : <titre>" N
+TTS_ENGINE=gemini GEMINI_TTS_MODELS=gemini-3.8-flash-tts VOICES_DIR=/tmp/tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/coffre-fort-NNN.mp3 "Coffre-Fort, épisode N : <titre>" N
 ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/coffre-fort-NNN.mp3
 ```
 - Quota gratuit Gemini : 10 requêtes par jour et par modèle et par clé, partagé avec Productiv'IA. Une seconde clé (variable GEMINI_API_KEY_2) prend le relais automatiquement quand la première est épuisée. Ne générer qu'une fois si possible ; une régénération coûte deux requêtes de plus.
-- Compter environ 2 à 5 minutes avec Gemini (deux requêtes), 4 à 5 minutes en repli Supertonic.
-- La dernière ligne affichée indique le moteur utilisé (`moteur : gemini`, `moteur : supertonic` ou `moteur : piper`). Si ce n'est pas Gemini, publier quand même et le signaler en une phrase dans le résumé final de l'exécution (pas dans l'e-mail).
+- Compter environ 3 à 6 minutes avec Gemini.
+- La dernière ligne affichée indique le moteur utilisé (`moteur : gemini`, `moteur : supertonic` ou `moteur : piper`). Elle doit être `moteur : gemini` ; sinon, ne pas publier.
 - Montage automatique (rien à faire) : générique d'ouverture et de fin, courte virgule musicale entre les blocs (Gemini) ou à chaque `## Titre` (repli), réactions courtes (quatre mots ou moins) qui chevauchent légèrement la réplique précédente, silences variés. D'où l'intérêt d'écrire de vraies réactions courtes sur leur propre ligne.
-- Durée visée : 13 à 17 minutes. Si elle est en dehors, ajuster le script et régénérer (une seule fois au maximum, pour rester dans l'horaire).
+- Durée visée : 18 à 22 minutes. Si elle est en dehors, ajuster le script et régénérer (une seule fois au maximum, pour rester dans l'horaire).
 - `outils/gen_audio.py` contient une table de prononciation (noms d'apps anglais) : l'enrichir si un nouveau nom anglais apparaît.
 
 ## 4. Publier dans le flux
