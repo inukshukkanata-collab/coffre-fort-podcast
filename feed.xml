@@ -2,7 +2,9 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Coffre-Fort</title><link>https://inukshukkanata-collab.github.io/coffre-fort-podcast/</link><language>fr-ca</language>
 <atom:link href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.</description>
+<description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.
+
+Écouter et partager les épisodes : https://inukshukkanata-collab.github.io/coffre-fort-podcast/</description>
 <itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
 <item><title>Épisode 10 : Dividendes et revenus passifs</title><description>Les trois dates d&#x27;un dividende, rendement courant et rendement sur coût, la baisse du prix à la date ex-dividende, les pièges à rendement, le réinvestissement et le coût de base, la fiscalité canadienne et le remboursement de capital, et un tableau des revenus inspiré de getquin.

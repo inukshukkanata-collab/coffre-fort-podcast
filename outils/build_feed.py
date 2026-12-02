@@ -19,7 +19,9 @@ feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel><title>Coffre-Fort</title><link>{base}/</link><language>fr-ca</language>
 <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>
-<description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.</description>
+<description>Podcast quotidien sur la construction d'une application de gestion de patrimoine 100 % locale sur Mac, avec un moteur de recommandation IA.
+
+Écouter et partager les épisodes : {base}/</description>
 <itunes:author>Coffre-Fort</itunes:author><itunes:image href="{base}/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
 {chr(10).join(items)}

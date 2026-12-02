@@ -19,7 +19,7 @@ EMISSIONS = {
         couleurs='--fond:#111;--carte:#1c1c1c;--bord:#2c2c2c;--accent:#ff4d6a;--texte:#eee;--doux:#a8a8a8',
         autre=('Productiv\'IA', 'productivia/index.html')),
     'productivia': dict(
-        nom="Productiv'IA", cover='cover.jpg', noindex=False,
+        nom="Productiv'IA", cover='cover.jpg', noindex=True,
         resume="Chaque jour, jusqu'à cinq nouveaux outils d'IA pour la productivité personnelle, présentés "
                "à travers des cas d'usage concrets. Sources officielles, faits vérifiés, aucun prix inventé.",
         couleurs='--fond:#14102a;--carte:#1d1838;--bord:#2e2752;--accent:#f6a07a;--texte:#eee;--doux:#b3abd0',
