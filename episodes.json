@@ -68,5 +68,12 @@
     "description": "Les trois dates d'un dividende, rendement courant et rendement sur coût, la baisse du prix à la date ex-dividende, les pièges à rendement, le réinvestissement et le coût de base, la fiscalité canadienne et le remboursement de capital, et un tableau des revenus inspiré de getquin.",
     "date": "2026-12-01T16:10:00-05:00",
     "fichier": "coffre-fort-010.mp3"
+  },
+  {
+    "num": 11,
+    "titre": "Épisode 11 : Le budget, enveloppes et flux de trésorerie",
+    "description": "Deux façons de faire un budget, le suivi par catégories inspiré de Sure et les enveloppes inspirées de Banktivity, sur les mêmes données locales. Provisions pour les dépenses irrégulières, flux de trésorerie sans double comptage, taux d'épargne, prévision du solde, revue mensuelle et une IA locale qui constate sans juger.",
+    "date": "2026-12-02T17:00:00-05:00",
+    "fichier": "coffre-fort-011.mp3"
   }
 ]
