@@ -5,6 +5,7 @@ from email.utils import format_datetime
 from datetime import datetime
 site, base = sys.argv[1], sys.argv[2].rstrip('/')
 eps = json.load(open(os.path.join(site, 'episodes.json'), encoding='utf-8'))
+eps = [e for e in eps if not e.get('supprime')]  # épisodes purgés (voir outils/purge.py)
 def dur(p):
     return int(float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p])))
 items = []
