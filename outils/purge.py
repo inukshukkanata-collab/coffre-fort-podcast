@@ -1,6 +1,7 @@
 """Purge des épisodes anciens, sur accord de l'auditeur (une demande par épisode).
 
-  python3 outils/purge.py liste                    -> épisodes diffusés il y a 5 jours ou plus, ni gardés, ni déjà demandés, ni supprimés (JSON)
+  python3 outils/purge.py liste [suivi.json]       -> épisodes diffusés il y a 5 jours ou plus, ni gardés, ni déjà demandés, ni supprimés (JSON).
+                                                     suivi.json (facultatif) : {"coffre-fort-3": "demande" | "garder", ...} tenu hors du dépôt.
   python3 outils/purge.py demande  <emission> <num> -> note qu'une demande a été envoyée (pour ne pas redemander)
   python3 outils/purge.py garder   <emission> <num> -> l'auditeur garde l'épisode (plus jamais proposé)
   python3 outils/purge.py supprimer <emission> <num> -> retire le MP3 et la page de partage, marque l'épisode « supprime », régénère flux et pages
@@ -44,13 +45,14 @@ def aujourdhui():
     return datetime.now(timezone.utc).date().isoformat()
 
 
-def liste():
+def liste(suivi=None):
+    deja = json.load(open(suivi, encoding='utf-8')) if suivi and os.path.exists(suivi) else {}
     limite = datetime.now(timezone.utc) - timedelta(days=JOURS)
     out = []
     for cle, em in EM.items():
         _, eps = charger(cle)
         for e in eps:
-            if e.get('supprime') or e.get('garder') or e.get('demande_purge'):
+            if e.get('supprime') or e.get('garder') or e.get('demande_purge') or f"{cle}-{e['num']}" in deja:
                 continue
             if datetime.fromisoformat(e['date']) <= limite:
                 out.append({'emission': cle, 'nom': em['nom'], 'num': e['num'], 'titre': e['titre'],
@@ -84,7 +86,7 @@ def supprimer(cle, num):
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a[:1] == ['liste']:
-        liste()
+        liste(a[1] if len(a) > 1 else None)
     elif len(a) == 3 and a[0] in ('demande', 'garder', 'supprimer') and a[1] in EM:
         cle, num = a[1], int(a[2])
         {'demande': lambda: marquer(cle, num, 'demande_purge'), 'garder': lambda: marquer(cle, num, 'garder'),
