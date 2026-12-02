@@ -353,5 +353,26 @@
     "url": "https://www.microsoft.com/en-us/copilot/blog/2025/10/01/meet-microsoft-365-premium-your-ai-and-productivity-powerhouse/"
    }
   ]
+ },
+ {
+  "num": 12,
+  "titre": "Épisode 12 : Les compétences de Claude, cinq nouvelles recettes",
+  "description": "Deuxième approfondissement annoncé de la journée, sur les compétences personnalisées de Claude présentées à l'épisode 5 : un guide de style en français québécois, un tuteur de devoirs, une liste de contacts nettoyée par un script, un club de lecture qui s'appuie sur une autre compétence, le classement des reçus d'impôt et une fiche de rendez-vous médical. Verdict inchangé : à tester, en commençant par votre guide de style.",
+  "date": "2026-12-02T06:25:00-05:00",
+  "fichier": "productivia-012.mp3",
+  "sources": [
+   {
+    "titre": "Anthropic : How to create custom skills (30 oct. 2026)",
+    "url": "https://support.claude.com/en/articles/12512198-how-to-create-custom-skills"
+   },
+   {
+    "titre": "Anthropic : Use skills in Claude",
+    "url": "https://support.claude.com/en/articles/12512180-use-skills-in-claude"
+   },
+   {
+    "titre": "Anthropic : Schedule recurring tasks in Claude Cowork",
+    "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork"
+   }
+  ]
  }
 ]
