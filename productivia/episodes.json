@@ -307,5 +307,26 @@
     "url": "https://whatsnewcentral.com/message.html?id=MC1530611"
    }
   ]
+ },
+ {
+  "num": 10,
+  "titre": "Épisode 10 : Les tâches planifiées de Claude, cinq cas pratiques",
+  "description": "Épisode d'approfondissement annoncé sur les tâches planifiées de Claude (Cowork, offre Pro), déjà présentées à l'épisode 3 : les bases vérifiées, puis des cas tous nouveaux, de la veille d'offres d'emploi au briefing du matin, au classement de documents, à la leçon d'espagnol, à la revue des abonnements et aux rappels de produits. Verdict inchangé : à tester, avec la méthode de la confiance progressive.",
+  "date": "2026-12-02T06:18:00-05:00",
+  "fichier": "productivia-010.mp3",
+  "sources": [
+   {
+    "titre": "Anthropic : Schedule recurring tasks in Claude Cowork",
+    "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork"
+   },
+   {
+    "titre": "Anthropic : notes de version de Claude",
+    "url": "https://support.claude.com/en/articles/12138966-release-notes"
+   },
+   {
+    "titre": "Microsoft : Introducing the new Copilot with Home, Code and Autopilot (25 sept. 2026)",
+    "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+   }
+  ]
  }
 ]
