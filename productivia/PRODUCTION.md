@@ -55,6 +55,7 @@ ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/product
 - Ajouter à `episodes.json` : `{"num": N, "titre": "Épisode N : <titre>", "description": "<2 à 3 phrases avec les outils et leurs verdicts>", "date": "<AAAA-MM-JJ>T17:00:00-05:00", "fichier": "productivia-NNN.mp3", "sources": [{"titre": "...", "url": "..."}]}` (-04:00 en heure d'été). Les sources (officielles en priorité) apparaissent dans la description de l'épisode.
 - Mettre à jour `outils-traites.md`.
 - `python3 outils/build_feed.py . https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia`
+  (régénère aussi les pages de partage `index.html` et `e/NNN.html` : les ajouter au commit avec `git add -A`).
 - Commit (« Productiv'IA, épisode N : <titre> ») et push sur `main`. GitHub Pages publie en une à deux minutes. Vérifier que le MP3 et le flux répondent HTTP 200.
 
 ## 6. E-mail
@@ -62,5 +63,7 @@ ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/product
 - Objet : `Productiv'IA, épisode N : <titre>`
 - Corps en texte brut : une phrase d'intro avec la durée et le nombre d'outils, le lien direct
   `https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/episodes/productivia-NNN.mp3`,
+  puis une ligne « Partager cet épisode : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/e/NNN.html »
+  (page avec lecteur et boutons de partage ; la page de l'émission permet d'en partager plusieurs à la fois),
   « Au programme » avec un tiret par outil (nom, éditeur, verdict), puis les sources principales.
 - Pas de pièce jointe (refusées dans cet environnement) : envoyer le lien.

@@ -49,6 +49,7 @@ ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/coffre-
 ## 4. Publier dans le flux
 - Ajouter à `episodes.json` : `{"num": N, "titre": "Épisode N : <titre>", "description": "<2 phrases>", "date": "<AAAA-MM-JJ>T17:00:00-05:00", "fichier": "coffre-fort-NNN.mp3"}` (utiliser -04:00 en heure d'été).
 - `python3 outils/build_feed.py . https://inukshukkanata-collab.github.io/coffre-fort-podcast`
+  (régénère aussi les pages de partage `index.html` et `e/NNN.html` : les ajouter au commit avec `git add -A`).
 - Commit (« Épisode N : <titre> ») et push sur `main`. GitHub Pages publie en une à deux minutes.
 
 ## 5. Envoyer l'e-mail
@@ -56,5 +57,7 @@ ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/coffre-
 - Objet : `Coffre-Fort, épisode N : <titre>`
 - Corps en texte brut : une phrase d'intro avec la durée, le lien direct
   `https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-NNN.mp3`,
+  puis une ligne « Partager cet épisode : https://inukshukkanata-collab.github.io/coffre-fort-podcast/e/NNN.html »
+  (page avec lecteur et boutons de partage ; la page d'accueil du site permet d'en partager plusieurs à la fois),
   « Au programme » en 4 à 6 tirets, et l'annonce de l'épisode suivant.
 - Les pièces jointes par référence de fichier sont refusées dans cet environnement : envoyer le lien.
