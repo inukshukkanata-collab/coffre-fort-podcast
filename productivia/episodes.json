@@ -261,5 +261,26 @@
     "url": "https://releasebot.io/updates/openai/chatgpt"
    }
   ]
+ },
+ {
+  "num": 8,
+  "titre": "Épisode 8 : Claude au poignet, l'Apple Watch devient un assistant vocal",
+  "description": "Claude arrive sur l'Apple Watch le 1er décembre : conversations vocales, lecture de l'agenda avec autorisation, quatre cas pratiques (à tester avec watchOS 26). En bref : la nouvelle apparence de Claude sur mobile, le temps passé dans le récapitulatif mensuel, et Gemini qui utilise votre Mac, réservé aux États-Unis (à surveiller).",
+  "date": "2026-12-02T06:11:00-05:00",
+  "fichier": "productivia-008.mp3",
+  "sources": [
+   {
+    "titre": "Anthropic : notes de version de Claude (1er déc. 2026)",
+    "url": "https://support.claude.com/en/articles/12138966-release-notes"
+   },
+   {
+    "titre": "Anthropic : Use Claude for Apple Watch",
+    "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+   },
+   {
+    "titre": "Google : Let Gemini tackle repetitive chores on your Mac (19 nov. 2026)",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/"
+   }
+  ]
  }
 ]

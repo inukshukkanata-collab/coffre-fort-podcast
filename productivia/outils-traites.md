@@ -28,3 +28,6 @@ Une ligne par outil : épisode, date de la nouveauté, verdict. Ne pas re-prése
 | 7 | Tâches dans Gemini (Google) | Mode Tâche gratuit dans 6 pays dont le Canada ; appels, textos, paiements aux É.-U. | 2026-11-17 | À TESTER (Canada) / À SURVEILLER (avancé, France) | Fonctions avancées au Canada |
 | 7 | Sites interactifs dans Gemini Notebook (Google) | « make me a site » à partir des sources | 2026-11-16 | À TESTER | Mobile ; mise à jour automatique |
 | 7 | En bref : Live Dictation et Space dans ChatGPT (OpenAI) | Source secondaire | 2026-11-18 / 2026-11-20 | (en bref, à vérifier) | Lire les notes de version officielles |
+| 8 | Claude pour Apple Watch (Anthropic) | Conversations vocales, cartes d'autorisation, agenda en lecture | 2026-12-01 | À TESTER (watchOS 26) | Langues prises en charge ; création d'événements ; conservation de l'audio |
+| 8 | En bref : nouvelle apparence de Claude Mobile ; temps passé dans le récapitulatif (Anthropic) | Nouveautés modestes | 2026-11-20 / 2026-12-01 | (en bref) | Android |
+| 8 | Utilisation de l'ordinateur par Gemini pour Mac (Google) | Tâches sur fichiers locaux, applications et web | 2026-11-19 | À SURVEILLER | Ouverture au Canada, en français ; prix en CAD |
