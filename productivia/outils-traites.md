@@ -31,3 +31,5 @@ Une ligne par outil : épisode, date de la nouveauté, verdict. Ne pas re-prése
 | 8 | Claude pour Apple Watch (Anthropic) | Conversations vocales, cartes d'autorisation, agenda en lecture | 2026-12-01 | À TESTER (watchOS 26) | Langues prises en charge ; création d'événements ; conservation de l'audio |
 | 8 | En bref : nouvelle apparence de Claude Mobile ; temps passé dans le récapitulatif (Anthropic) | Nouveautés modestes | 2026-11-20 / 2026-12-01 | (en bref) | Android |
 | 8 | Utilisation de l'ordinateur par Gemini pour Mac (Google) | Tâches sur fichiers locaux, applications et web | 2026-11-19 | À SURVEILLER | Ouverture au Canada, en français ; prix en CAD |
+| 9 | Researcher dans Copilot (Microsoft) | Remplace Deep Research ; rapports sourcés ; réservé à Premium | nov. 2026 (page) | À TESTER (Premium) | Quotas ; fichiers personnels ; Researcher dans Word |
+| 9 | Office dans Copilot et Code (Microsoft) | Word, Excel, PowerPoint dans l'app Copilot ; création d'apps | 2026-09-25 / 2026-11 | À SURVEILLER | Disponibilité grand public au Canada ; préversion Code pour Premium |
