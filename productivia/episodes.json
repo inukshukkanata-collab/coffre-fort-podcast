@@ -328,5 +328,30 @@
     "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
    }
   ]
+ },
+ {
+  "num": 11,
+  "titre": "Épisode 11 : Copilot dans Word, le mode Édition et le choix du modèle",
+  "description": "Copilot dans Word, inclus dans Microsoft 365 Premium : le volet qui s'ouvre en mode Édition, la réécriture d'un passage, l'aperçu avant approbation dans un document partagé, et cinq cas pratiques (lettre de réclamation, guide de bénévoles, discours, déclaration de copropriété, livre de recettes). Verdict : à tester pour les abonnés Premium ; le sélecteur de modèle, avec OpenAI ou Claude, reste à surveiller faute de confirmation pour le grand public.",
+  "date": "2026-12-02T06:22:00-05:00",
+  "fichier": "productivia-011.mp3",
+  "sources": [
+   {
+    "titre": "Microsoft Support : Welcome to Copilot in Word",
+    "url": "https://support.microsoft.com/en-us/word/welcome-to-copilot-in-word"
+   },
+   {
+    "titre": "Microsoft Support : Edit content and rewrite with Copilot in Word",
+    "url": "https://support.microsoft.com/word/edit-with-copilot-in-word"
+   },
+   {
+    "titre": "Microsoft Support : FAQ Copilot in Outlook",
+    "url": "https://support.microsoft.com/en-US/Outlook/frequently-asked-questions-about-copilot-in-outlook"
+   },
+   {
+    "titre": "Microsoft : Meet Microsoft 365 Premium (1er oct. 2025)",
+    "url": "https://www.microsoft.com/en-us/copilot/blog/2025/10/01/meet-microsoft-365-premium-your-ai-and-productivity-powerhouse/"
+   }
+  ]
  }
 ]
