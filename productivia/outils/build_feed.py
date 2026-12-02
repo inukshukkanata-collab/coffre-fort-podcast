@@ -30,13 +30,14 @@ desc = ("Chaque jour, jusqu'à cinq nouveaux outils d'intelligence artificielle 
         "présentés à travers des cas d'usage concrets. Sources officielles uniquement (annonces, documentation, notes de version, "
         "pages tarifaires, pages sécurité), faits vérifiés distingués des déclarations des éditeurs, aucun prix inventé, "
         "et un verdict pour chaque outil : à tester, à surveiller ou pas prioritaire.")
+desc += f"\n\nÉcouter et partager les épisodes : {base}/"
 feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel><title>Productiv'IA</title><link>{base}/</link><language>fr</language>
 <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>
 <description>{html.escape(desc)}</description><itunes:summary>{html.escape(desc)}</itunes:summary>
 <itunes:subtitle>5 outils d'IA par jour, cas d'usage concrets, sources vérifiées</itunes:subtitle>
-<itunes:author>Productiv'IA</itunes:author><itunes:image href="{base}/cover.jpg"/>
+<itunes:author>Productiv'IA</itunes:author><itunes:image href="{base}/cover.jpg"/><itunes:block>Yes</itunes:block>
 <image><url>{base}/cover.jpg</url><title>Productiv'IA</title><link>{base}/</link></image>
 <itunes:category text="Technology"/><itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
