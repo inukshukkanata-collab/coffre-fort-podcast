@@ -374,5 +374,22 @@
     "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork"
    }
   ]
+ },
+ {
+  "num": 13,
+  "titre": "Épisode 13 : Claude Docs et Slides, des documents qui vivent",
+  "description": "Troisième approfondissement annoncé de la journée, sur Claude Docs et Slides présentés à l'épisode 4 : commentaires où l'on mentionne Claude, onglets, graphiques, mode présentation et niveaux de partage, avec des cas tous nouveaux (calendrier de garde des Fêtes, guide de la maison, plan d'entraînement, exposé oral, rétrospective familiale, dépenses communes). Verdict inchangé : à tester.",
+  "date": "2026-12-02T06:28:00-05:00",
+  "fichier": "productivia-013.mp3",
+  "sources": [
+   {
+    "titre": "Anthropic : Get started with Claude Docs",
+    "url": "https://support.claude.com/en/articles/16923645"
+   },
+   {
+    "titre": "Anthropic : What are artifacts and how do I use them?",
+    "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them"
+   }
+  ]
  }
 ]

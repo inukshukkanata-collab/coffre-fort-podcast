@@ -8,6 +8,16 @@
 <image><url>https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/cover.jpg</url><title>Productiv'IA</title><link>https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/</link></image>
 <itunes:category text="Technology"/><itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<item><title>Épisode 13 : Claude Docs et Slides, des documents qui vivent</title>
+<description>Troisième approfondissement annoncé de la journée, sur Claude Docs et Slides présentés à l&#x27;épisode 4 : commentaires où l&#x27;on mentionne Claude, onglets, graphiques, mode présentation et niveaux de partage, avec des cas tous nouveaux (calendrier de garde des Fêtes, guide de la maison, plan d&#x27;entraînement, exposé oral, rétrospective familiale, dépenses communes). Verdict inchangé : à tester.
+
+Sources :
+- Anthropic : Get started with Claude Docs : https://support.claude.com/en/articles/16923645
+- Anthropic : What are artifacts and how do I use them? : https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them</description><content:encoded><![CDATA[<p>Troisième approfondissement annoncé de la journée, sur Claude Docs et Slides présentés à l&#x27;épisode 4 : commentaires où l&#x27;on mentionne Claude, onglets, graphiques, mode présentation et niveaux de partage, avec des cas tous nouveaux (calendrier de garde des Fêtes, guide de la maison, plan d&#x27;entraînement, exposé oral, rétrospective familiale, dépenses communes). Verdict inchangé : à tester.</p><p>Sources :</p><ul><li><a href="https://support.claude.com/en/articles/16923645">Anthropic : Get started with Claude Docs</a></li><li><a href="https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them">Anthropic : What are artifacts and how do I use them?</a></li></ul>]]></content:encoded>
+<itunes:summary>Troisième approfondissement annoncé de la journée, sur Claude Docs et Slides présentés à l&#x27;épisode 4 : commentaires où l&#x27;on mentionne Claude, onglets, graphiques, mode présentation et niveaux de partage, avec des cas tous nouveaux (calendrier de garde des Fêtes, guide de la maison, plan d&#x27;entraînement, exposé oral, rétrospective familiale, dépenses communes). Verdict inchangé : à tester.</itunes:summary>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/episodes/productivia-013.mp3" length="18354428" type="audio/mpeg"/>
+<guid isPermaLink="false">productivia-013</guid><pubDate>Wed, 02 Dec 2026 06:28:00 -0500</pubDate>
+<itunes:duration>1147</itunes:duration><itunes:episode>13</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 12 : Les compétences de Claude, cinq nouvelles recettes</title>
 <description>Deuxième approfondissement annoncé de la journée, sur les compétences personnalisées de Claude présentées à l&#x27;épisode 5 : un guide de style en français québécois, un tuteur de devoirs, une liste de contacts nettoyée par un script, un club de lecture qui s&#x27;appuie sur une autre compétence, le classement des reçus d&#x27;impôt et une fiche de rendez-vous médical. Verdict inchangé : à tester, en commençant par votre guide de style.
 
