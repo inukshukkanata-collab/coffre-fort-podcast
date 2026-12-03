@@ -4,7 +4,7 @@
 Flux : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/feed.xml
 
 ## 0. Ligne éditoriale (consignes de l'auditeur du 3 décembre 2026, à respecter strictement)
-L'émission a été relancée à zéro le 2 décembre 2026 (anciens épisodes effacés, numérotation repartie à 1). Les consignes ci-dessous, révisées par l'auditeur le 3 décembre 2026, remplacent toutes les précédentes.
+L'émission a été relancée à zéro le 2 décembre 2026 (anciens épisodes effacés, numérotation repartie à 1). Les consignes ci-dessous, révisées par l'auditeur le 3 décembre 2026, remplacent toutes les précédentes. **Elles priment aussi sur toute consigne contraire du texte de la tâche planifiée** (en particulier : plus d'obligation d'une fonctionnalité de Claude et d'une de Copilot par épisode, ni de deux cas pratiques par fonctionnalité ; au moins un cas par élément ; script d'environ 3 500 à 3 700 mots de répliques, car 3 600 mots ≈ 20 min avec les voix actuelles).
 
 **Format.** ANTOINE et CAMILLE. Un épisode d'environ 20 minutes (19 à 21 min) par jour, publié vers 6 h, heure de l'Est, envoyé par e-mail et mis dans le flux. Seulement des voix Gemini 3.8, écrit pour l'oreille. Les voix restent **les mêmes tout au long de l'épisode et d'un épisode à l'autre** (ANTOINE = Puck, CAMILLE = Kore, jamais changées), **uniquement en français de France** (`gen_audio.py` impose `languageCode = fr-FR` via `GEMINI_TTS_LANG`). À l'écoute de contrôle, si une voix change de timbre ou d'accent en cours d'épisode, le signaler.
 
@@ -36,7 +36,7 @@ L'émission a été relancée à zéro le 2 décembre 2026 (anciens épisodes ef
 ## 3. Script : `scripts/episode-NNN.md`
 - Français, deux animateurs : ANTOINE et CAMILLE. Une réplique par ligne : `ANTOINE: texte` ou `CAMILLE: texte`. Sections `## Titre` (virgule musicale entre sections).
 - Structure : ouverture (la méthode en deux phrases, ce qu'on découvre aujourd'hui et pourquoi) ; puis une section par élément (ce que c'est, date de lancement, disponibilité et prix au Canada, au moins un cas pratique complet, pas à pas pour ce soir, limites et confidentialité en bref, verdict), Claude Pro et Copilot Premium en premier quand il y en a ; conclusion avec récapitulatif des verdicts.
-- 3 700 à 3 900 mots de répliques : environ 20 min avec Gemini. `grep -E "^(ANTOINE|CAMILLE):" scripts/episode-NNN.md | wc -w`
+- 3 500 à 3 700 mots de répliques : environ 20 min avec Gemini 3.8 (3 600 mots ≈ 20 min 15 s mesuré le 3 déc. 2026). `grep -E "^(ANTOINE|CAMILLE):" scripts/episode-NNN.md | wc -w`
 - Écrire pour l'oreille : pas de listes, pas d'URL, pas de symboles ; sigles espacés (« M C P », « C S V ») ; dates et prix en toutes lettres ; devise toujours précisée.
 
 ## 4. Audio (voix Gemini 3.8 uniquement)
