@@ -112,46 +112,5 @@
     "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
    }
   ]
- },
- {
-  "num": 3,
-  "titre": "Épisode 3 : vos propres applis, Claude au poignet, et Gemini qui travaille gratuitement",
-  "description": "Trois nouveautés. Claude : installer un artefact comme application sur Mac ou Windows (bêta depuis le 24 novembre 2026), verdict À tester ; Claude pour Apple Watch (1er décembre 2026, toutes offres), verdict À tester pour les propriétaires de montre. Google : les tâches dans Gemini, gratuites au Canada depuis le 17 novembre 2026, verdict À tester pour les utilisateurs de Gmail sans abonnement.",
-  "date": "2026-12-03T11:32:00-05:00",
-  "fichier": "productivia-003.mp3",
-  "sources": [
-   {
-    "titre": "Anthropic, notes de version de Claude",
-    "url": "https://support.claude.com/en/articles/12138966-release-notes"
-   },
-   {
-    "titre": "Anthropic, Install an artifact as an app",
-    "url": "https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app"
-   },
-   {
-    "titre": "Anthropic, Use Claude for Apple Watch",
-    "url": "https://support.claude.com/en/articles/18637277"
-   },
-   {
-    "titre": "Anthropic, Supported Regions Policy",
-    "url": "https://www.anthropic.com/legal/supported-regions"
-   },
-   {
-    "titre": "Anthropic, tarifs",
-    "url": "https://claude.com/pricing"
-   },
-   {
-    "titre": "Google, notes de version des applications Gemini",
-    "url": "https://gemini.google/release-notes/"
-   },
-   {
-    "titre": "Google, Manage your tasks & workflows in Gemini Apps",
-    "url": "https://support.google.com/gemini/answer/17094507?hl=en"
-   },
-   {
-    "titre": "Google, Create & manage schedules for tasks in Gemini",
-    "url": "https://support.google.com/gemini/answer/17094710?hl=en"
-   }
-  ]
  }
 ]
