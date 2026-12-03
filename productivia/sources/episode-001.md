@@ -1,135 +1,92 @@
-# Productiv'IA, épisode 1 : fiches d'analyse et sources
+# Productiv'IA, épisode 1 (relance) : fiches d'analyse et sources
 
-Recherche faite le 1er décembre 2026 (vers 3 h UTC, soit le 30 novembre au soir, heure de l'Est).
-Étiquettes : **FV** fait vérifié (source officielle lue), **DÉ** déclaration de l'éditeur, **RI** résultat indépendant, **CA** calcul, **HY** hypothèse, **IN** incertitude, **NT** non trouvé.
-
-Fenêtre : dernières 24 h, puis 7 jours ; Claude Whiteboards et Sheets (10 nov.) retenus au titre de l'exception des 30 jours (premier épisode, nouveauté non traitée).
+Recherche faite le 3 décembre 2026 (UTC), soit le 2 décembre au soir, heure de l'Est. Fenêtre d'antériorité : 3 juin 2026 → 3 décembre 2026.
+Étiquettes : **FV** fait vérifié (source officielle lue), **DÉ** déclaration de l'éditeur, **RI** résultat indépendant, **CA** calcul, **HY** hypothèse, **IN** incertitude, **NT** non trouvé dans les sources consultées.
 
 ## Candidats écartés
-- ChatGPT : fusion des compteurs d'usage Chat et Work (rapportée par TechCrunch le 25 nov.) : changement de quotas, pas un nouvel outil ; notes de version officielles d'OpenAI non lisibles au moment de la recherche.
-- Microsoft 365 Copilot : agents personnalisés dans Outlook web (notes de version du 17 nov.) : orienté entreprise et développeurs.
-- Apple : partenariats éditoriaux pour les réponses de Siri (30 nov.) : accord de contenu, pas une fonction de productivité.
-- Outils pour développeurs (Grok Build, Qwen Code, etc.) : hors sujet.
+- Claude pour Apple Watch (1er déc. 2026, toutes offres) : gardé pour un prochain épisode (pas une fonction propre à Pro).
+- Envoi de fichiers vers les applications connectées (bêta, 24 nov. 2026, Pro/Max/Ultra) : bon candidat pour un prochain épisode.
+- Installer un artefact comme application (bêta, 24 nov. 2026) : prochain épisode possible.
+- Claude Meetings, utilisation de l'ordinateur (bêta) pour Team/Enterprise, projets bêta : réservés aux offres organisation.
+- Finances personnelles dans Claude (5 nov. 2026) : États-Unis seulement (FV, notes de version).
+- Copilot Cowork (préversion) : mentionné sur la page des limites Microsoft (Premium « Limited usage », « Currently only available in the US and Canada ») ; mode d'emploi grand public non trouvé → à approfondir.
+- Code dans Copilot : « en préversion pour les abonnés Premium et Pro plus tard cette année » (blogue du 25 sept. 2026) ; statut actuel NT.
+- Nouveautés de Copilot de novembre 2026 relevées par Releasebot : toutes orientées entreprise (licences Microsoft 365 Copilot).
+- Aucun outil tiers (Gemini, ChatGPT, etc.) retenu : pas de nouveauté vérifiée sans équivalent dans Claude Pro ou Copilot Premium pour cet épisode.
 
 ---
 
-## 1. Amazon Quick Docs (Amazon Web Services)
+## 1. Claude Cowork dans chaque conversation (Anthropic, offre Pro)
 | # | Critère | Analyse |
 |---|---|---|
-| 1 | Nom, éditeur | Quick Docs (avec Quick Sheets et Quick Slides), Amazon Web Services |
-| 2 | Nouveauté | Documents, tableurs et présentations « AI-native » : l'agent a son curseur, commente, fait des modifications suivies reliées à leur source ; données connectées en direct (FV) |
-| 3 | Date | Annonce du 30 nov. 2026 (FV). Préversion Docs « à partir de décembre », Sheets et Slides en janvier 2027 (FV) |
-| 4 | Problème résolu | Copier-coller de données vers des documents récurrents |
-| 5 | Cible | Travailleurs du savoir produisant des documents récurrents à partir de données |
-| 6 | Cas concret | Bilan mensuel relié au suivi des clients |
-| 7 | Avant / après | Export + collage + recalcul ≈ 1 h (HY) / rafraîchissement par l'agent en modifications suivies |
-| 8 | Maturité | Pas encore disponible ; préversion annoncée. Utilisé par 150 000 employés d'Amazon par mois (DÉ) |
-| 9 | Géographie | NT |
-| 10 | Plateformes | Bureau mac O S et Windows, extensions Chrome, Edge, Firefox, Office, Teams, Slack ; mobile mentionné pour les offres organisation (FV, FAQ et page tarifaire) |
-| 11 | Intégrations | Slack, Microsoft 365, Google, QuickBooks, Salesforce, Jira, ServiceNow, S3, Aurora (FV) |
-| 12 | Prix | Gratuit 0 $ ; Plus 20 $ US/utilisateur/mois (annuel) ou 25 $ (mensuel) ; Max 100 $ (annuel) ou 125 $ (mensuel) ; offres organisation 3 $, 20 $, 40 $ + 250 $ de frais d'infrastructure (FV, page tarifaire mise à jour le 29 nov.). Offres incluant Quick Docs : IN |
-| 13 | Essai | 30 jours ; page tarifaire = offre Entreprise, FAQ = offre Plus (IN, contradiction) |
-| 14 | Limites gratuites | 1 utilisateur, 1 Go d'index ; heures d'agent non précisées (FV) |
-| 15 | Sécurité | « Hérite » des contrôles d'A W S (DÉ) ; chiffrement mentionné pour le futur partenariat HP |
-| 16 | Confidentialité | Graphe de connaissances privé (DÉ) |
-| 17 | Entraînement | Pas d'entraînement sur les données, toutes offres (DÉ, FAQ) |
-| 18 | Stockage | Hébergé chez A W S ; choix de région pour Professionnelle et Entreprise (FV) |
-| 19 | Conformité | Aucune certification citée (NT) |
-| 20 | Limites techniques | Préversion ; fonctionnalités définitives inconnues |
-| 21 | Limites opérationnelles | Indisponible aujourd'hui ; dépendance aux connecteurs |
-| 22 | Risques | Enfermement dans l'écosystème ; suggestions chiffrées à relire |
-| 23 | Apprentissage | Faible (éditeur) à moyen (connexion des données) |
-| 24 | Intérêt | Moyen à élevé pour documents récurrents |
-| 25 | Verdict | **À SURVEILLER** |
+| 1 | Nom, éditeur | Claude Cowork « et la discussion ne font qu'un » (Anthropic) |
+| 2 | Nouveauté | Discussion et Cowork fusionnés dans une seule conversation ; « Ask Claude for what you need, and it can decide which tool to use » (FV, article 16761823) |
+| 3 | Date | 16 sept. 2026 (FV, notes de version) ; tâches Cowork Pro/Max/Ultra dans le nuage depuis le 6 oct. 2026 (FV, article 15520349) |
+| 4 | Problème résolu | Passer de la réponse au travail fini (fichiers, tableurs, rangement, veille) |
+| 5 | Cible | Abonnés Pro, Max, Ultra (FV) |
+| 6 | Cas concrets | Reçus pour les impôts → classeur Excel ; rangement du dossier Téléchargements ; veille hebdomadaire planifiée (subventions thermopompe) |
+| 7 | Avant / après | ≈ 2 h de saisie pour 60 reçus → ≈ 15 min de vérification (HY, estimation non mesurée) |
+| 8 | Maturité | Déploiement progressif (FV) ; Linux en bêta (FV) |
+| 9 | Canada | Canada dans la politique des régions prises en charge, en vigueur le 12 nov. 2026, couvrant Claude.ai et Cowork (FV) |
+| 10 | Plateformes | Web, Claude Desktop (macOS, Windows, Linux bêta), iOS et Android (FV, 15520349). Fichiers locaux, navigateur et utilisation de l'ordinateur seulement via Claude Desktop ouvert (FV) |
+| 11 | Intégrations | Connecteurs ; tâches planifiées (toutes offres payantes) (FV, 13854387) |
+| 12 | Prix | Pro : 20 $/mois en mensuel, 17 $/mois en annuel (200 $ payés d'avance) ; devise non précisée sur la page ; aucun prix en CAD (FV absence, claude.com/pricing) → prix CAD non vérifié |
+| 13 | Essai | NT |
+| 14 | Limites | « Everything you do with Claude counts toward your plan's usage limits » ; Pro = « 1x » par 5 h et par semaine ; aucun chiffre absolu (FV) |
+| 15 | Sécurité | Demande avant suppression définitive, sauf utilisation de l'ordinateur (FV) ; contrôles de sécurité automatisés en mode Auto (DÉ) ; risque d'injection de requêtes documenté (FV, 13364135) |
+| 16 | Confidentialité | Dossiers restent sur l'ordinateur ; copie du seul fichier nécessaire envoyée au nuage (DÉ, 15520349) ; page sécurité : éviter d'exposer des documents financiers, approbation manuelle pour le sensible, pas de données sensibles dans les tâches planifiées (FV) |
+| 17 | Entraînement | Suit le réglage « Help improve our AI models » ; « Opt-out » pour Pro (FV) ; si activé, conservation anonymisée jusqu'à 5 ans (FV, page de conservation du 1er juil. 2026) |
+| 18 | Stockage | Sessions et fichiers liés au compte ; conversations supprimées effacées des serveurs sous 30 jours (FV) |
+| 19 | Conformité | Rien de spécifique pour les offres grand public (NT) |
+| 20 | Limites techniques | Pas d'« Add from GitHub », pas de branches de conversation, recherche n'inclut pas les anciennes tâches Cowork ; Dispatch en retrait (FV) |
+| 21 | Limites opérationnelles | Claude Desktop doit être ouvert pour les fichiers locaux ; tâches planifiées incompatibles avec les comptes Finances personnelles (FV) |
+| 22 | Risques | Erreurs de classement ; injection de requêtes via des fichiers ; actions irréversibles via l'utilisation de l'ordinateur |
+| 23 | Apprentissage | Faible : langage naturel ; quelques réglages (mode d'approbation, dossier) |
+| 24 | Intérêt | Très élevé pour l'abonné Pro |
+| 25 | Verdict | **À TESTER** (dossier dédié, approbation manuelle pour le sensible, vérification systématique) |
 
-## 2. API et serveur MCP de Gemini Notebook (Google)
+## 2. Researcher dans Copilot (Microsoft, Microsoft 365 Premium)
 | # | Critère | Analyse |
 |---|---|---|
-| 1 | Nom, éditeur | Gemini Notebook API et serveur MCP (ex-NotebookLM), Google |
-| 2 | Nouveauté | Interface REST et serveur MCP distant (7 outils) pour créer des carnets et ajouter des sources depuis un assistant (FV) |
-| 3 | Date | Date de lancement NT ; pages mises à jour le 19 nov. 2026 (FV) ; couverture presse fin novembre |
-| 4 | Problème résolu | Alimentation manuelle des carnets de veille |
-| 5 | Cible | Utilisateurs d'assistants compatibles MCP (Claude, Cursor…) avec un compte Google personnel |
-| 6 | Cas concret | Veille hebdomadaire de 15 liens |
-| 7 | Avant / après | 15 copier-coller / une instruction à l'assistant |
-| 8 | Maturité | Préversion publique, pré-GA, changements incompatibles possibles (FV) |
-| 9 | Géographie | NT |
-| 10 | Plateformes | Service web ; tout client MCP (exemples Claude Code, Cursor) (FV) |
-| 11 | Intégrations | Sources : pages web, YouTube, texte, Markdown ; envoi de fichiers seulement par REST (FV) |
-| 12 | Prix | Gratuit pendant la préversion (FV) ; ensuite : prix non vérifié |
-| 13 | Essai | Sans objet |
-| 14 | Limites | 20 ajouts de sources/min/utilisateur, 100 req./min/projet ; carnets/sources : gratuit 100/50, Plus 200/100, Pro 500/300, Ultra 500/600 (FV) |
-| 15 | Sécurité | OAuth 2.0, portée lecture seule possible, pas de clé d'API (FV) ; reste NT |
-| 16 | Confidentialité | NT |
+| 1 | Nom, éditeur | Agent Researcher, application Microsoft Copilot (Microsoft) |
+| 2 | Nouveauté | Recherche en plusieurs étapes, rapport structuré avec sources citées ; Deep Research retiré, Researcher devient « the in-depth research experience » (FV, page d'aide mise à jour le 19 nov. 2026) |
+| 3 | Date | Researcher pour les particuliers depuis le lancement de Premium, 1er oct. 2025 (FV) ; retrait de Deep Research : date précise NT (page mise à jour nov. 2026) (IN). Fonctionnalité antérieure à la fenêtre de 6 mois : présentée comme fonctionnalité de découverte, pas comme nouveauté |
+| 4 | Problème résolu | Recherches longues et sourcées (règles, achats, formalités) |
+| 5 | Cible | Abonnés Premium et Pro ; non disponible pour Personnel et Famille (FV, page d'aide et page des limites) |
+| 6 | Cas concrets | Règles C E L I / R E E R 2027 ; chauffe-eau classique ou thermodynamique ; formalités d'un voyage au Japon |
+| 7 | Avant / après | Dizaines d'onglets → un rapport sourcé à vérifier (HY) |
+| 8 | Maturité | Disponible ; accueil (Home) « still rolling out » (FV) |
+| 9 | Canada | Premium vendu au Canada (prix CAD officiels ; offre de mise à niveau listant le Canada) (FV). Aucune restriction régionale mentionnée sur la page Researcher (NT) |
+| 10 | Plateformes | Application Microsoft Copilot (FV) ; autres plateformes NT |
+| 11 | Intégrations | Rapport modifiable, partageable, point de départ d'une présentation ou d'un document (FV) ; fichiers et courriels : seulement mentionnés pour le cadre professionnel (FV) |
+| 12 | Prix | Premium : 27,00 $ CA/mois ou 270,00 $ CA/an ; Personnel 11,50 $/115 $ ; Famille 14,50 $/145 $ ; mise à niveau 209 $ CA la 1re année pour abonnés actuels (hors essai) (FV, microsoft.com/en-ca). Écart Personnel → Premium : 155 $ CA/an (CA) |
+| 13 | Essai | NT |
+| 14 | Limites | « Extensive usage » pour Premium ; aucun chiffre ; limites variables (FV) |
+| 15 | Sécurité | Cadre professionnel : respecte autorisations et conformité (DÉ). Grand public : NT |
+| 16 | Confidentialité | Page dédiée « Copilot in Microsoft 365 apps for home: your data and privacy » non lue (NT) |
 | 17 | Entraînement | NT |
 | 18 | Stockage | NT |
-| 19 | Conformité | Renvoi aux conditions des API Google et à la politique d'usage interdit (FV) |
-| 20 | Limites techniques | Pas d'outil MCP pour interroger un carnet ni générer d'audio (lecture de la liste, HY) |
-| 21 | Limites opérationnelles | Comptes Workspace refusés ; projet Google Cloud requis (FV) |
-| 22 | Risques | API instable ; confidentialité non documentée |
-| 23 | Apprentissage | Moyen à élevé hors développeurs |
-| 24 | Intérêt | Élevé pour la veille |
-| 25 | Verdict | **À TESTER** (profils techniques, sources publiques) ; sinon à surveiller |
-
-## 3. Capture multimodale dans OneNote / Copilot Notebooks sur Windows (Microsoft)
-| # | Critère | Analyse |
-|---|---|---|
-| 1 | Nom, éditeur | Capture dans Copilot Notebooks (OneNote), Microsoft |
-| 2 | Nouveauté | Détection des réunions de navigateur (Zoom, Webex, Google Meet), transcription, page structurée par Copilot (FV) |
-| 3 | Date | GA mondiale début fin nov. 2026, fin prévue fin nov. (FV, MC1405506 mis à jour le 6 nov.) |
-| 4 | Problème résolu | Prise de notes pendant les réunions |
-| 5 | Cible | Salariés avec licence Microsoft 365 Copilot |
-| 6 | Cas concret | Quatre réunions clients par jour sur des outils différents |
-| 7 | Avant / après | Notes + 20 min de mise au propre (HY) / transcription et synthèse à relire |
-| 8 | Maturité | IN : GA selon le centre de messages, « Insiders Beta » selon la page d'aide pour les réunions tierces |
-| 9 | Géographie | Mondiale (FV, centre de messages) |
-| 10 | Plateformes | Windows (cette nouveauté) ; iPhone et iPad (capture existante) ; Mac NT |
-| 11 | Intégrations | Zoom, Webex, Google Meet ; stockage SharePoint ou OneDrive (FV) |
-| 12 | Prix | Inclus avec la licence Copilot ; prix non vérifié au moment de l'enregistrement |
-| 13 | Essai | NT |
-| 14 | Limites gratuites | Sans objet ; comptes personnels et familiaux exclus (FV) |
-| 15 | Sécurité | Désactivable par les administrateurs (FV) |
-| 16 | Confidentialité | Consentement des participants à la charge de l'utilisateur (FV) |
-| 17 | Entraînement | NT pour cette fonction |
-| 18 | Stockage | IN : audio supprimé après transcription (page d'aide) contre audio stocké dans le carnet (centre de messages) |
-| 19 | Conformité | NT |
-| 20 | Limites techniques | Qualité en français non testée |
-| 21 | Limites opérationnelles | Licence commerciale obligatoire ; déploiement progressif |
-| 22 | Risques | Enregistrement sans consentement ; conservation de l'audio incertaine |
+| 19 | Conformité | NT (grand public) |
+| 20 | Limites techniques | Traitement plus long ; langues prises en charge NT ; menus en anglais dans la page d'aide |
+| 21 | Limites opérationnelles | Fonctions IA réservées au titulaire, non partageables (FV) |
+| 22 | Risques | Sources datées ou étrangères ; chiffres comblés sans le dire |
 | 23 | Apprentissage | Faible |
-| 24 | Intérêt | Élevé pour qui a déjà la licence |
-| 25 | Verdict | **À TESTER** avec licence Copilot ; sinon **PAS PRIORITAIRE** |
+| 24 | Intérêt | Élevé pour les abonnés Premium |
+| 25 | Verdict | **À TESTER** (abonnés Premium) ; pas à lui seul une raison de passer à Premium |
 
-## 4. Claude Whiteboards et Claude Sheets (Anthropic)
-| # | Critère | Analyse |
-|---|---|---|
-| 1 | Nom, éditeur | Claude Whiteboards, Claude Sheets (et Claude Data), Anthropic |
-| 2 | Nouveauté | Tableau blanc convertible en document ou présentation ; tableur partagé avec formules, onglets, listes déroulantes (FV) |
-| 3 | Date | 10 nov. 2026, bêta (FV) ; exception des 30 jours |
-| 4 | Problème résolu | Passer d'une idée à un plan et un budget sans changer d'outil |
-| 5 | Cible | Abonnés payants de Claude |
-| 6 | Cas concret | Préparer un déménagement |
-| 7 | Avant / après | Notes, tableur et rappels éparpillés / tableau blanc puis tableur générés et ajustés |
-| 8 | Maturité | Bêta ; Claude Data en disponibilité générale ; Claude Meetings « bientôt disponible » (FV) |
-| 9 | Géographie | NT |
-| 10 | Plateformes | Web, bureau, mobile (FV) |
-| 11 | Intégrations | Export xlsx et CSV ; Lucid, Miro, Vani (Zoho) (FV) |
-| 12 | Prix | Inclus dans toutes les offres payantes (FV) ; prix des offres non vérifié au moment de l'enregistrement |
-| 13 | Essai | NT |
-| 14 | Limites gratuites | Non disponible sur l'offre gratuite (d'après les sources consultées) |
-| 15 | Sécurité | Entreprise : chiffrement en transit et au repos, API de conformité, journaux d'audit (FV) |
-| 16 | Confidentialité | NT pour ces fonctions |
-| 17 | Entraînement | NT pour ces fonctions |
-| 18 | Stockage | NT |
-| 19 | Conformité | API de conformité compatible avec plus de 100 outils (DÉ) |
-| 20 | Limites techniques | « Fonctionnalités de tableur simples » (FV) |
-| 21 | Limites opérationnelles | Désactivé par défaut sur Entreprise (FV) |
-| 22 | Risques | Bêta ; confusion presse sur Meetings |
-| 23 | Apprentissage | Très faible |
-| 24 | Intérêt | Élevé pour la planification personnelle |
-| 25 | Verdict | **À TESTER** ; Claude Meetings **À SURVEILLER** |
-
-## Point confidentialité : contrôle d'entraînement de l'historique des services de recherche (Google)
-- FV : billet officiel du 30 nov. 2026 : garder l'historique activé et refuser l'utilisation de l'activité future (Search, Maps, Shopping) pour entraîner l'IA générative ; déploiement mondial « au cours des prochains mois ».
-- Contexte (TechCrunch, 30 nov.) : depuis juillet 2026, refuser l'entraînement imposait de couper l'historique. Raison du changement non communiquée.
-- IN : valeur par défaut non précisée.
+## Sources officielles consultées
+- Anthropic, notes de version de Claude : https://support.claude.com/en/articles/12138966-release-notes
+- Anthropic, Claude Cowork and chat are one Claude : https://support.claude.com/en/articles/16761823
+- Anthropic, Use Claude Cowork on web, desktop and mobile : https://support.claude.com/en/articles/15520349
+- Anthropic, Schedule recurring tasks in Claude Cowork : https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork
+- Anthropic, Use Claude Cowork safely : https://support.claude.com/en/articles/13364135
+- Anthropic, Supported Regions Policy : https://www.anthropic.com/legal/supported-regions
+- Anthropic, tarifs : https://claude.com/pricing
+- Anthropic, How long do you store my data? : https://privacy.claude.com/en/articles/10023548-how-long-do-you-store-my-data
+- Microsoft, Get started with Researcher : https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-researcher-in-microsoft-365-copilot
+- Microsoft, AI credits and limits for Microsoft 365 subscriptions : https://support.microsoft.com/en-us/office/ai-credits-and-limits-for-microsoft-365-personal-family-and-premium-68530f1a-4459-4d02-9818-8233c1f673b8
+- Microsoft Canada, comparer les offres : https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products
+- Microsoft Canada, mise à niveau vers Premium : https://www.microsoft.com/en-ca/microsoft-365/premium-upgrade
+- Microsoft, Meet Microsoft 365 Premium (1er oct. 2025) : https://www.microsoft.com/en-us/copilot/blog/2025/10/01/meet-microsoft-365-premium-your-ai-and-productivity-powerhouse/
+- Microsoft, Introducing the new Copilot with Home, Code and Autopilot (25 sept. 2026) : https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/
+- Repérage seulement : Releasebot (mises à jour Copilot, nov. 2026).

@@ -25,19 +25,19 @@ for e in sorted(eps, key=lambda e: e['num'], reverse=True):
 <description>{html.escape(txt)}</description><content:encoded>{cdata(rich)}</content:encoded>
 <itunes:summary>{html.escape(e["description"])}</itunes:summary>
 <enclosure url="{base}/episodes/{e["fichier"]}" length="{os.path.getsize(p)}" type="audio/mpeg"/>
-<guid isPermaLink="false">productivia-{e["num"]:03d}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
+<guid isPermaLink="false">{e.get("guid", "productivia-r2-%03d" % e["num"])}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
 <itunes:duration>{d}</itunes:duration><itunes:episode>{e["num"]}</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item>''')
-desc = ("Chaque jour, jusqu'à cinq nouveaux outils d'intelligence artificielle pour la productivité personnelle, "
-        "présentés à travers des cas d'usage concrets. Sources officielles uniquement (annonces, documentation, notes de version, "
-        "pages tarifaires, pages sécurité), faits vérifiés distingués des déclarations des éditeurs, aucun prix inventé, "
-        "et un verdict pour chaque outil : à tester, à surveiller ou pas prioritaire.")
+desc = ("Chaque jour, une fonctionnalité de Claude Pro et une de Copilot dans Microsoft 365 Premium, plus jusqu'à trois "
+        "nouveaux outils d'IA sans équivalent, présentés à travers des cas pratiques complets pour la productivité personnelle. "
+        "Sources officielles uniquement, disponibilité et prix au Canada, aucun prix inventé, "
+        "et un verdict pour chaque élément : à tester, à surveiller ou pas prioritaire.")
 desc += f"\n\nÉcouter et partager les épisodes : {base}/"
 feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel><title>Productiv'IA</title><link>{base}/</link><language>fr</language>
 <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>
 <description>{html.escape(desc)}</description><itunes:summary>{html.escape(desc)}</itunes:summary>
-<itunes:subtitle>5 outils d'IA par jour, cas d'usage concrets, sources vérifiées</itunes:subtitle>
+<itunes:subtitle>Claude Pro et Copilot Premium au quotidien : cas pratiques, sources vérifiées</itunes:subtitle>
 <itunes:author>Productiv'IA</itunes:author><itunes:image href="{base}/cover.jpg"/><itunes:block>Yes</itunes:block>
 <image><url>{base}/cover.jpg</url><title>Productiv'IA</title><link>{base}/</link></image>
 <itunes:category text="Technology"/><itunes:category text="Business"/>

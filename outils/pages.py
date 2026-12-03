@@ -20,8 +20,8 @@ EMISSIONS = {
         autre=('Productiv\'IA', 'productivia/index.html')),
     'productivia': dict(
         nom="Productiv'IA", cover='cover.jpg', noindex=True,
-        resume="Chaque jour, jusqu'à cinq nouveaux outils d'IA pour la productivité personnelle, présentés "
-               "à travers des cas d'usage concrets. Sources officielles, faits vérifiés, aucun prix inventé.",
+        resume="Chaque jour, une fonctionnalité de Claude Pro et une de Copilot dans Microsoft 365 Premium, "
+               "avec des cas pratiques complets. Sources officielles, prix au Canada, aucun prix inventé.",
         couleurs='--fond:#14102a;--carte:#1d1838;--bord:#2e2752;--accent:#f6a07a;--texte:#eee;--doux:#b3abd0',
         autre=('Coffre-Fort', '../index.html')),
 }
