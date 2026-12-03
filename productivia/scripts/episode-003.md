@@ -3,11 +3,13 @@
 ## Ouverture
 
 ANTOINE: Bonjour et bienvenue dans Productiv'IA, l'émission qui vous fait découvrir des outils d'intelligence artificielle pour votre productivité personnelle, avec des cas pratiques à essayer le soir même.
-CAMILLE: Épisode trois, et un épisode bonus, puisque c'est notre deuxième de la journée ! Et on inaugure une formule un peu plus souple.
+CAMILLE: Épisode trois ! Et on inaugure une formule un peu plus souple.
 ANTOINE: Oui. Désormais, on vous présente jusqu'à cinq nouveautés par épisode, toutes sorties dans les six derniers mois, avec au moins un cas pratique pour chacune. Claude, dans l'abonnement Pro, et Copilot, dans Microsoft 365 Premium, restent nos priorités. Mais on s'ouvre aussi à Gemini, ChatGPT, Perplexity, Kimi ou DeepSeek, quand ils proposent quelque chose que Claude et Copilot n'ont pas, ou qu'ils font mieux.
 CAMILLE: La règle de rigueur, elle, ne change pas. Tout vient des pages officielles des éditeurs. Si une information n'y est pas, on vous le dit.
 ANTOINE: Au programme aujourd'hui, trois nouveautés. Deux chez Claude : la possibilité d'installer un artefact comme une vraie application sur votre ordinateur, et Claude sur l'Apple Watch.
 CAMILLE: Et une chez Google : les tâches dans Gemini, qui travaillent en arrière-plan et qui sont devenues gratuites le dix-sept novembre, avec le Canada dans la liste des pays. On vous expliquera pourquoi on l'inclut, alors que Claude et Copilot ont des fonctions voisines.
+ANTOINE: Et Copilot ?
+CAMILLE: Côté Copilot dans Microsoft 365 Premium, on n'a pas trouvé aujourd'hui, sur les pages officielles, de nouveauté grand public de moins de six mois qu'on ne vous ait pas déjà présentée. Plutôt que de remplir, on passe notre tour, et on y revient dès qu'il y a du neuf.
 ANTOINE: On commence.
 
 ## Claude : installer un artefact comme application
@@ -48,6 +50,8 @@ CAMILLE: Un minuteur sur mesure, avec sa propre icône dans le Dock, qui ne vous
 
 ANTOINE: Un deuxième cas, côté gestion de projet. Vous refaites la salle de bain au printemps. Il y a l'entrepreneur, le plombier, les achats, le budget, les dates.
 CAMILLE: Et tout est éparpillé entre les courriels, les textos et un carnet.
+ANTOINE: L'avant ?
+CAMILLE: L'avant : chercher le devis du plombier dans les courriels, recompter le budget sur un coin de table, et se demander qui devait commander la céramique.
 ANTOINE: La demande ?
 CAMILLE: « Crée un tableau de bord pour mon projet de rénovation de salle de bain. Une liste de tâches avec responsable, date prévue et statut. Un suivi du budget : montant prévu, dépensé, et écart, en dollars canadiens. Une ligne du temps des étapes. Je dois pouvoir ajouter et modifier les éléments moi-même. » Puis, une fois satisfait, vous l'installez comme application.
 ANTOINE: Le résultat ?
@@ -55,7 +59,9 @@ CAMILLE: Un petit logiciel de suivi de projet à vous, qui s'ouvre comme n'impor
 ANTOINE: La vérification ?
 CAMILLE: Faites le calcul de l'écart à la main sur deux ou trois lignes, pour vous assurer que les formules sont justes. Et fermez, rouvrez, pour vérifier que vos données sont toujours là.
 ANTOINE: Le piège ?
-CAMILLE: Le partage. La page d'aide dit que cette fonction permet aussi de créer et partager des applications. Si quelqu'un vous envoie une application faite par un autre, vous verrez un avertissement quand l'auteur n'est pas vérifié. Ne donnez jamais l'accès complet à une application dont vous ne connaissez pas l'auteur.
+CAMILLE: Le partage. La page d'aide dit que cette fonction permet aussi de créer et partager des applications. Si quelqu'un vous envoie une application faite par un autre, vous verrez un avertissement quand l'auteur n'est pas vérifié. Ne donnez jamais l'accès complet à une application dont vous ne connaissez pas l'auteur. Et ce tableau n'a besoin d'aucune permission particulière.
+ANTOINE: L'après ?
+CAMILLE: Un seul endroit pour tout le projet, ouvert en un clic, au lieu de trois outils et d'un carnet.
 ANTOINE: Et pour désinstaller ?
 CAMILLE: Menu Fichier, puis Apps, vous choisissez l'application, puis Uninstall. Sur Mac, elle va à la corbeille. La désinstallation retire les permissions, mais ne supprime pas l'artefact dans Claude.
 ANTOINE: Le verdict ?
@@ -75,7 +81,7 @@ CAMILLE: Sur Mac, cliquez sur le nom de l'application dans la barre des menus, p
 ANTOINE: Deuxième nouveauté, beaucoup plus récente : le premier décembre deux mille vingt-six, il y a deux jours, Anthropic a lancé Claude pour Apple Watch.
 CAMILLE: Et ce qu'on fait avec, c'est parler. Des conversations vocales avec Claude, depuis le poignet. On démarre une nouvelle session, ou on reprend une conversation récente, et on parle.
 ANTOINE: Pour qui ?
-CAMILLE: Toutes les offres : gratuite, Pro, Max, Ultra, Team et Enterprise. Donc inclus dans Pro, mais pas exclusif à Pro. Il faut une Apple Watch avec watchOS vingt-six ou plus récent, et un iPhone jumelé avec la dernière version de l'application Claude.
+CAMILLE: Toutes les offres : gratuite, Pro, Max, Ultra, Team et Enterprise. Donc inclus dans Pro sans supplément, et même dans l'offre gratuite. Il faut une Apple Watch avec watchOS vingt-six ou plus récent, et un iPhone jumelé avec la dernière version de l'application Claude.
 ANTOINE: Et sans l'iPhone ?
 CAMILLE: La montre fonctionne sans l'iPhone à proximité quand elle est sur le Wi-Fi ou sur le réseau cellulaire. Mais environ tous les quatorze jours, elle a besoin de l'iPhone à côté pour se reconnecter.
 ANTOINE: Au Canada ?
@@ -97,6 +103,8 @@ ANTOINE: La vérification ?
 CAMILLE: Vérifiez les heures dans votre agenda avant de partir. Et pour les questions fiscales, ce sont des pistes de discussion, pas un conseil financier personnalisé. C'est le comptable qui répond.
 ANTOINE: Le piège ?
 CAMILLE: Croire que la montre va créer l'événement ou le rappel. Elle ne le fait pas. Si vous voulez un rappel, il faudra le créer vous-même ensuite. Et côté sécurité, la page recommande un code d'accès sur la montre et la détection du poignet. Si vous perdez la montre, vous pouvez mettre fin à sa session dans les réglages de votre compte sur claude point ai.
+ANTOINE: L'après ?
+CAMILLE: Votre journée en tête et vos questions prêtes avant d'arriver, sans avoir sorti le téléphone de la poche.
 ANTOINE: Et pour l'installer ?
 CAMILLE: Un : mettez à jour l'application Claude sur l'iPhone et connectez-vous. Deux : si Claude n'apparaît pas sur la montre, installez-le depuis l'application Watch de l'iPhone. Trois : ouvrez Claude sur la montre avec l'iPhone à proximité : la montre se connecte toute seule, et vous recevez un courriel signalant une nouvelle montre. Quatre : touchez New session, et parlez. Pendant l'appel, vous pouvez couper le micro, régler le volume, ou ouvrir les réglages de voix, de langue, de vitesse et de modèle. Si de la musique ou un appel vous interrompt, touchez Resume.
 ANTOINE: Le verdict ?
@@ -104,14 +112,14 @@ CAMILLE: À tester si vous avez déjà une Apple Watch récente. Ce n'est pas un
 
 ## Gemini : les tâches en arrière-plan, désormais gratuites
 
-ANTOINE: Troisième nouveauté, chez Google. Camille, pourquoi parler de Gemini, alors que Claude et Copilot ont déjà des tâches planifiées ? On en a parlé dans les épisodes un et deux.
+ANTOINE: Troisième nouveauté, chez Google. Camille, pourquoi parler de Gemini, alors que Claude et Copilot ont déjà des tâches planifiées ? On les a présentées dans les épisodes un et deux.
 CAMILLE: Bonne question, et c'est justement notre nouvelle règle : on inclut un autre outil s'il n'a pas d'équivalent, ou s'il fait mieux. Ici, il y a deux arguments. Un : le prix. Selon les notes de version de Google, depuis le dix-sept novembre deux mille vingt-six, les tâches dans Gemini sont gratuites aux États-Unis, en Inde, au Canada, en Australie, au Japon et en Corée. Les tâches planifiées de Claude demandent une offre payante, et Cowork de Copilot demande Premium ou Pro. Deux : si votre vie est dans Gmail et Google Agenda, Gemini travaille directement dans ces outils.
 ANTOINE: Qu'est-ce que c'est, exactement ?
 CAMILLE: Google les décrit comme des tâches qui travaillent pour vous en arrière-plan, sur des projets en plusieurs étapes et des routines récurrentes. Le centre d'aide précise d'ailleurs que l'ancienne fonction Spark a été renommée. Une tâche peut utiliser vos applications connectées : Agenda, Docs, Drive, Gmail, Keep, Sheets, Slides et Google Tasks, entre autres. Elle peut aussi naviguer sur le web et produire des documents.
 ANTOINE: Où ça se passe ?
 CAMILLE: Dans l'application mobile Gemini, dans l'application Gemini pour Mac, et sur le site web de Gemini. Il faut avoir dix-huit ans ou plus, un compte Google personnel, pas un compte de travail ou d'école, et l'historique activé.
 ANTOINE: Et les limites de la version gratuite ?
-CAMILLE: C'est important. Sans abonnement, ou avec Google AI Plus, une tâche planifiée peut tourner au plus une fois par jour, dans une plage horaire générale : la nuit, le jour ou le soir. Pour une heure précise, ou plusieurs fois par jour, il faut Google AI Pro ou Ultra. Maximum dix planifications actives sans abonnement, et quinze tâches en cours en même temps. Le prix de Google AI Pro au Canada, on ne l'a pas vérifié pour cet épisode.
+CAMILLE: C'est important. Sans abonnement, ou avec Google AI Plus, une tâche planifiée peut tourner au plus une fois par jour, dans une plage horaire générale : la nuit, le jour ou le soir. Pour une heure précise, ou plusieurs fois par jour, il faut Google AI Pro ou Ultra. Maximum dix planifications actives sans abonnement, et quinze tâches en cours en même temps. Et pour Google AI Pro au Canada : prix non vérifié au moment de l'enregistrement.
 ANTOINE: Et les confirmations ?
 CAMILLE: Le centre d'aide dit que Gemini est conçu pour toujours demander votre accord avant certaines actions : envoyer des communications, supprimer vos données, partager des informations sensibles, faire des achats, des transactions financières, ou remplir et soumettre des formulaires web. Une exception à connaître : Gemini peut faire des actions en lot sur vos tâches privées dans Google Tasks sans confirmation.
 ANTOINE: Et le français ?
@@ -164,6 +172,6 @@ CAMILLE: À tester, surtout si vous utilisez Gmail et Google Agenda sans payer d
 ANTOINE: Récapitulons. Côté Claude : installer un artefact comme application, en bêta depuis le vingt-quatre novembre, sur Mac et Windows. Verdict : à tester, sans jamais accorder l'accès complet sans raison.
 CAMILLE: Claude pour Apple Watch, depuis le premier décembre, sur toutes les offres. Verdict : à tester si vous avez déjà la montre.
 ANTOINE: Et chez Google : les tâches dans Gemini, gratuites au Canada depuis le dix-sept novembre, une fois par jour dans la version gratuite. Verdict : à tester pour les utilisateurs de Gmail sans abonnement.
-CAMILLE: Et le fil rouge de ces trois épisodes : dites toujours à l'outil ce qu'il ne doit pas faire, et accordez le minimum de permissions.
+CAMILLE: Et le conseil du jour : dites toujours à l'outil ce qu'il ne doit pas faire, et accordez le minimum de permissions.
 ANTOINE: Merci de nous avoir écoutés. À demain matin pour l'épisode quatre.
 CAMILLE: Bonne journée, et bons essais !

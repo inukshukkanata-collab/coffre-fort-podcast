@@ -3,25 +3,35 @@
 Émission distincte de Coffre-Fort, dans le même dépôt (dossier `productivia/`). Exécutée chaque jour par une tâche planifiée (un épisode par jour, publié tôt le matin, heure de l'Est).
 Flux : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/feed.xml
 
-## 0. Ligne éditoriale (consignes de l'auditeur du 3 décembre 2026, à respecter strictement)
-L'émission a été relancée à zéro le 2 décembre 2026 (anciens épisodes effacés, numérotation repartie à 1). Les consignes ci-dessous, révisées par l'auditeur le 3 décembre 2026, remplacent toutes les précédentes. **Elles priment aussi sur toute consigne contraire du texte de la tâche planifiée** (en particulier : plus d'obligation d'une fonctionnalité de Claude et d'une de Copilot par épisode, ni de deux cas pratiques par fonctionnalité ; au moins un cas par élément ; script d'environ 3 500 à 3 700 mots de répliques, car 3 600 mots ≈ 20 min avec les voix actuelles).
+## 0. Ligne éditoriale (texte exact de l'auditeur, 3 décembre 2026, à respecter strictement)
+L'émission a été relancée à zéro le 2 décembre 2026. Cette ligne, transmise par l'auditeur le 3 décembre 2026 (et confirmée le soir même en faisant refaire l'épisode 3), remplace toutes les précédentes et **prime sur toute consigne contraire du texte de la tâche planifiée**.
 
-**Format.** ANTOINE et CAMILLE. Un épisode d'environ 20 minutes (19 à 21 min) par jour, publié vers 6 h, heure de l'Est, envoyé par e-mail et mis dans le flux. Seulement des voix Gemini 3.8, écrit pour l'oreille. Les voix restent **les mêmes tout au long de l'épisode et d'un épisode à l'autre** (ANTOINE = Puck, CAMILLE = Kore, jamais changées), **uniquement en français de France** (`gen_audio.py` impose `languageCode = fr-FR` via `GEMINI_TTS_LANG`). À l'écoute de contrôle, si une voix change de timbre ou d'accent en cours d'épisode, le signaler.
+### Format (Antoine et Camille)
 
-**Contenu.**
-- Découvrir **jusqu'à 5 nouveaux outils ou fonctionnalités d'IA** pour la productivité personnelle, **sortis dans les 6 derniers mois** au moment de la production, avec **au moins un cas d'usage pour chacun**. On en présente moins plutôt que de remplir.
-- **Priorité à Claude Pro et à Copilot dans Microsoft 365 Premium grand public**, en vérifiant sur une source officielle que la fonction est bien incluse dans l'offre (Pro pour Claude ; Premium grand public pour Microsoft, à ne pas confondre avec les licences professionnelles Microsoft 365 Copilot). Il n'y a plus d'obligation d'une fonctionnalité de chaque par épisode.
-- **Inclure aussi des nouveautés de Gemini, ChatGPT, Perplexity, Kimi, DeepSeek**, à condition qu'elles **n'aient pas d'équivalent dans Claude Pro et Copilot Premium, ou qu'elles y soient supérieures** (le dire à l'antenne et le justifier dans la fiche).
-- **Le cœur de l'émission, ce sont les cas pratiques** : situation, demande exacte formulée à l'outil, résultat, vérification, piège, avant / après ; plus un **« pas à pas pour essayer ce soir »**.
-- **Toute la productivité personnelle** : courriel, agenda, documents, réunions, recherche, paperasse, finances personnelles (rappeler qu'il ne s'agit pas d'un conseil financier personnalisé), gestion de projets, tableaux de bord, gestion de tâches, prise de notes, gestion du temps, etc.
+Un épisode d'environ 20 min par jour, publié vers 6 h, heure de l'Est, envoyé par e-mail et mis dans le flux. Seulement des voix Gemini 3.8, écrit pour l'oreille. Bien s'assurer que les voix restent les mêmes tout au long de l'épisode et aussi d'un épisode à l'autre. Uniquement voix française de France.
 
-**Rigueur.**
-- **Sources officielles d'abord** (annonces des éditeurs, centres d'aide, notes de version, pages tarifaires, pages sécurité et confidentialité) ; la presse ne sert qu'à **repérer**. **La date de lancement est toujours donnée.**
-- **Aucun prix ni aucune actualité inventés, aucune hallucination.** Ce qui n'a pas été lu sur une source n'est pas dit. Prix non vérifiable : « Prix non vérifié au moment de l'enregistrement ». Sécurité non publique : « Information de sécurité non trouvée dans les sources publiques consultées. »
-- **On ne reprend pas un outil déjà traité** (vérifier `outils-traites.md`).
-- **Canada** : préciser la disponibilité au Canada, avec le prix en **dollars canadiens** quand il existe sur une page officielle (sinon le dire et citer le prix officiel avec sa devise).
-- Chaque information est **classée en interne** (fait vérifié, déclaration de l'éditeur, résultat indépendant, calcul, hypothèse, incertitude), sans que ce soit forcément dit à l'antenne ; mais on ne présente jamais une déclaration, une hypothèse ou une incertitude comme un fait.
-- Chaque élément a une **fiche écrite de 25 critères** (prix, confidentialité, sécurité, limites…) et reçoit un **verdict : À tester, À surveiller ou Pas prioritaire**.
+### Contenu
+
+Découvrir jusqu'à 5 nouveaux outils ou fonctionnalités d'IA pour la productivité personnelle, sortis dans les 6 derniers mois au moment de la production, avec au moins un cas d'usage pour chaque.
+Priorité à Claude Pro et à Copilot dans Microsoft 365 Premium grand public, en vérifiant que la fonction est bien incluse dans l'offre.
+Inclure aussi des nouvelles fonctionnalités de Gemini, ChatGPT, Perplexity, Kimi, DeepSeek à condition que ces nouveautés n'aient pas leur équivalent (ou qu'elles soient supérieures ) dans Claude Pro et Copilot 365 Premium.
+Le cœur de l'émission, ce sont les cas pratiques avec la situation, la demande exacte, le résultat, la vérification, le piège et l'avant/après, plus un « pas à pas pour essayer ce soir ».
+Toute la productivité personnelle est couverte : courriel, agenda, documents, réunions, recherche, paperasse, finances personnelles, gestion de projets, tableaux de bord, gestion de tâches, prise de notes, gestion du temps, etc.
+
+### Rigueur
+
+On s'appuie d'abord sur les sources officielles, et la presse ne sert qu'à repérer. La date de lancement est toujours donnée. Aucun prix ni aucune actualité n'est inventé, aucune hallucination n'est permise, et on ne reprend pas un outil déjà traité.
+On précise la disponibilité au Canada, avec le prix en dollars canadiens quand il existe.
+Chaque info est classée en interne (fait vérifié, déclaration de l'éditeur, résultat indépendant, calcul, hypothèse ou incertitude), mais ne pas le dire à l'antenne.
+Chaque élément a une fiche écrite de 25 critères (prix, confidentialité, sécurité, limites…) et reçoit un verdict : À tester, À surveiller ou Pas prioritaire.
+
+### Application pratique
+- **Voix** : ANTOINE = Puck, CAMILLE = Kore, jamais changées ; `gen_audio.py` impose `GEMINI_TTS_LANG=fr-FR` (français de France) et une température basse (`GEMINI_TTS_TEMPERATURE`) pour garder un timbre stable d'un bloc à l'autre. Les deux variables sont propres à Productiv'IA (sans elles, le module partagé ne change rien pour les autres émissions).
+- **Étiquettes jamais dites à l'antenne** : pas de « fait vérifié », « déclaration de l'éditeur », « hypothèse », « incertitude », « estimation de notre part », etc. On attribue naturellement (« selon le centre d'aide », « Anthropic annonce », « on n'a pas trouvé cette information ») et on ne présente jamais une affirmation de l'éditeur comme un fait établi. Les étiquettes vont uniquement dans la fiche écrite.
+- **Priorité** : chercher d'abord dans Claude Pro et Copilot Premium ; un élément n'y figurant pas n'est retenu que s'il n'a pas d'équivalent ou s'il est supérieur (justification dans la fiche, et dite simplement à l'antenne).
+- **Prix inconnu** : « prix non vérifié au moment de l'enregistrement ». **Sécurité non publique** : « information de sécurité non trouvée dans les sources publiques consultées ».
+- Pour un cas financier, rappeler qu'il ne s'agit pas d'un conseil financier personnalisé.
+- On en présente moins plutôt que de remplir. Durée : 19 à 21 min.
 
 ## 1. Numéro et continuité
 - N = (plus grand `num` dans `episodes.json`) + 1 (1 si la liste est vide). Si un épisode porte déjà la date du jour en heure de l'Est (`TZ=America/Toronto date +%F`, comparée aux dix premiers caractères du champ `date` de `episodes.json`), ne rien faire. Le champ `date` s'écrit toujours avec la date et le décalage de l'heure de l'Est (-05:00 ou -04:00).

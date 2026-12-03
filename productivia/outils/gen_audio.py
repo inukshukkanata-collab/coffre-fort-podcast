@@ -24,6 +24,7 @@ track = sys.argv[4] if len(sys.argv) > 4 else '1'
 ENGINE = os.environ.get('TTS_ENGINE', 'auto')
 # Règle de l'auditeur : voix en français de France uniquement, identiques d'un épisode à l'autre.
 os.environ.setdefault('GEMINI_TTS_LANG', 'fr-FR')
+os.environ.setdefault('GEMINI_TTS_TEMPERATURE', '0.6')   # timbre stable d'un bloc et d'un épisode à l'autre
 VD = os.environ.get('VOICES_DIR', '/tmp/tts')
 
 # Voix fixes : ne pas changer d'un épisode à l'autre.

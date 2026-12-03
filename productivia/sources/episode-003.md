@@ -1,6 +1,6 @@
 # Productiv'IA, épisode 3 : fiches d'analyse et sources
 
-Recherche faite le 3 décembre 2026 (heure de l'Est), première application de la ligne éditoriale du 3 décembre 2026. Fenêtre d'antériorité : 3 juin 2026 → 3 décembre 2026.
+Recherche faite le 3 décembre 2026 (heure de l'Est), épisode refait le soir même à la demande de l'auditeur ; application stricte de la ligne éditoriale du 3 décembre 2026. Fenêtre d'antériorité : 3 juin 2026 → 3 décembre 2026.
 Étiquettes : **FV** fait vérifié (source officielle lue), **DÉ** déclaration de l'éditeur, **RI** résultat indépendant, **CA** calcul, **HY** hypothèse, **IN** incertitude, **NT** non trouvé dans les sources consultées.
 
 ## Candidats écartés

@@ -35,7 +35,8 @@ def _ascii(name):
 def _body(model, lines, voices):
     cfg = {'multiSpeakerVoiceConfig': {'speakerVoiceConfigs': [
         {'speaker': _ascii(s), 'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': v}}} for s, v in voices.items()]}}
-    gen = {'responseModalities': ['AUDIO'], 'temperature': 1.0, 'speechConfig': cfg}
+    # Température : 1.0 par défaut ; GEMINI_TTS_TEMPERATURE la baisse pour un timbre plus stable (Productiv'IA).
+    gen = {'responseModalities': ['AUDIO'], 'temperature': float(os.environ.get('GEMINI_TTS_TEMPERATURE', '1.0')), 'speechConfig': cfg}
     if os.environ.get('GEMINI_TTS_LANG'):
         # Langue imposée (ex. fr-FR pour Productiv'IA : français de France uniquement). Sans la variable, rien ne change.
         cfg['languageCode'] = os.environ['GEMINI_TTS_LANG']
