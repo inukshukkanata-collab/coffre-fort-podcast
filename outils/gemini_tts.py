@@ -36,6 +36,9 @@ def _body(model, lines, voices):
     cfg = {'multiSpeakerVoiceConfig': {'speakerVoiceConfigs': [
         {'speaker': _ascii(s), 'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': v}}} for s, v in voices.items()]}}
     gen = {'responseModalities': ['AUDIO'], 'temperature': 1.0, 'speechConfig': cfg}
+    if os.environ.get('GEMINI_TTS_LANG'):
+        # Langue imposée (ex. fr-FR pour Productiv'IA : français de France uniquement). Sans la variable, rien ne change.
+        cfg['languageCode'] = os.environ['GEMINI_TTS_LANG']
     if model.startswith('gemini-3.8'):
         # Format récent : une partie par réplique, avec le locuteur en métadonnée.
         parts = [{'text': t, 'speechMetadata': {'speaker': _ascii(s)}} for s, t in lines]

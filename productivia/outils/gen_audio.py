@@ -22,6 +22,8 @@ script, out = sys.argv[1], sys.argv[2]
 title = sys.argv[3] if len(sys.argv) > 3 else "Productiv'IA"
 track = sys.argv[4] if len(sys.argv) > 4 else '1'
 ENGINE = os.environ.get('TTS_ENGINE', 'auto')
+# Règle de l'auditeur : voix en français de France uniquement, identiques d'un épisode à l'autre.
+os.environ.setdefault('GEMINI_TTS_LANG', 'fr-FR')
 VD = os.environ.get('VOICES_DIR', '/tmp/tts')
 
 # Voix fixes : ne pas changer d'un épisode à l'autre.
