@@ -24,6 +24,12 @@ EMISSIONS = {
                "avec des cas pratiques complets. Sources officielles, prix au Canada, aucun prix inventé.",
         couleurs='--fond:#14102a;--carte:#1d1838;--bord:#2e2752;--accent:#f6a07a;--texte:#eee;--doux:#b3abd0',
         autre=('Coffre-Fort', '../index.html')),
+    'dealia': dict(
+        nom="Deal'IA", cover='cover.jpg', noindex=True,
+        resume="Chaque matin, des outils d'IA récents présentés à travers des cas concrets pour le capital-investissement, "
+               "les banquiers d'affaires, les administrateurs et les PDG de PME du lower mid market au Canada.",
+        couleurs='--fond:#0b1622;--carte:#132233;--bord:#1f3448;--accent:#d8b45a;--texte:#eee;--doux:#9fb2c4',
+        autre=('Coffre-Fort', '../index.html')),
 }
 
 esc = lambda s: html.escape(str(s), quote=True)
@@ -75,7 +81,7 @@ def carte(e, d, base, prefixe, cochable):
 
 
 def build_pages(site, base, cle, eps, durees, racine):
-    """site : dossier de l'émission ; base : son URL publique ; cle : 'coffre-fort' ou 'productivia' ;
+    """site : dossier de l'émission ; base : son URL publique ; cle : 'coffre-fort', 'productivia' ou 'dealia' ;
     durees : {num: secondes} ; racine : chemin relatif du dossier vers la racine du dépôt ('' ou '../')."""
     em = EMISSIONS[cle]
     base = base.rstrip('/')
