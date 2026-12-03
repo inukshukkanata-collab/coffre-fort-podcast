@@ -63,5 +63,54 @@
     "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
    }
   ]
+ },
+ {
+  "num": 2,
+  "titre": "Épisode 2 : Claude livre vos fichiers, Copilot passe aux actes",
+  "description": "Côté Claude Pro : l'envoi et la récupération de fichiers dans les applications connectées (bêta depuis le 24 novembre 2026), avec deux cas pratiques (classeur des dépenses de la maison, présentation livrée dans un dossier partagé), verdict À tester. Côté Microsoft 365 Premium : Copilot Cowork pour les comptes personnels (préversion, États-Unis et Canada), avec deux cas pratiques (synthèse du matin planifiée, organisation du souper des fêtes), verdict À tester pour les abonnés Premium.",
+  "date": "2026-12-03T05:47:00-05:00",
+  "fichier": "productivia-002.mp3",
+  "sources": [
+   {
+    "titre": "Anthropic, notes de version de Claude",
+    "url": "https://support.claude.com/en/articles/12138966-release-notes"
+   },
+   {
+    "titre": "Anthropic, Send files to connected apps and save files from them",
+    "url": "https://support.claude.com/en/articles/18534325"
+   },
+   {
+    "titre": "Anthropic, Supported Regions Policy",
+    "url": "https://www.anthropic.com/legal/supported-regions"
+   },
+   {
+    "titre": "Anthropic, tarifs",
+    "url": "https://claude.com/pricing"
+   },
+   {
+    "titre": "Microsoft, Get started with Copilot Cowork for personal accounts (preview)",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-cowork"
+   },
+   {
+    "titre": "Microsoft, What Copilot Cowork uses and stores (Preview)",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/cowork-uses-stores"
+   },
+   {
+    "titre": "Microsoft, Copilot App Updates for Personal, Work, and School Accounts",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+   },
+   {
+    "titre": "Microsoft, AI credits and limits for Microsoft 365 subscriptions",
+    "url": "https://support.microsoft.com/en-us/office/ai-credits-and-limits-for-microsoft-365-personal-family-and-premium-68530f1a-4459-4d02-9818-8233c1f673b8"
+   },
+   {
+    "titre": "Microsoft Canada, comparer les offres",
+    "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+   },
+   {
+    "titre": "Microsoft, Introducing the new Copilot with Home, Code and Autopilot (25 sept. 2026)",
+    "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+   }
+  ]
  }
 ]
