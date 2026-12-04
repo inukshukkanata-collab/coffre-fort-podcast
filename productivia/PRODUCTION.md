@@ -1,7 +1,7 @@
 # Guide de production d'un épisode de Productiv'IA
 
 Émission distincte de Coffre-Fort, dans le même dépôt (dossier `productivia/`). Exécutée chaque jour par une tâche planifiée (un épisode par jour, publié tôt le matin, heure de l'Est).
-Flux : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/feed.xml
+Flux (abonnement de l'auditeur) : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/prive.xml (feed.xml est généré aussi)
 
 ## 0. Ligne éditoriale (consignes de l'auditeur du 4 décembre 2026, texte d'origine, à respecter strictement)
 L'émission a été relancée à zéro le 4 décembre 2026 : tous les épisodes précédents (y compris ceux de la relance du 2 décembre) ont été effacés et la numérotation repart à 1. Les épisodes 1, 2 et 3 de cette série ont été publiés le 4 décembre 2026 ; à partir du 5 décembre, un épisode par jour (4, 5, 6…). Ces consignes remplacent toutes les précédentes.
@@ -40,7 +40,7 @@ Application pratique :
 - **Aucune hallucination** : ce qui n'a pas été lu sur une source officielle n'est pas dit. Sécurité non publique : « Information de sécurité non trouvée dans les sources publiques consultées. »
 - Pages officielles bloquées depuis le conteneur (ex. help.openai.com, refusé par le proxy) : les lire avec le navigateur intégré si disponible, sinon ne rien affirmer.
 - Durée : environ 20 minutes (19 à 21 min).
-- Flux public pour Apple Podcasts (décision de l'auditeur du 4 décembre 2026) : pas de balise itunes:block dans le flux de Productiv'IA, sinon Apple refuse l'abonnement par URL.
+- Flux privés (itunes:block), comme Coffre-Fort et Deal'IA. L'auditeur est abonné dans Apple Podcasts à `productivia/prive.xml` (4 décembre 2026) : l'ancienne adresse `feed.xml`, soumise à Podcasts Connect, n'est plus acceptée par Apple pour l'abonnement par URL. `build_feed.py` génère les deux fichiers : toujours les publier ensemble ; ne jamais soumettre `prive.xml` à Podcasts Connect.
 
 ## 1. Numéro et continuité
 - N = (plus grand `num` dans `episodes.json`) + 1 (1 si la liste est vide). Si un épisode porte déjà la date du jour en heure de l'Est (`TZ=America/Toronto date +%F`, comparée aux dix premiers caractères du champ `date` de `episodes.json`), ne rien faire. Le champ `date` s'écrit toujours avec la date et le décalage de l'heure de l'Est (-05:00 ou -04:00).

@@ -38,7 +38,7 @@ feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>
 <description>{html.escape(desc)}</description><itunes:summary>{html.escape(desc)}</itunes:summary>
 <itunes:subtitle>Nouveautés IA pour la productivité : cas pratiques, sources vérifiées</itunes:subtitle>
-<itunes:author>Productiv'IA</itunes:author><itunes:image href="{base}/cover.jpg"/>
+<itunes:block>Yes</itunes:block><itunes:author>Productiv'IA</itunes:author><itunes:image href="{base}/cover.jpg"/>
 <image><url>{base}/cover.jpg</url><title>Productiv'IA</title><link>{base}/</link></image>
 <itunes:category text="Technology"/><itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
@@ -46,7 +46,7 @@ feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 </channel></rss>'''
 open(os.path.join(site, 'feed.xml'), 'w', encoding='utf-8').write(feed)
 # Flux privé (itunes:block) à une adresse jamais soumise à Podcasts Connect : s'abonner par URL dans Apple Podcasts
-prive = feed.replace(f'{base}/feed.xml', f'{base}/prive.xml').replace('<itunes:author>', '<itunes:block>Yes</itunes:block><itunes:author>', 1)
+prive = feed.replace(f'{base}/feed.xml', f'{base}/prive.xml')
 open(os.path.join(site, 'prive.xml'), 'w', encoding='utf-8').write(prive)
 print('feed.xml :', len(eps), 'épisode(s)')
 

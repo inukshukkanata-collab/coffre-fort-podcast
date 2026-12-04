@@ -8,7 +8,7 @@
 
 Écouter et partager les épisodes : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/</itunes:summary>
 <itunes:subtitle>Nouveautés IA pour la productivité : cas pratiques, sources vérifiées</itunes:subtitle>
-<itunes:author>Productiv'IA</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/cover.jpg"/>
+<itunes:block>Yes</itunes:block><itunes:author>Productiv'IA</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/cover.jpg"/>
 <image><url>https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/cover.jpg</url><title>Productiv'IA</title><link>https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/</link></image>
 <itunes:category text="Technology"/><itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
