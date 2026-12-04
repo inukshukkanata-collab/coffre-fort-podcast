@@ -6,14 +6,83 @@
   "date": "2026-12-03T15:12:00-05:00",
   "fichier": "dealia-001.mp3",
   "sources": [
-   {"titre": "Anthropic, notes de version de Claude", "url": "https://support.claude.com/en/articles/12138966-release-notes"},
-   {"titre": "Anthropic, What are artifacts and how do I use them?", "url": "https://support.claude.com/en/articles/17153992"},
-   {"titre": "Anthropic, Get started with Claude Docs", "url": "https://support.claude.com/en/articles/16923645"},
-   {"titre": "Anthropic, tarifs", "url": "https://claude.com/pricing"},
-   {"titre": "Microsoft 365 Blog, Copilot in Excel built for the era of Frontier Finance (25 juin 2026)", "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/"},
-   {"titre": "Microsoft, Get started with Copilot in Excel", "url": "https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel"},
-   {"titre": "Microsoft, Frequently asked questions about Copilot in Excel", "url": "https://support.microsoft.com/en-gb/excel/copilot/frequently-asked-questions-about-copilot-in-excel"},
-   {"titre": "Microsoft Canada, comparer les offres Microsoft 365", "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"}
+   {
+    "titre": "Anthropic, notes de version de Claude",
+    "url": "https://support.claude.com/en/articles/12138966-release-notes"
+   },
+   {
+    "titre": "Anthropic, What are artifacts and how do I use them?",
+    "url": "https://support.claude.com/en/articles/17153992"
+   },
+   {
+    "titre": "Anthropic, Get started with Claude Docs",
+    "url": "https://support.claude.com/en/articles/16923645"
+   },
+   {
+    "titre": "Anthropic, tarifs",
+    "url": "https://claude.com/pricing"
+   },
+   {
+    "titre": "Microsoft 365 Blog, Copilot in Excel built for the era of Frontier Finance (25 juin 2026)",
+    "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/"
+   },
+   {
+    "titre": "Microsoft, Get started with Copilot in Excel",
+    "url": "https://support.microsoft.com/en-us/excel/copilot/get-started-with-copilot-in-excel"
+   },
+   {
+    "titre": "Microsoft, Frequently asked questions about Copilot in Excel",
+    "url": "https://support.microsoft.com/en-gb/excel/copilot/frequently-asked-questions-about-copilot-in-excel"
+   },
+   {
+    "titre": "Microsoft Canada, comparer les offres Microsoft 365",
+    "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+   }
+  ]
+ },
+ {
+  "num": 2,
+  "titre": "Épisode 2 : Claude dans Outlook pour piloter un processus de vente, et Cowork chez les abonnés Premium",
+  "description": "Le fil conducteur : la boîte de réception. Claude pour Outlook (Pro, disponible depuis le 17 novembre 2026) pour un banquier qui trie les retours d'acheteurs et une PDG qui prépare sa rencontre bancaire, verdict À tester. Le connecteur Microsoft personnel de Claude (2 novembre 2026) pour une administratrice avant son comité d'audit, verdict À tester. Cowork dans Copilot, en préversion pour Microsoft 365 Premium au Canada (27 $ CA par mois), pour un plan des 100 jours et une recherche de cibles, verdict À surveiller.",
+  "date": "2026-12-04T05:52:00-05:00",
+  "fichier": "dealia-002.mp3",
+  "sources": [
+   {
+    "titre": "Anthropic, notes de version (changelog)",
+    "url": "https://claude.com/changelog"
+   },
+   {
+    "titre": "Anthropic, Use Claude for Outlook",
+    "url": "https://support.claude.com/en/articles/14855664"
+   },
+   {
+    "titre": "Anthropic, Connect to Microsoft 365",
+    "url": "https://support.claude.com/en/articles/15183774-connect-to-microsoft-365"
+   },
+   {
+    "titre": "Anthropic, tarifs",
+    "url": "https://claude.com/pricing"
+   },
+   {
+    "titre": "Microsoft, Introducing the new Copilot with Home, Code and Autopilot (25 sept. 2026)",
+    "url": "https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/"
+   },
+   {
+    "titre": "Microsoft, Get started with Copilot Cowork for personal accounts (preview)",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-cowork"
+   },
+   {
+    "titre": "Microsoft, Understand AI usage and Copilot credits in Microsoft 365",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/understand-copilot-credits-microsoft-365"
+   },
+   {
+    "titre": "Microsoft, Copilot app updates for personal, work, and school accounts",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+   },
+   {
+    "titre": "Microsoft Canada, comparer les offres Microsoft 365",
+    "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+   }
   ]
  }
 ]
