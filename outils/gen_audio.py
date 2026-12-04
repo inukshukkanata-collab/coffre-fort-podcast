@@ -39,7 +39,7 @@ SUB = [('Finary', 'Finari'), ('Kubera', 'Koubéra'), ('getquin', 'guette-kouine'
        ('Maybe Finance', 'Méï-bi Faïnance'), ('Sure ', 'Chour '), ('Sure,', 'Chour,'),
        ('macOS', 'mac O S'), ('Touch ID', 'Toutch aï di'), ('Apple Silicon', 'Apeul Silicone'),
        ('Apple', 'Apeul'), ('CELIAPP', 'céli-app'), ('CELI', 'céli'), ('REER', 'R E E R'),
-       ('Monte-Carlo', 'Monté-Carlo')]
+       ('Monte-Carlo', 'Monté-Carlo'), ('X-ray', 'Ixe-rèï')]
 
 SR = 44100
 tmp = '/tmp/tts-seg'

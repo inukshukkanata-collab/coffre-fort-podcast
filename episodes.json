@@ -83,5 +83,12 @@
     "description": "Allocation par classe d'actifs, allocation cible et rééquilibrage avec des bandes de tolérance, exposition géographique et sectorielle avec des références mondiales. Puis on ouvre les FNB grâce aux fichiers de positions téléchargés soi-même, pour révéler chevauchements et concentration réelle, sans qu'aucune donnée ne quitte le Mac.",
     "date": "2026-12-03T05:25:00-05:00",
     "fichier": "coffre-fort-012.mp3"
+  },
+  {
+    "num": 13,
+    "titre": "Épisode 13 : Le détecteur de frais, RFG, courtage et coût réel sur vingt ans",
+    "description": "Le ratio des frais de gestion prélevé chaque jour sans facture, puis le courtage, l'écart caché sur la conversion de devises, les frais de compte et de conseil, et ce que deux pour cent coûtent vraiment sur vingt ans. On construit un détecteur de frais qui trouve tous ses chiffres sans aucune connexion, avec un moteur de règles qui rend visible sans juger.",
+    "date": "2026-12-04T05:23:00-05:00",
+    "fichier": "coffre-fort-013.mp3"
   }
 ]
