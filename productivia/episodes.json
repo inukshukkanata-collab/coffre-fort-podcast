@@ -115,11 +115,11 @@
  },
  {
   "num": 3,
-  "guid": "productivia-r2-003b",
-  "titre": "Épisode 3 : vos propres applis, Claude au poignet, et Gemini qui travaille gratuitement",
+  "guid": "productivia-r2-003c",
+  "titre": "Épisode 3 (nouvelle version) : vos propres applis, Claude au poignet, et Gemini qui travaille gratuitement",
   "description": "Trois nouveautés, avec des cas pratiques pour chacune. Claude : installer un artefact comme application sur Mac ou Windows (bêta depuis le 24 novembre 2026), verdict À tester ; Claude pour Apple Watch (1er décembre 2026, toutes offres), verdict À tester pour les propriétaires de montre. Google : les tâches dans Gemini, gratuites au Canada depuis le 17 novembre 2026, verdict À tester pour les utilisateurs de Gmail sans abonnement.",
   "date": "2026-12-03T18:25:00-05:00",
-  "fichier": "productivia-003.mp3",
+  "fichier": "productivia-003b.mp3",
   "sources": [
    {
     "titre": "Anthropic, notes de version de Claude",
