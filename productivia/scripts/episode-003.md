@@ -1,177 +1,168 @@
-# Productiv'IA, épisode 3 : vos propres applis, Claude au poignet, et Gemini qui travaille gratuitement
+# Productiv'IA, épisode 3 : vos propres outils, vos documents au propre, et Claude au poignet
 
 ## Ouverture
 
 ANTOINE: Bonjour et bienvenue dans Productiv'IA, l'émission qui vous fait découvrir des outils d'intelligence artificielle pour votre productivité personnelle, avec des cas pratiques à essayer le soir même.
-CAMILLE: Épisode trois ! Et on inaugure une formule un peu plus souple.
-ANTOINE: Oui. Désormais, on vous présente jusqu'à cinq nouveautés par épisode, toutes sorties dans les six derniers mois, avec au moins un cas pratique pour chacune. Claude, dans l'abonnement Pro, et Copilot, dans Microsoft 365 Premium, restent nos priorités. Mais on s'ouvre aussi à Gemini, ChatGPT, Perplexity, Kimi ou DeepSeek, quand ils proposent quelque chose que Claude et Copilot n'ont pas, ou qu'ils font mieux.
-CAMILLE: La règle de rigueur, elle, ne change pas. Tout vient des pages officielles des éditeurs. Si une information n'y est pas, on vous le dit.
-ANTOINE: Au programme aujourd'hui, trois nouveautés. Deux chez Claude : la possibilité d'installer un artefact comme une vraie application sur votre ordinateur, et Claude sur l'Apple Watch.
-CAMILLE: Et une chez Google : les tâches dans Gemini, qui travaillent en arrière-plan et qui sont devenues gratuites le dix-sept novembre, avec le Canada dans la liste des pays. On vous expliquera pourquoi on l'inclut, alors que Claude et Copilot ont des fonctions voisines.
-ANTOINE: Et Copilot ?
-CAMILLE: Côté Copilot dans Microsoft 365 Premium, on n'a pas trouvé aujourd'hui, sur les pages officielles, de nouveauté grand public de moins de six mois qu'on ne vous ait pas déjà présentée. Plutôt que de remplir, on passe notre tour, et on y revient dès qu'il y a du neuf.
-ANTOINE: On commence.
+CAMILLE: Épisode trois. Après la délégation et le courriel, le fil conducteur du jour, c'est fabriquer. Se fabriquer ses propres petits outils, produire des documents propres sans logiciel de mise en page, et avoir un assistant qui vous suit quand vous n'êtes pas devant l'écran.
+ANTOINE: La méthode : les pages officielles des éditeurs d'abord, lues avant l'enregistrement, avec la date de lancement. Et ce qu'on n'a pas trouvé, on le dit.
+CAMILLE: Au programme, cinq éléments, et Claude se taille la part du lion aujourd'hui. Trois nouveautés : installer un artefact comme une application sur votre ordinateur, Claude Design qui s'est installé dans Claude, et Claude pour Apple Watch.
+ANTOINE: Puis deux astuces, parce que c'est notre règle quand il n'y a pas assez de nouveautés vérifiées : une astuce Claude Pro, les projets, pour ranger la paperasse d'une démarche longue. Et une astuce Copilot dans Microsoft 365, avec PowerPoint et Excel pour préparer un voyage en famille.
+CAMILLE: Et pourquoi pas de nouveauté Copilot aujourd'hui ?
+ANTOINE: Parce que les nouveautés de Copilot qu'on a lues ce mois-ci sur les pages officielles visent surtout les licences professionnelles, et que celles du grand public, on vous les a présentées aux épisodes un et deux. On préfère une astuce utile à une nouveauté inventée.
 
 ## Claude : installer un artefact comme application
 
-ANTOINE: Camille, rappelons d'abord ce qu'est un artefact.
-CAMILLE: Un artefact, c'est ce que Claude fabrique à côté de la conversation : une petite page interactive, un outil, un tableau de bord, un minuteur, un formulaire. Jusqu'ici, ça vivait dans la fenêtre de Claude.
+ANTOINE: Camille, d'abord, un artefact, c'est quoi ?
+CAMILLE: C'est ce que Claude fabrique à côté de la conversation : une petite page interactive, un outil, un tableau de bord, un formulaire. Jusqu'ici, ça vivait dans la fenêtre de Claude.
 ANTOINE: Et la nouveauté ?
-CAMILLE: Le vingt-quatre novembre deux mille vingt-six, Anthropic annonce dans ses notes de version qu'on peut installer un artefact comme une application sur son Mac ou son ordinateur Windows. Il a sa propre fenêtre et sa propre icône. Sur Mac, il se range dans un dossier Claude Apps des Applications, et il se lance avec Spotlight. Sur Windows, il apparaît dans le menu Démarrer.
+CAMILLE: Le vingt-quatre novembre deux mille vingt-six, Anthropic annonce qu'on peut installer un artefact comme une application sur Mac ou sur Windows. Il a sa propre fenêtre et sa propre icône. Sur Mac, il se range dans un dossier Claude Apps et se lance avec Spotlight. Sur Windows, il apparaît dans le menu Démarrer.
 ANTOINE: Pour qui ?
-CAMILLE: C'est en bêta, et la page d'aide l'annonce en déploiement sur toutes les offres : gratuite, Pro, Max, Ultra, Team et Enterprise. Donc inclus dans Pro, sans supplément annoncé. Il faut l'application Claude pour Mac ou pour Windows, en version six point vingt-huit mille huit cent quatre-vingt-dix-neuf ou plus récente. Pas sur Linux, pas sur le web, pas sur mobile.
-ANTOINE: Et au Canada ?
-CAMILLE: La page ne mentionne aucune restriction régionale, et le Canada fait partie des régions prises en charge par Anthropic. Pour le prix de Pro, la page officielle affiche vingt dollars par mois, sans préciser la devise ni donner de prix en dollars canadiens. Donc prix en dollars canadiens non vérifié au moment de l'enregistrement.
-ANTOINE: Ce qui m'intéresse, ce sont les permissions.
-CAMILLE: Et c'est là que c'est bien pensé. Une application installée peut demander plusieurs permissions, et pour chacune vous répondez autoriser ou ne pas autoriser : les notifications, les raccourcis clavier, flotter au-dessus des autres fenêtres, une icône dans la barre des menus sur Mac ou dans la zone de notification sur Windows. Et une dernière, beaucoup plus sérieuse : l'accès complet à l'ordinateur.
-ANTOINE: C'est-à-dire ?
-CAMILLE: Selon la page d'aide, exécuter des programmes, et lire, modifier ou supprimer vos fichiers sans demander à chaque fois. Anthropic écrit noir sur blanc : n'autorisez cela que si vous faites confiance à tous ceux qui ont écrit l'application, et Anthropic ne vérifie pas les applications avant que vous les installiez.
-ANTOINE: Message reçu.
-CAMILLE: Autre détail rassurant : une autorisation couvre une seule version. Après chaque mise à jour, même une modification que vous avez faite vous-même, l'application redemande. Par contre, la page précise que du code chargé depuis d'autres sites peut changer sans nouvelle demande.
+CAMILLE: En bêta, en déploiement sur toutes les offres, gratuite, Pro, Max, Ultra, Team et Enterprise. Il faut l'application Claude pour Mac ou pour Windows à jour. Pas sur Linux, pas sur le web, pas sur mobile. Aucune restriction régionale sur la page, et le Canada fait partie des régions prises en charge par Anthropic. Inclus dans Pro, dont le prix en dollars canadiens n'a pas été vérifié au moment de l'enregistrement.
+ANTOINE: Et les permissions ?
+CAMILLE: C'est bien pensé. L'application demande chaque permission une par une : les notifications, les raccourcis clavier, flotter au-dessus des autres fenêtres, une icône dans la barre des menus. Et une dernière, beaucoup plus sérieuse : l'accès complet à l'ordinateur, c'est-à-dire exécuter des programmes, lire, modifier ou supprimer des fichiers sans redemander. Anthropic écrit noir sur blanc qu'il ne vérifie pas les applications avant que vous les installiez, et qu'il ne faut accorder cet accès que si vous faites confiance à ceux qui l'ont écrite.
+ANTOINE: Une autorisation, c'est pour toujours ?
+CAMILLE: Non, elle couvre une seule version. Après chaque mise à jour, même une modification que vous avez faite vous-même, l'application redemande.
+ANTOINE: Et pour retirer une permission plus tard ?
+CAMILLE: Sur Mac, cliquez sur le nom de l'application dans la barre des menus, puis Permissions. Sur Windows, clic droit sur la barre de titre. La page d'aide précise que retirer l'accès complet peut recharger ou fermer l'application, et arrête les programmes qu'elle a lancés, mais n'annule pas les changements déjà faits. D'où l'intérêt de ne pas l'accorder au départ.
+ANTOINE: Et du code venu d'ailleurs ?
+CAMILLE: Bonne question. La page d'aide prévient que du code chargé depuis d'autres sites peut changer sans nouvelle demande de permission. Pour un outil personnel, demandez à Claude de tout garder dans l'artefact, sans ressource externe.
 
-## Claude, cas pratique : le minuteur de concentration toujours visible
+## Artefact installé, cas pratique : le suivi des médicaments et rendez-vous d'un parent
 
-ANTOINE: Premier cas, côté gestion du temps. La situation : vous travaillez de la maison, et vous voulez travailler par blocs de vingt-cinq minutes avec une pause de cinq minutes. Mais les minuteurs sur le téléphone, c'est la porte ouverte aux notifications et au défilement.
-CAMILLE: Le piège classique : on prend le téléphone pour lancer le minuteur, et vingt minutes plus tard on est encore sur les réseaux sociaux.
-ANTOINE: L'avant ?
-CAMILLE: L'avant : un onglet de navigateur avec un minuteur quelconque, perdu au milieu de vingt autres, ou le téléphone posé à côté du clavier.
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Vous aidez un parent âgé. Il y a ses médicaments, ses rendez-vous chez le médecin, le renouvellement des ordonnances à la pharmacie. Aujourd'hui, c'est une feuille sur le frigo et des notes dans trois applications différentes.
 ANTOINE: La demande exacte ?
-CAMILLE: Dans Claude Desktop : « Crée un minuteur de concentration en artefact. Blocs de vingt-cinq minutes de travail, cinq minutes de pause, et une pause longue de quinze minutes tous les quatre blocs. Affiche un grand chiffre lisible, un champ pour écrire la tâche en cours, et un historique des blocs terminés dans la journée. Fenêtre compacte, design sobre. Envoie une notification à la fin de chaque bloc. »
-ANTOINE: Et ensuite ?
-CAMILLE: Vous testez l'artefact dans Claude. Quand il vous convient, vous ouvrez le menu du titre de l'artefact, ou vous faites un clic droit, et vous choisissez Install as app, c'est le libellé de la page d'aide. Claude demande une confirmation. Au premier lancement, l'application demande des permissions. Pour ce minuteur, autorisez les notifications, et pourquoi pas flotter au-dessus des autres fenêtres. Refusez l'accès complet à l'ordinateur : un minuteur n'en a aucun besoin.
-ANTOINE: La vérification ?
-CAMILLE: Lancez un bloc court, par exemple une minute, pour vérifier que la notification arrive bien. Et vérifiez que l'historique se conserve si vous fermez et rouvrez l'application. La page d'aide ne dit rien sur la conservation des données d'une application installée, donc testez.
-ANTOINE: Le piège ?
-CAMILLE: Deux pièges. Un : pour ouvrir une application installée, la page précise qu'il faut être en ligne et connecté à Claude Desktop. Ce n'est donc pas un outil hors ligne. Deux : les applications installées comptent dans vos limites d'utilisation de Claude, selon la page d'aide.
-ANTOINE: L'après ?
-CAMILLE: Un minuteur sur mesure, avec sa propre icône dans le Dock, qui ne vous propose aucune vidéo de chat. Fabriqué en cinq minutes, sans écrire une ligne de code.
-
-## Claude, deuxième cas : le tableau de bord d'un projet de rénovation
-
-ANTOINE: Un deuxième cas, côté gestion de projet. Vous refaites la salle de bain au printemps. Il y a l'entrepreneur, le plombier, les achats, le budget, les dates.
-CAMILLE: Et tout est éparpillé entre les courriels, les textos et un carnet.
-ANTOINE: L'avant ?
-CAMILLE: L'avant : chercher le devis du plombier dans les courriels, recompter le budget sur un coin de table, et se demander qui devait commander la céramique.
-ANTOINE: La demande ?
-CAMILLE: « Crée un tableau de bord pour mon projet de rénovation de salle de bain. Une liste de tâches avec responsable, date prévue et statut. Un suivi du budget : montant prévu, dépensé, et écart, en dollars canadiens. Une ligne du temps des étapes. Je dois pouvoir ajouter et modifier les éléments moi-même. » Puis, une fois satisfait, vous l'installez comme application.
+CAMILLE: « Crée-moi un petit outil, en artefact, pour suivre les soins de ma mère. Un onglet Médicaments, avec le nom, la dose, l'heure et la date de renouvellement. Un onglet Rendez-vous, avec la date, le lieu et les questions à poser. En haut, un encadré qui affiche ce qui arrive dans les sept prochains jours. Les données restent dans l'outil, sans connexion à aucun service. Utilise de grosses polices, lisibles. »
 ANTOINE: Le résultat ?
-CAMILLE: Un petit logiciel de suivi de projet à vous, qui s'ouvre comme n'importe quelle application.
+CAMILLE: Un outil qui fonctionne dans la conversation. Vous le testez, vous demandez deux ou trois ajustements, une couleur pour les renouvellements à moins de cinq jours par exemple. Puis clic droit sur l'artefact, Install as app. Et il est dans votre Dock ou votre menu Démarrer.
 ANTOINE: La vérification ?
-CAMILLE: Faites le calcul de l'écart à la main sur deux ou trois lignes, pour vous assurer que les formules sont justes. Et fermez, rouvrez, pour vérifier que vos données sont toujours là.
+CAMILLE: Saisissez deux médicaments et un rendez-vous de test, puis vérifiez que l'encadré des sept jours affiche les bons éléments. Testez un renouvellement à cheval sur la fin du mois : c'est typiquement là qu'un petit outil fait maison se trompe de date.
 ANTOINE: Le piège ?
-CAMILLE: Le partage. La page d'aide dit que cette fonction permet aussi de créer et partager des applications. Si quelqu'un vous envoie une application faite par un autre, vous verrez un avertissement quand l'auteur n'est pas vérifié. Ne donnez jamais l'accès complet à une application dont vous ne connaissez pas l'auteur. Et ce tableau n'a besoin d'aucune permission particulière.
-ANTOINE: L'après ?
-CAMILLE: Un seul endroit pour tout le projet, ouvert en un clic, au lieu de trois outils et d'un carnet.
-ANTOINE: Et pour désinstaller ?
-CAMILLE: Menu Fichier, puis Apps, vous choisissez l'application, puis Uninstall. Sur Mac, elle va à la corbeille. La désinstallation retire les permissions, mais ne supprime pas l'artefact dans Claude.
-ANTOINE: Le verdict ?
-CAMILLE: À tester. C'est une bêta, mais l'idée de se fabriquer ses propres petits outils de productivité, un minuteur, un tableau de bord, un suivi de tâches, est vraiment concrète. Une seule règle : jamais d'accès complet à l'ordinateur sans raison précise.
+CAMILLE: Le premier : croire que c'est un outil médical. C'est un pense-bête. La dose et l'horaire, c'est l'ordonnance et le pharmacien qui font foi. Le second : accorder l'accès complet à l'ordinateur. Cet outil n'en a aucun besoin. Les notifications, à la rigueur. Et un point qu'on n'a pas trouvé sur la page d'aide : comment et où sont conservées les données saisies dans une application installée. Donc pour un usage sensible, gardez aussi une copie papier.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, trois applications et une feuille sur le frigo. Après, une fenêtre qui s'ouvre en un clic et qui vous dit ce qui arrive cette semaine.
 
-## Claude : le pas à pas pour essayer ce soir
+## Artefact installé : deuxième cas, pas à pas et verdict
 
-ANTOINE: Le pas à pas pour les applications ?
-CAMILLE: Un : mettez à jour Claude Desktop. Sur Mac, menu Claude, puis Check for Updates. Sur Windows, dans le menu, Help, puis Check for Updates. Deux : demandez à Claude un petit outil simple, le minuteur par exemple. Trois : testez-le dans la conversation, et demandez les ajustements : plus gros chiffres, autre couleur, un son à la fin. Quatre : clic droit sur l'artefact, Install as app, puis Install. Cinq : au premier lancement, lisez chaque demande de permission, et n'acceptez que ce dont l'outil a vraiment besoin.
-ANTOINE: Et si l'option n'apparaît pas ?
-CAMILLE: La page d'aide donne quelques exceptions : les artefacts modèles de type Docs, Slides ou Sheets, les anciens artefacts et les artefacts en direct de Cowork ne peuvent pas être installés. Et comme c'est un déploiement progressif en bêta, l'option peut tout simplement ne pas être encore arrivée chez vous.
-ANTOINE: Pour changer une permission plus tard ?
-CAMILLE: Sur Mac, cliquez sur le nom de l'application dans la barre des menus, puis Permissions. Sur Windows, clic droit sur la barre de titre. Retirer l'accès complet peut recharger ou fermer l'application, et arrête les programmes qu'elle a lancés, mais n'annule pas les changements déjà faits.
+ANTOINE: Un deuxième usage, plus léger ?
+CAMILLE: Le compteur de temps par client, pour un travailleur autonome. Demande : « Crée un minuteur avec une liste de clients. Je clique sur un client pour démarrer, je clique pour arrêter, et un tableau cumule les heures par client et par semaine, avec un bouton pour exporter en C S V. » Vérification : chronométrez dix minutes avec votre téléphone en parallèle, et comparez. Piège : oublier d'exporter régulièrement, puisqu'on ne sait pas comment les données sont conservées d'une mise à jour à l'autre. Après : un outil taillé pour vous, au lieu d'un abonnement à une application de suivi du temps.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un : mettez à jour Claude Desktop, menu Claude puis Check for Updates sur Mac, ou Help puis Check for Updates sur Windows. Deux : demandez un petit outil simple. Trois : testez-le et ajustez-le dans la conversation. Quatre : clic droit sur l'artefact, Install as app. Cinq : au premier lancement, lisez chaque demande de permission, et refusez l'accès complet. Si l'option n'apparaît pas, c'est peut-être que la bêta n'est pas encore arrivée chez vous, ou que c'est un ancien artefact.
+ANTOINE: Verdict ?
+CAMILLE: À tester. Avec une règle d'or : jamais d'accès complet à l'ordinateur sans raison précise.
+
+## Claude Design arrive dans Claude
+
+ANTOINE: Deuxième nouveauté : Claude Design.
+CAMILLE: Claude Design, c'est créer du visuel en discutant avec Claude : des designs, des prototypes interactifs, des documents d'une page. Claude construit le résultat sur un canevas, et vous l'ajustez par la discussion, par des commentaires posés sur le visuel, ou en modifiant le canevas vous-même.
+ANTOINE: Qu'est-ce qui a changé ?
+CAMILLE: Jusqu'ici, Design vivait sur un site séparé. Le premier décembre deux mille vingt-six, Anthropic annonce qu'il a emménagé dans Claude, comme un type d'artefact, sur toutes les offres, de la gratuite à Enterprise. Le site séparé ferme le quatorze décembre. Si vous y avez des projets, déplacez-les ou téléchargez-les avant cette date.
+ANTOINE: Et on en sort quoi ?
+CAMILLE: La page d'aide liste l'exportation en P D F, en PowerPoint, vers Google Slides, en page H T M L autonome, ou en archive compressée, et un envoi vers Canva. Le visuel ne reste pas prisonnier de Claude.
+ANTOINE: Où le trouver ?
+CAMILLE: Depuis une conversation, ou depuis l'onglet Artefacts, avec une tuile Design. Et aussi dans les applications iPhone et Android.
+
+## Claude Design, cas pratique : l'affiche de la vente de garage du quartier
+
+ANTOINE: La situation ?
+CAMILLE: Vous organisez une vente de garage collective dans votre rue, au printemps. Il faut une affiche pour les poteaux et le babillard de l'épicerie, et une version pour le groupe du quartier en ligne. Vous n'avez ni logiciel de mise en page ni talent de graphiste.
+ANTOINE: La demande exacte ?
+CAMILLE: « Crée une affiche format lettre pour une vente de garage collective, rue des Érables, le samedi seize mai, de huit heures à quatorze heures, remise au dimanche en cas de pluie. Mets en avant trois catégories : vêtements d'enfants, outils, livres. Ajoute un encadré : Les profits d'une table vont à la bibliothèque de l'école. Style joyeux, très lisible de loin, couleurs de printemps. Puis fais une version carrée pour les réseaux sociaux. »
+ANTOINE: Le résultat ?
+CAMILLE: Une affiche sur le canevas, que vous ajustez. Vous cliquez sur la date et vous laissez un commentaire, plus gros. Puis vous exportez en P D F pour l'impression, et la version carrée en image ou vers Canva.
+ANTOINE: La vérification ?
+CAMILLE: La date, l'heure et l'adresse, lettre par lettre, sur le P D F exporté, pas seulement sur le canevas. Et vérifiez que le seize mai tombe bien un samedi l'année visée : un outil peut écrire un jour de la semaine qui ne correspond pas à la date.
+ANTOINE: Le piège ?
+CAMILLE: Un visuel soigné inspire confiance, même quand il contient une erreur. C'est le piège classique : on relit moins un beau document. Autre piège : la page d'aide signale qu'il n'y a pas d'historique des versions pour l'instant. Exportez une copie avant de grosses modifications.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, une heure dans un traitement de texte pour un résultat moyen. Après, quinze minutes, deux formats, et une affiche qui donne envie de venir.
+ANTOINE: Un deuxième usage de Design, plus utile au quotidien ?
+CAMILLE: L'horaire de garde partagée. La situation : deux parents séparés, deux enfants, des semaines en alternance, et des exceptions pour les fêtes. Demande : « Crée un calendrier d'une page pour janvier à juin, avec une couleur par parent, les semaines en alternance à partir du lundi cinq janvier, et les exceptions que je te liste. Ajoute en bas les numéros utiles de l'école et du service de garde. Exporte-le en P D F. » Vérification : prenez trois dates au hasard et refaites l'alternance de tête, puis contrôlez les exceptions une par une. Piège : une semaine décalée en milieu de calendrier, qui se propage jusqu'en juin. Après : un document clair que les deux parents et les enfants comprennent, au lieu d'un fil de textos.
+
+## Claude Design : pas à pas, limites et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un : ouvrez Claude, onglet Artefacts. Deux : choisissez la tuile Design. Trois : décrivez une fiche d'une page pour quelque chose de réel dans votre semaine, une recette de famille, un horaire de garde partagée, une invitation. Quatre : faites deux retouches par commentaire. Cinq : exportez en P D F, ouvrez le fichier, et relisez-le.
+ANTOINE: Les limites ?
+CAMILLE: L'utilisation de Design puise dans les mêmes limites que le reste de votre usage de Claude ; si vous atteignez la limite, Design est indisponible jusqu'à la remise à zéro. Pas de règle de confidentialité propre à Design dans la page d'aide : ce sont celles de votre compte. Et sur mobile, on ne peut pas modifier le partage.
+ANTOINE: Verdict ?
+CAMILLE: À tester, surtout pour l'exportation en P D F et en PowerPoint.
 
 ## Claude pour Apple Watch
 
-ANTOINE: Deuxième nouveauté, beaucoup plus récente : le premier décembre deux mille vingt-six, il y a deux jours, Anthropic a lancé Claude pour Apple Watch.
-CAMILLE: Et ce qu'on fait avec, c'est parler. Des conversations vocales avec Claude, depuis le poignet. On démarre une nouvelle session, ou on reprend une conversation récente, et on parle.
+ANTOINE: Troisième nouveauté, la plus récente : le premier décembre deux mille vingt-six, Anthropic a lancé Claude pour Apple Watch.
+CAMILLE: Et ce qu'on y fait, c'est parler. Des conversations vocales avec Claude depuis le poignet, en démarrant une nouvelle session ou en reprenant une conversation récente.
 ANTOINE: Pour qui ?
-CAMILLE: Toutes les offres : gratuite, Pro, Max, Ultra, Team et Enterprise. Donc inclus dans Pro sans supplément, et même dans l'offre gratuite. Il faut une Apple Watch avec watchOS vingt-six ou plus récent, et un iPhone jumelé avec la dernière version de l'application Claude.
-ANTOINE: Et sans l'iPhone ?
-CAMILLE: La montre fonctionne sans l'iPhone à proximité quand elle est sur le Wi-Fi ou sur le réseau cellulaire. Mais environ tous les quatorze jours, elle a besoin de l'iPhone à côté pour se reconnecter.
-ANTOINE: Au Canada ?
-CAMILLE: Aucune restriction régionale sur la page d'aide. Et rien sur le français en particulier : la page mentionne un réglage de langue pendant l'appel, sans liste des langues. Petit détail : la possibilité de répondre oui ou non à voix haute pour approuver une action, la page la décrit en anglais. En français, comptez plutôt sur les boutons.
-ANTOINE: Parlons justement des approbations.
-CAMILLE: Quand Claude a besoin d'une permission, par exemple pour envoyer un message, la montre affiche une carte avec trois choix : autoriser une fois, toujours autoriser, ou refuser. Pour la position, l'agenda et les rappels, seuls autoriser une fois et refuser sont proposés. Et important : depuis la montre, Claude ne peut pas créer ni modifier d'événements d'agenda ou de rappels. Il peut les consulter si vous lui en donnez l'accès dans les réglages de l'iPhone.
+CAMILLE: Toutes les offres, même la gratuite. Il faut une Apple Watch sous watchOS vingt-six ou plus récent, et un iPhone jumelé avec la dernière version de l'application Claude. La montre fonctionne sans l'iPhone sur le Wi-Fi ou le cellulaire, mais environ tous les quatorze jours, elle a besoin de l'iPhone à côté pour se reconnecter.
+ANTOINE: Au Canada, et en français ?
+CAMILLE: Aucune restriction régionale sur la page d'aide. Pour la langue, la page mentionne un réglage de langue pendant l'appel, sans liste des langues prises en charge. Et la réponse vocale par oui ou non pour approuver une action est décrite en anglais. En français, comptez sur les boutons.
+ANTOINE: Les approbations ?
+CAMILLE: Quand Claude a besoin d'une permission, la montre affiche une carte : autoriser une fois, toujours autoriser, ou refuser. Pour la position, l'agenda et les rappels, seulement autoriser une fois ou refuser. Et depuis la montre, Claude ne peut ni créer ni modifier d'événements ou de rappels ; il peut les consulter si vous l'autorisez dans les réglages de l'iPhone.
 
-## Claude au poignet, cas pratique : préparer sa journée en marchant
+## Claude au poignet, cas pratique : l'épicerie et le souper, les mains pleines
 
-ANTOINE: Le cas pratique. La situation : vous marchez vers le métro, ou vous promenez le chien, les mains prises. Vous voulez faire le point sur la journée, et vous avez une idée à ne pas perdre.
-CAMILLE: L'avant : sortir le téléphone, ouvrir l'agenda, ouvrir les notes, taper avec les gants. Ou plus souvent, oublier l'idée.
-ANTOINE: La demande exacte ?
-CAMILLE: Vous ouvrez Claude sur la montre, nouvelle session, et vous dites : « Qu'est-ce que j'ai à mon agenda aujourd'hui ? Et aide-moi à préparer la réunion de quatorze heures avec le comptable : quelles trois questions je devrais lui poser sur mes acomptes provisionnels ? »
-ANTOINE: Et l'agenda, il y a accès ?
-CAMILLE: Seulement si vous l'avez permis dans les réglages de l'iPhone, dans Connecteurs, avec les choix Toujours, Demander ou Jamais. La page précise que l'accès à l'agenda demande de sélectionner tous les calendriers. Sinon, la montre affiche une carte d'approbation.
+ANTOINE: La situation ?
+CAMILLE: Dix-sept heures trente, vous sortez du travail à pied. Vous savez qu'il faut passer à l'épicerie, mais vous n'avez aucune idée du souper. Le téléphone est dans le sac, les mains sont prises.
+ANTOINE: La demande exacte, à voix haute ?
+CAMILLE: « J'ai du poulet, du riz et des poivrons à la maison. Propose-moi un souper pour quatre, prêt en trente minutes, sans arachides. Dis-moi seulement ce que je dois acheter en plus, en moins de dix articles. » Puis, en reprenant la conversation : « Récapitule la liste d'achats. »
 ANTOINE: Le résultat ?
-CAMILLE: Un résumé parlé de votre journée, et trois questions à poser au comptable.
+CAMILLE: Une idée de recette et une courte liste, dictée et lue sur la montre. Et comme la conversation est la même, vous la retrouvez ensuite sur l'iPhone pour lire la recette complète en cuisinant.
 ANTOINE: La vérification ?
-CAMILLE: Vérifiez les heures dans votre agenda avant de partir. Et pour les questions fiscales, ce sont des pistes de discussion, pas un conseil financier personnalisé. C'est le comptable qui répond.
+CAMILLE: L'allergie. Si quelqu'un est allergique, relisez les ingrédients de chaque produit acheté sur l'emballage. Une recette sans arachides ne garantit pas une sauce du commerce sans arachides.
 ANTOINE: Le piège ?
-CAMILLE: Croire que la montre va créer l'événement ou le rappel. Elle ne le fait pas. Si vous voulez un rappel, il faudra le créer vous-même ensuite. Et côté sécurité, la page recommande un code d'accès sur la montre et la détection du poignet. Si vous perdez la montre, vous pouvez mettre fin à sa session dans les réglages de votre compte sur claude point ai.
-ANTOINE: L'après ?
-CAMILLE: Votre journée en tête et vos questions prêtes avant d'arriver, sans avoir sorti le téléphone de la poche.
-ANTOINE: Et pour l'installer ?
-CAMILLE: Un : mettez à jour l'application Claude sur l'iPhone et connectez-vous. Deux : si Claude n'apparaît pas sur la montre, installez-le depuis l'application Watch de l'iPhone. Trois : ouvrez Claude sur la montre avec l'iPhone à proximité : la montre se connecte toute seule, et vous recevez un courriel signalant une nouvelle montre. Quatre : touchez New session, et parlez. Pendant l'appel, vous pouvez couper le micro, régler le volume, ou ouvrir les réglages de voix, de langue, de vitesse et de modèle. Si de la musique ou un appel vous interrompt, touchez Resume.
-ANTOINE: Le verdict ?
-CAMILLE: À tester si vous avez déjà une Apple Watch récente. Ce n'est pas une raison d'en acheter une. Et sur la confidentialité, la page de la montre ne donne pas de détails propres à la montre : ce sont les règles habituelles de votre compte Claude.
+CAMILLE: Croire que Claude a ajouté la liste à vos Rappels. Depuis la montre, il ne peut pas créer de rappel, la page d'aide le dit. La liste reste dans la conversation. Et parler à sa montre dans la rue, c'est parler à voix haute : rien de confidentiel.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, s'arrêter sur le trottoir pour taper sur le téléphone. Après, une question parlée, une liste, et on continue de marcher.
+ANTOINE: Un autre usage au poignet ?
+CAMILLE: Préparer un rendez-vous en marchant. Vous allez chez le comptable dans dix minutes. Demande : « Reprends notre conversation d'hier sur mes questions d'impôts, et récapitule-moi les trois questions que je voulais poser. » Vérification : rien de bien sorcier, vous les relirez sur le téléphone dans la salle d'attente. Piège : demander à Claude de créer un rappel pour la réponse du comptable ; depuis la montre, il ne peut pas. Notez-le sur le téléphone. Après : vous arrivez au rendez-vous avec vos questions en tête, plutôt qu'en cherchant dans vos notes.
+ANTOINE: Pas à pas et verdict ?
+CAMILLE: Mettez à jour l'application Claude sur l'iPhone, vérifiez que la montre est sous watchOS vingt-six, puis ouvrez Claude sur la montre et posez une question simple sur votre journée. Dans les réglages de l'iPhone, décidez si Claude peut consulter votre agenda depuis la montre. Verdict : à tester, si vous avez une Apple Watch récente.
 
-## Gemini : les tâches en arrière-plan, désormais gratuites
+## Claude Pro, astuce : un projet pour une démarche longue
 
-ANTOINE: Troisième nouveauté, chez Google. Camille, pourquoi parler de Gemini, alors que Claude et Copilot ont déjà des tâches planifiées ? On les a présentées dans les épisodes un et deux.
-CAMILLE: Bonne question, et c'est justement notre nouvelle règle : on inclut un autre outil s'il n'a pas d'équivalent, ou s'il fait mieux. Ici, il y a deux arguments. Un : le prix. Selon les notes de version de Google, depuis le dix-sept novembre deux mille vingt-six, les tâches dans Gemini sont gratuites aux États-Unis, en Inde, au Canada, en Australie, au Japon et en Corée. Les tâches planifiées de Claude demandent une offre payante, et Cowork de Copilot demande Premium ou Pro. Deux : si votre vie est dans Gmail et Google Agenda, Gemini travaille directement dans ces outils.
-ANTOINE: Qu'est-ce que c'est, exactement ?
-CAMILLE: Google les décrit comme des tâches qui travaillent pour vous en arrière-plan, sur des projets en plusieurs étapes et des routines récurrentes. Le centre d'aide précise d'ailleurs que l'ancienne fonction Spark a été renommée. Une tâche peut utiliser vos applications connectées : Agenda, Docs, Drive, Gmail, Keep, Sheets, Slides et Google Tasks, entre autres. Elle peut aussi naviguer sur le web et produire des documents.
-ANTOINE: Où ça se passe ?
-CAMILLE: Dans l'application mobile Gemini, dans l'application Gemini pour Mac, et sur le site web de Gemini. Il faut avoir dix-huit ans ou plus, un compte Google personnel, pas un compte de travail ou d'école, et l'historique activé.
-ANTOINE: Et les limites de la version gratuite ?
-CAMILLE: C'est important. Sans abonnement, ou avec Google AI Plus, une tâche planifiée peut tourner au plus une fois par jour, dans une plage horaire générale : la nuit, le jour ou le soir. Pour une heure précise, ou plusieurs fois par jour, il faut Google AI Pro ou Ultra. Maximum dix planifications actives sans abonnement, et quinze tâches en cours en même temps. Et pour Google AI Pro au Canada : prix non vérifié au moment de l'enregistrement.
-ANTOINE: Et les confirmations ?
-CAMILLE: Le centre d'aide dit que Gemini est conçu pour toujours demander votre accord avant certaines actions : envoyer des communications, supprimer vos données, partager des informations sensibles, faire des achats, des transactions financières, ou remplir et soumettre des formulaires web. Une exception à connaître : Gemini peut faire des actions en lot sur vos tâches privées dans Google Tasks sans confirmation.
-ANTOINE: Et le français ?
-CAMILLE: Les pages qu'on a lues ne disent rien sur les langues prises en charge par les tâches. Testez, et voyez.
-
-## Gemini, cas pratique : désencombrer la boîte Gmail chaque soir
-
-ANTOINE: Le cas pratique. La situation : votre boîte Gmail personnelle reçoit trente infolettres par jour. Vous vous êtes abonné à tout et à n'importe quoi, et les courriels importants se perdent.
-CAMILLE: Le centre d'aide de Google cite justement cet exemple : résumer ou archiver les infolettres, et se désabonner de listes.
-ANTOINE: L'avant ?
-CAMILLE: L'avant : un samedi matin par mois à cocher des cases et à chercher des liens de désabonnement minuscules en bas des courriels.
+ANTOINE: Place aux astuces. La première chez Claude, et ce n'est pas une nouveauté : les projets.
+CAMILLE: Selon le centre d'aide, un projet est un espace de travail autonome, avec son propre historique de conversations et sa propre base de connaissances. Vous y déposez des documents, vous donnez des instructions propres au projet, et toutes les conversations du projet s'en servent. Les projets existent sur toutes les offres ; sur les offres payantes, dont Pro, quand les documents approchent de la limite, Claude passe en mode de recherche dans la base, ce qui augmente la capacité jusqu'à dix fois, selon Anthropic. Une nouvelle version, en bêta, est en déploiement pour Pro.
+ANTOINE: Le cas pratique ?
+CAMILLE: La situation : vous faites une réclamation à votre assurance habitation après un dégât d'eau. Il y a la police, les photos, les soumissions des entrepreneurs, les échanges avec l'expert en sinistre. Ça va durer des semaines, et à chaque appel, vous cherchez le bon document.
 ANTOINE: La demande exacte ?
-CAMILLE: Sur le site de Gemini, sous la zone de texte, vous cliquez sur Task, et vous écrivez : « Chaque soir, regarde les infolettres reçues aujourd'hui dans mon Gmail. Fais-moi un résumé de cinq lignes maximum des plus intéressantes. Puis dresse la liste des expéditeurs que je n'ouvre jamais, avec une proposition de désabonnement. N'archive, ne supprime et ne te désabonne de rien sans mon accord. »
-ANTOINE: Le soir, parce que la version gratuite fonctionne par plage horaire.
-CAMILLE: Exactement. Le résultat : chaque soir, un résumé et une liste de désabonnements proposés. Vous validez, Gemini agit.
-ANTOINE: La vérification ?
-CAMILLE: La première semaine, ouvrez Gmail et regardez si un courriel important n'a pas été classé à tort comme infolettre, par exemple une confirmation de rendez-vous ou un avis de l'école.
-ANTOINE: Le piège ?
-CAMILLE: Les instructions cachées. Le centre d'aide décrit lui-même le risque d'injection de requêtes, et rappelle que la fonction est expérimentale et que Gemini peut faire des erreurs ou des choses inattendues. Une infolettre peut contenir du texte destiné à l'intelligence artificielle. Et un autre point du centre d'aide : une planification qui tourne pendant que vous n'êtes pas là, vous ne pourrez peut-être pas l'arrêter à temps si elle fait une action non voulue. D'où la consigne : rien sans mon accord.
-ANTOINE: L'après ?
-CAMILLE: Cinq minutes par soir au lieu d'un samedi matin par mois, et une boîte qui maigrit au fil des semaines.
-
-## Gemini, deuxième cas : surveiller le prix d'un vol pour les vacances
-
-ANTOINE: Un deuxième cas Gemini, côté finances personnelles. Vous voulez aller voir la famille à Vancouver pendant la semaine de relâche, mais les prix des billets d'avion bougent tous les jours.
-CAMILLE: Le centre d'aide cite justement les alertes de prix pour les vols et les hôtels comme exemple de tâche.
-ANTOINE: L'avant ?
-CAMILLE: L'avant : ouvrir un comparateur tous les deux jours, oublier une semaine, et découvrir que le prix a grimpé.
-ANTOINE: La demande exacte ?
-CAMILLE: « Chaque matin, vérifie les prix des vols aller-retour entre Montréal et Vancouver, départ le premier mars, retour le huit mars, pour deux adultes. Garde un historique des prix dans une feuille Google Sheets dans mon Drive : date de vérification, compagnie, prix total en dollars canadiens, nombre d'escales. Préviens-moi si le prix descend sous neuf cents dollars canadiens au total. N'achète rien et ne remplis aucun formulaire de réservation. »
+CAMILLE: D'abord, les instructions du projet : « Ce projet concerne ma réclamation pour le dégât d'eau du sous-sol. Réponds toujours en citant le document et la page. Si l'information n'est pas dans les documents du projet, dis-le. » Puis vous déposez la police et les soumissions. Et avant chaque appel : « Prépare-moi une fiche pour mon appel avec l'expert : ce que couvre ma police pour les dégâts d'eau, la franchise, les montants des soumissions, et les questions encore sans réponse dans nos échanges. »
 ANTOINE: Le résultat ?
-CAMILLE: Une feuille de calcul qui se remplit chaque jour, et une alerte quand le seuil est franchi.
+CAMILLE: Une fiche d'appel avec des citations vers la police. Et au fil des semaines, chaque nouveau document s'ajoute au projet.
 ANTOINE: La vérification ?
-CAMILLE: Avant de réserver, vérifiez toujours le prix directement sur le site de la compagnie aérienne : bagages, taxes et frais de sélection de siège changent souvent le total.
+CAMILLE: La franchise et les exclusions, directement dans la police, à la page citée. C'est le passage qui décidera du chèque.
 ANTOINE: Le piège ?
-CAMILLE: L'achat. Google indique que Gemini demande toujours votre confirmation avant un achat, mais l'achat automatisé avec Google Pay, lui, est annoncé pour les États-Unis seulement. Au Canada, vous réservez vous-même, et c'est très bien comme ça. Et ce n'est pas un conseil financier personnalisé.
-ANTOINE: L'après : plus besoin de surveiller, et un historique des prix pour décider calmement.
+CAMILLE: Prendre la lecture de Claude pour une interprétation juridique de votre contrat. En cas de désaccord avec l'assureur, c'est le texte de la police, et éventuellement un professionnel, qui tranchent. Autre piège : déposer des documents qui ne concernent pas la réclamation. Plus la base est propre, plus les réponses sont précises.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, un dossier de courriels et de photos à fouiller à chaque appel. Après, une fiche prête en deux minutes, avec les références. Verdict : à tester, pour toute démarche qui s'étale sur plusieurs semaines.
+ANTOINE: D'autres démarches où ça marche ?
+CAMILLE: Toutes celles qui durent : une rénovation avec plusieurs soumissions, la succession d'un parent, une demande d'aide financière pour les études, un dossier d'immigration d'un proche. Le principe est le même : un projet par démarche, des instructions qui exigent des citations, et une fiche avant chaque appel ou chaque rendez-vous.
 
-## Gemini : le pas à pas pour essayer ce soir
+## Copilot, astuce : préparer un voyage en famille avec PowerPoint et Excel
 
-ANTOINE: Le pas à pas ?
-CAMILLE: Un : connectez-vous à Gemini avec un compte Google personnel. Deux : vérifiez que l'historique est activé, c'est une condition. Trois : sous la zone de texte, cliquez sur Task. Quatre : commencez par une tâche sans risque, par exemple : « Chaque matin, fais-moi un résumé des nouvelles sur les transports en commun de ma ville. » Cinq : allez dans le menu latéral, page Scheduled, pour voir vos planifications actives. Vous pouvez les mettre en pause, les modifier, les supprimer, et même lancer une exécution tout de suite avec Run now pour tester.
-ANTOINE: Côté confidentialité ?
-CAMILLE: Si la mémoire est activée, Gemini peut garder des informations tirées de vos tâches pour personnaliser ses réponses futures. Le centre d'aide recommande de ne jamais mettre d'identifiants ni d'informations de paiement dans le fil d'une tâche. Sur l'entraînement des modèles, la révision humaine ou la durée de conservation propres aux tâches, les pages qu'on a lues ne disent rien. Donc on ne vous dira rien de plus.
-ANTOINE: Le verdict ?
-CAMILLE: À tester, surtout si vous utilisez Gmail et Google Agenda sans payer d'abonnement d'intelligence artificielle. Pour un abonné Claude Pro ou Microsoft 365 Premium qui vit dans Outlook, l'intérêt est moindre : vous avez déjà l'équivalent.
+ANTOINE: Dernière astuce, chez Microsoft. Pas une nouveauté non plus.
+CAMILLE: Selon la page de Microsoft sur Copilot dans les abonnements Personnel, Famille et Premium, Copilot dans PowerPoint permet de passer d'une diapositive vide à une présentation complète, et Copilot dans Excel peut analyser votre budget de voyage et suggérer des idées pour le respecter. La page cite aussi OneNote pour créer un itinéraire. Avec deux réserves : dans Famille et Premium, ces fonctions sont réservées au titulaire, et elles comptent dans les limites d'utilisation de l'I A.
+ANTOINE: Le cas pratique ?
+CAMILLE: La situation : vous voulez convaincre la famille de partir une semaine en Gaspésie l'été prochain, plutôt qu'à la plage habituelle. Il faut un budget crédible, et une présentation pour le conseil de famille du dimanche.
+ANTOINE: La demande exacte ?
+CAMILLE: D'abord dans Excel, sur votre classeur de budget avec l'hébergement, l'essence, les repas et les activités : « Analyse ce budget de voyage. Indique le total, la part de chaque poste, et propose trois façons de réduire le total de quinze pour cent sans retirer d'activité. » Puis dans PowerPoint : « Crée une présentation de six diapositives pour convaincre ma famille de partir une semaine en Gaspésie en juillet : le parcours, trois activités pour les enfants, le budget total et la comparaison avec nos vacances habituelles. Ton enthousiaste, peu de texte par diapositive. »
+ANTOINE: Le résultat ?
+CAMILLE: Une analyse du budget avec des pistes d'économie, puis une présentation prête à retoucher.
+ANTOINE: La vérification ?
+CAMILLE: Le total dans Excel : refaites la somme vous-même. Et dans PowerPoint, vérifiez chaque chiffre repris du budget, ainsi que les activités proposées : horaires, prix et ouverture en juillet, sur les sites officiels des attraits. Une présentation peut décrire une activité qui n'existe plus.
+ANTOINE: Le piège ?
+CAMILLE: Les suggestions d'économie trop belles. Un hébergement « moins cher » proposé sans source n'est qu'une idée, pas un prix. Vérifiez tout ce qui est chiffré avant de présenter.
+ANTOINE: L'avant-après ?
+CAMILLE: Une soirée à monter la présentation, contre une demi-heure de vérification et de retouches. Verdict : à tester, pour les abonnés Personnel, Famille ou Premium.
+ANTOINE: Et OneNote, dont tu parlais ?
+CAMILLE: Oui, troisième étape une fois le voyage accepté. La page de Microsoft cite justement Copilot dans OneNote pour créer un itinéraire de voyage. Demande : « Crée un itinéraire jour par jour pour une semaine en Gaspésie en juillet, au départ de Québec, avec au plus quatre heures de route par jour, une activité pour les enfants chaque jour et une option en cas de pluie. » Vérification : les temps de route, sur une application de cartes, et les réservations à faire tôt. Piège : un itinéraire qui enchaîne trop de kilomètres avec des enfants ; demandez à Copilot de l'alléger si une journée dépasse votre limite. Après : un carnet de voyage partagé dans OneNote, prêt pour la famille.
+ANTOINE: Et la langue ?
+CAMILLE: La page de Microsoft ne précise pas les langues prises en charge par Copilot dans ces applications. Testez vos demandes en français, et voyez.
 
 ## Conclusion
 
-ANTOINE: Récapitulons. Côté Claude : installer un artefact comme application, en bêta depuis le vingt-quatre novembre, sur Mac et Windows. Verdict : à tester, sans jamais accorder l'accès complet sans raison.
-CAMILLE: Claude pour Apple Watch, depuis le premier décembre, sur toutes les offres. Verdict : à tester si vous avez déjà la montre.
-ANTOINE: Et chez Google : les tâches dans Gemini, gratuites au Canada depuis le dix-sept novembre, une fois par jour dans la version gratuite. Verdict : à tester pour les utilisateurs de Gmail sans abonnement.
-CAMILLE: Et le conseil du jour : dites toujours à l'outil ce qu'il ne doit pas faire, et accordez le minimum de permissions.
-ANTOINE: Merci de nous avoir écoutés. À demain matin pour l'épisode quatre.
-CAMILLE: Bonne journée, et bons essais !
+ANTOINE: On récapitule les verdicts.
+CAMILLE: Installer un artefact comme application : à tester, sans jamais accorder l'accès complet sans raison. Claude Design dans Claude : à tester, pour ses exportations en P D F et en PowerPoint. Claude pour Apple Watch : à tester, si vous avez une montre récente. Les projets de Claude Pro, en astuce : à tester pour les démarches longues. Et Copilot dans PowerPoint et Excel, en astuce : à tester.
+ANTOINE: Le fil rouge du jour : plus un résultat est beau ou pratique, plus il mérite d'être relu. Une affiche, un outil maison, une présentation : vérifiez les dates et les chiffres sur le fichier final.
+CAMILLE: Votre devoir : fabriquez un seul petit outil ou une seule fiche, pour un vrai besoin de votre semaine, et relisez-la comme si quelqu'un d'autre l'avait faite.
+ANTOINE: Les sources officielles sont dans la description de l'épisode. À partir de demain, un nouvel épisode chaque matin vers six heures.
+CAMILLE: Merci de votre écoute, et à demain sur Productiv'IA.

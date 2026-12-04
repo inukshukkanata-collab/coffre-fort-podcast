@@ -1,20 +1,22 @@
-# Productiv'IA, épisode 3 : fiches d'analyse et sources
+# Productiv'IA (série relancée le 4 décembre 2026), épisode 3 : fiches d'analyse et sources
 
-Recherche faite le 3 décembre 2026 (heure de l'Est), épisode refait le soir même à la demande de l'auditeur ; application stricte de la ligne éditoriale du 3 décembre 2026. Fenêtre d'antériorité : 3 juin 2026 → 3 décembre 2026.
+Recherche : fiches établies du 2 au 4 décembre 2026 sur les pages officielles, revérifiées le 4 décembre 2026 (heure de l'Est) pour la relance. Fenêtre d'antériorité : 4 juin 2026 → 4 décembre 2026. Ligne éditoriale du 4 décembre 2026 (PRODUCTION.md, section 0).
 Étiquettes : **FV** fait vérifié (source officielle lue), **DÉ** déclaration de l'éditeur, **RI** résultat indépendant, **CA** calcul, **HY** hypothèse, **IN** incertitude, **NT** non trouvé dans les sources consultées.
 
-## Candidats écartés
-- Gemini : utilisation de l'ordinateur sur Mac (19 nov. 2026) : États-Unis seulement, anglais (FV, notes de version Gemini).
-- Gemini : courriel à gemini@google.com, textos, appels aux commerces, paiement Google Pay dans les tâches (17 nov. 2026) : États-Unis seulement ou pays non précisé (FV) → écartés.
-- Gemini : Customize, compétences et applications connectées (13 oct. 2026) : la plupart des applications en anglais aux États-Unis (FV) ; équivalents dans Claude (connecteurs, compétences).
-- Perplexity : utilisation hebdomadaire de Computer incluse dans Pro (25 nov. 2026) : billet complet non lu, pays et prix NT → à approfondir.
-- Perplexity : coéquipiers en mode vocal sur mobile (18 nov. 2026) : réservé à Max, orienté équipe.
-- ChatGPT : notes de version inaccessibles lors de la recherche (échec de lecture) → rien retenu, rien affirmé.
-- Copilot Premium : aucune nouveauté grand public vérifiée hors Cowork (traité à l'épisode 2).
+Composition : 3 nouveautés Claude (Pro ou toutes offres) + 1 astuce Claude Pro + 1 astuce Copilot (Personnel/Famille/Premium). Aucune nouveauté grand public Copilot de moins de 6 mois non déjà présentée dans la série.
+
+## Candidats écartés (pour la relance)
+- Claude Duet (préversion de recherche, 21 oct. 2026) : réservé aux abonnés Pro et Max des États-Unis selon la presse de repérage → indisponible au Canada, non retenu.
+- Claude Personal Finance : banques américaines seulement (FV) ; contraire à l'esprit de l'émission.
+- Claude Meetings, Projects bêta Team/Enterprise, contrôles d'organisation (changelog nov.-déc. 2026) : offres organisation.
+- ChatGPT (notes de version lues le 4 déc. 2026 dans le navigateur) : Tax Checkup (3 déc.), Wallet, recherche de films et d'événements, Health : États-Unis seulement (FV). Dots : Plus « in supported regions », liste non vérifiée (IN). Space (20 nov., Plus, mondial) : équivalent dans les artefacts de Claude. Live Dictation (18 nov., toutes offres, mondial) : candidate pour un prochain épisode.
+- Copilot : nouveautés oct.-nov. 2026 (Office dans l'application Copilot, Workspaces, Autopilot) visant les comptes professionnels (FV, Tech Community) ; aperçus audio OneDrive en anglais seulement (FV).
+- Perplexity Computer dans Pro (25 nov. 2026) : équivalent Cowork chez Claude et Microsoft ; pays non indiqués (NT).
 
 ---
 
-## 1. Installer un artefact comme application (Anthropic, Claude Pro, bêta)
+## 1. Installer un artefact comme application (Anthropic, toutes offres dont Pro, bêta) — NOUVEAUTÉ
+
 | # | Critère | Analyse |
 |---|---|---|
 | 1 | Nom, éditeur | « Install artifacts as apps (beta) » (Anthropic) |
@@ -22,7 +24,7 @@ Recherche faite le 3 décembre 2026 (heure de l'Est), épisode refait le soir m�
 | 3 | Date | 24 nov. 2026 (FV, notes de version) |
 | 4 | Problème résolu | Se fabriquer ses propres outils (minuteur, tableau de bord, suivi de tâches) sans code |
 | 5 | Cible | Free, Pro, Max, Ultra, Team (par défaut, accès complet désactivé), Enterprise (désactivé par défaut) (FV) |
-| 6 | Cas concrets | Minuteur de concentration ; tableau de bord d'un projet de rénovation |
+| 6 | Cas concrets | Suivi des médicaments et rendez-vous d’un parent (sans accès complet) ; minuteur de temps par client avec export CSV |
 | 7 | Avant / après | Minuteur générique dans un onglet ou sur le téléphone → outil dédié dans le Dock (HY) |
 | 8 | Maturité | Bêta, déploiement progressif (FV) |
 | 9 | Canada | Aucune restriction régionale (NT) ; Canada dans la politique des régions d'Anthropic (FV, ép. 1) |
@@ -43,7 +45,38 @@ Recherche faite le 3 décembre 2026 (heure de l'Est), épisode refait le soir m�
 | 24 | Intérêt | Élevé (gestion du temps, de projets, tableaux de bord) |
 | 25 | Verdict | **À TESTER** (jamais d'accès complet sans raison) |
 
-## 2. Claude pour Apple Watch (Anthropic, toutes offres dont Pro)
+## 2. Claude Design intégré à Claude (Anthropic, toutes offres dont Pro) — NOUVEAUTÉ
+
+| # | Critère | Analyse |
+|---|---|---|
+| 1 | Nom, éditeur | Claude Design (Anthropic) |
+| 2 | Nouveauté | Passe du site séparé à Claude, comme type d'artefact, « on every plan » (FV) |
+| 3 | Date | 1er déc. 2026 (FV) ; site séparé fermé le 14 déc. 2026 (FV) ; lancement initial de Design : date NT (antérieur) |
+| 4 | Problème résolu | Créer designs, prototypes interactifs, documents d'une page par la discussion (FV, article 14604416) |
+| 5 | Cible | Free, Pro, Max, Ultra, Team, Enterprise (FV) |
+| 6 | Cas concrets | Affiche de la vente de garage du quartier (PDF + version carrée) ; calendrier de garde partagée |
+| 7 | Avant / après | Courriel touffu → PDF d'une page (HY) |
+| 8 | Maturité | Pas d'historique de versions ; coédition basique ; commentaires parfois invisibles (FV) |
+| 9 | Canada | Aucune restriction mentionnée (NT) |
+| 10 | Plateformes | Conversation, onglet Artefacts (tuile Design), Claude Code (/design), iOS et Android (FV) |
+| 11 | Intégrations | Exportation PDF, PPTX, Google Slides, HTML autonome, .zip ; envoi vers Canva ; transfert à Claude Code (FV) |
+| 12 | Prix | Inclus ; même réserve de limites que le reste de Claude (FV) |
+| 13 | Essai | Offre gratuite incluse (FV) |
+| 14 | Limites | Design indisponible jusqu'à la remise à zéro des limites (FV) |
+| 15 | Sécurité | NT |
+| 16 | Confidentialité | Rien de spécifique (NT) ; projets déplacés non couverts par le BAA, artefacts hors ZDR (FV, organisations) |
+| 17 | Entraînement | NT |
+| 18 | Stockage | Déplacement irréversible ; conversations et commentaires non transférés (FV) |
+| 19 | Conformité | Voir 16 |
+| 20 | Limites techniques | Gros dépôts de code : lenteurs (FV) |
+| 21 | Limites opérationnelles | Partage non modifiable depuis les applications mobiles (FV) |
+| 22 | Risques | Erreurs de calcul ou d'adresse dans un visuel soigné (HY) ; calcul vérifié : 750 / 6 = 125 $ (CA) |
+| 23 | Apprentissage | Faible (HY) |
+| 24 | Intérêt | Moyen à élevé grâce aux exportations (HY) |
+| 25 | Verdict | **À TESTER** |
+
+## 3. Claude pour Apple Watch (Anthropic, toutes offres dont Pro) — NOUVEAUTÉ
+
 | # | Critère | Analyse |
 |---|---|---|
 | 1 | Nom, éditeur | Claude for Apple Watch (Anthropic) |
@@ -51,7 +84,7 @@ Recherche faite le 3 décembre 2026 (heure de l'Est), épisode refait le soir m�
 | 3 | Date | 1er déc. 2026 (FV, notes de version) |
 | 4 | Problème résolu | Consulter sa journée, préparer une réunion, mains prises |
 | 5 | Cible | Free, Pro, Max, Ultra, Team, Enterprise (désactivé par défaut) (FV) |
-| 6 | Cas concrets | Préparer sa journée et une rencontre avec le comptable en marchant |
+| 6 | Cas concrets | Souper et liste d’épicerie en marchant ; récapituler ses questions avant un rendez-vous |
 | 7 | Avant / après | Sortir le téléphone et taper → une question parlée (HY) |
 | 8 | Maturité | Statut bêta non indiqué (NT) |
 | 9 | Canada | Aucune restriction régionale (NT) ; langues : réglage de langue mentionné, liste NT ; réponse vocale oui/non décrite en anglais (FV) |
@@ -72,43 +105,41 @@ Recherche faite le 3 décembre 2026 (heure de l'Est), épisode refait le soir m�
 | 24 | Intérêt | Moyen ; élevé pour les propriétaires de montre récente |
 | 25 | Verdict | **À TESTER** (propriétaires d'Apple Watch sous watchOS 26) |
 
-## 3. Tâches dans Gemini, désormais gratuites (Google)
-Justification d'inclusion (règle « pas d'équivalent ou supérieur ») : gratuit au Canada alors que les tâches planifiées de Claude exigent une offre payante (FV, ép. 1) et que Cowork de Copilot exige Premium ou Pro (FV, ép. 2) ; travaille directement dans Gmail, Agenda, Drive, Keep, Google Tasks (FV).
-| # | Critère | Analyse |
-|---|---|---|
-| 1 | Nom, éditeur | Tasks in Gemini (ex-Spark) (Google) |
-| 2 | Nouveauté | Gratuité : « Tasks in Gemini, now free » ; tâches en arrière-plan pour projets en plusieurs étapes et routines récurrentes (FV, notes de version) |
-| 3 | Date | 17 nov. 2026 (gratuité) (FV) |
-| 4 | Problème résolu | Routines récurrentes sans abonnement |
-| 5 | Cible | 18 ans et plus, compte Google personnel, historique activé (FV) |
-| 6 | Cas concrets | Désencombrer Gmail chaque soir ; surveiller le prix d'un vol Montréal-Vancouver |
-| 7 | Avant / après | Un samedi par mois → 5 min par soir (HY) |
-| 8 | Maturité | « experimental » (FV) |
-| 9 | Canada | Canada dans la liste de gratuité (FV, notes de version) ; centre d'aide : partout où Gemini est offert sauf EEE, Nigéria, Suisse, Royaume-Uni (FV) ; français NT |
-| 10 | Plateformes | Application mobile Gemini, application Mac, site web (FV) |
-| 11 | Intégrations | Agenda, Docs, Drive, Gmail, Keep, Sheets, Slides, Tasks, Contacts, Photos, services de recherche, YouTube (FV) |
-| 12 | Prix | Gratuit (FV) ; prix de Google AI Pro au Canada non vérifié |
-| 13 | Essai | Gratuit (FV) |
-| 14 | Limites | Gratuit ou AI Plus : planification au plus une fois par jour dans une plage (nuit, jour, soir), 10 planifications actives ; AI Pro/Ultra : heure précise, 50 planifications ; 15 tâches simultanées (FV) |
-| 15 | Sécurité | Confirmation avant communications, suppression, partage sensible, achats, transactions, formulaires (DÉ) ; exception : actions en lot sur Google Tasks sans confirmation (FV) ; injection de requêtes décrite ; planification hors ligne possiblement non arrêtable (FV) |
-| 16 | Confidentialité | Mémoire : peut garder des informations des tâches (FV) ; ne pas mettre identifiants ni paiement dans le fil (FV) |
-| 17 | Entraînement | NT |
-| 18 | Stockage | Témoins du navigateur distant gardés jusqu'à suppression (FV) ; autres durées NT |
-| 19 | Conformité | Comptes de travail ou d'école exclus (FV) |
-| 20 | Limites techniques | Heures d'exécution approximatives ; moniteurs Gmail réservés à AI Pro/Ultra (FV) |
-| 21 | Limites opérationnelles | Paiement Google Pay dans les tâches : États-Unis seulement (FV) |
-| 22 | Risques | Mauvais classement de courriels ; action non voulue pendant l'absence |
-| 23 | Apprentissage | Faible |
-| 24 | Intérêt | Élevé pour les utilisateurs de Gmail sans abonnement IA ; faible pour un abonné Claude Pro ou Premium vivant dans Outlook |
-| 25 | Verdict | **À TESTER** (utilisateurs de Gmail sans abonnement) |
+## ASTUCE : les projets de Claude pour une démarche longue (Anthropic, Claude Pro)
+| Critère | Analyse |
+|---|---|
+| Offre | Projets sur toutes les offres (gratuit : 5 projets max) ; RAG (« up to 10x ») réservé aux offres payantes dont Pro (FV, article 9517075) ; nouvelle version bêta en déploiement pour Pro, Max, Ultra (FV) |
+| Date | Fonction établie (pas une nouveauté) ; bêta de la nouvelle version : date NT |
+| Mode d'emploi | Documents dans la base de connaissances + instructions propres au projet (FV) |
+| Cas | Réclamation d'assurance habitation après un dégât d'eau : instructions exigeant des citations, fiche avant chaque appel avec l'expert |
+| Prix / Canada | Inclus dans Pro ; prix CAD non vérifié ; Canada dans les régions prises en charge (FV) |
+| Confidentialité | Page muette sur le traitement des données (NT) ; règles générales du compte |
+| Limites | Limites de fichiers non précisées (NT) ; projets de la nouvelle version non partageables (FV, contexte organisations) |
+| Risques | Lecture prise pour une interprétation juridique du contrat (HY) |
+| Verdict | **À TESTER** (démarches de plusieurs semaines) |
 
-## Sources officielles consultées
-- Anthropic, notes de version de Claude : https://support.claude.com/en/articles/12138966-release-notes
+## ASTUCE : Copilot dans Excel, PowerPoint et OneNote pour préparer un voyage (Microsoft, Personnel, Famille, Premium)
+| Critère | Analyse |
+|---|---|
+| Offre | Excel : « analyze your budget spreadsheet and offer ideas to help ensure your trip stays within budget » ; PowerPoint : « go from blank slide to complete presentation » ; OneNote : « create a travel itinerary » (FV, page « Copilot in Microsoft 365 Personal, Family, and Premium ») ; Personnel, Famille, Premium, Pro (FV) |
+| Réserve | Fonctions d'IA réservées au titulaire en Famille et Premium (FV, FAQ) ; utilisation comptée dans les limites d'IA (FV) |
+| Date | Fonctions établies (pas une nouveauté) |
+| Cas | Budget d'une semaine en Gaspésie (Excel), présentation de 6 diapositives pour la famille (PowerPoint), itinéraire jour par jour (OneNote) |
+| Prix / Canada | Personnel 115 $ CA/an, Famille 145 $ CA/an, Premium 270 $ CA/an ou 27 $ CA/mois (FV, page canadienne) |
+| Langues | NT (page en-US) |
+| Confidentialité | NT pour ces fonctions |
+| Risques | Activités ou prix suggérés sans source ; totaux à refaire (HY) |
+| Verdict | **À TESTER** |
+
+## Sources
 - Anthropic, Install an artifact as an app : https://support.claude.com/en/articles/18516354-install-an-artifact-as-an-app
+- Anthropic, Claude Design has moved into Claude : https://claude.com/changelog/claude-design-has-moved-into-claude
+- Anthropic, Get started with Claude Design : https://support.claude.com/en/articles/14604416-get-started-with-claude-design
+- Anthropic, Move from standalone Claude Design to Claude : https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude
 - Anthropic, Use Claude for Apple Watch : https://support.claude.com/en/articles/18637277
+- Anthropic, What are projects? : https://support.claude.com/en/articles/9517075-what-are-projects
 - Anthropic, Supported Regions Policy : https://www.anthropic.com/legal/supported-regions
 - Anthropic, tarifs : https://claude.com/pricing
-- Google, notes de version des applications Gemini : https://gemini.google/release-notes/
-- Google, Manage your tasks & workflows in Gemini Apps : https://support.google.com/gemini/answer/17094507?hl=en
-- Google, Create & manage schedules for tasks in Gemini : https://support.google.com/gemini/answer/17094710?hl=en
-- Repérage : blogue Perplexity (https://www.perplexity.ai/hub/blog), Releasebot.
+- Microsoft, Copilot in Microsoft 365 Personal, Family, and Premium : https://support.microsoft.com/topic/35b88a54-fe01-49f5-8789-b74e239d8dc0
+- Microsoft, FAQ Copilot dans les abonnements Microsoft 365 : https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-copilot-in-microsoft-365-subscriptions
+- Microsoft Canada, comparer les offres : https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products

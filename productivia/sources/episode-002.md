@@ -1,23 +1,52 @@
-# Productiv'IA, épisode 2 : fiches d'analyse et sources
+# Productiv'IA (série relancée le 4 décembre 2026), épisode 2 : fiches d'analyse et sources
 
-Recherche faite le 3 décembre 2026 (heure de l'Est). Fenêtre d'antériorité : 3 juin 2026 → 3 décembre 2026.
+Recherche : fiches établies du 2 au 4 décembre 2026 sur les pages officielles, revérifiées le 4 décembre 2026 (heure de l'Est) pour la relance. Fenêtre d'antériorité : 4 juin 2026 → 4 décembre 2026. Ligne éditoriale du 4 décembre 2026 (PRODUCTION.md, section 0).
 Étiquettes : **FV** fait vérifié (source officielle lue), **DÉ** déclaration de l'éditeur, **RI** résultat indépendant, **CA** calcul, **HY** hypothèse, **IN** incertitude, **NT** non trouvé dans les sources consultées.
 
-## Candidats écartés
-- Installer un artefact comme application (bêta, 24 nov. 2026, Mac et Windows) : offres non précisées dans les notes de version → à vérifier avant un prochain épisode.
-- Claude pour Apple Watch (1er déc. 2026) : toutes offres, pas propre à Pro ; possible en complément plus tard.
-- Modifier les brouillons de Claude sur place (12 juin 2026) et mémoire en entrées catégorisées (10 juil. 2026) : offres non précisées ; pistes.
-- Récapitulatif mensuel (sorti de bêta le 24 nov. 2026, Free/Pro/Max/Ultra) : intérêt productivité modeste.
-- Finances personnelles dans Claude (5 nov. 2026) : États-Unis seulement (FV).
-- Claude Duet (préversion de recherche Pro et Max, 21 oct. 2026) : article de blogue non lu → piste.
-- Analyst (Microsoft) : inclus dans Premium selon la page des limites (FV), mais les pages d'aide lues ne parlent que des comptes professionnels (connexion « work or school account ») → pas de mode d'emploi grand public ; disponible depuis le 1er oct. 2025 (hors fenêtre) → écarté pour cet épisode.
-- « What's New in Microsoft Copilot, November 2026 » (Tech Community) : toutes les nouveautés visent les licences professionnelles Microsoft 365 Copilot → écartées.
-- Code dans Copilot (préversion annoncée pour Premium et Pro « later this year », blogue du 25 sept. 2026) : statut actuel NT.
-- Aucun outil tiers retenu : pas de nouveauté vérifiée sans équivalent dans Claude Pro ou Copilot Premium.
+Composition : 2 nouveautés Claude Pro + 1 nouveauté ChatGPT (sans équivalent) + 2 astuces Copilot (Premium ; Personnel/Famille/Premium).
+
+## Candidats écartés (pour la relance)
+- Claude Duet (préversion de recherche, 21 oct. 2026) : réservé aux abonnés Pro et Max des États-Unis selon la presse de repérage → indisponible au Canada, non retenu.
+- Claude Personal Finance : banques américaines seulement (FV) ; contraire à l'esprit de l'émission.
+- Claude Meetings, Projects bêta Team/Enterprise, contrôles d'organisation (changelog nov.-déc. 2026) : offres organisation.
+- ChatGPT (notes de version lues le 4 déc. 2026 dans le navigateur) : Tax Checkup (3 déc.), Wallet, recherche de films et d'événements, Health : États-Unis seulement (FV). Dots : Plus « in supported regions », liste non vérifiée (IN). Space (20 nov., Plus, mondial) : équivalent dans les artefacts de Claude. Live Dictation (18 nov., toutes offres, mondial) : candidate pour un prochain épisode.
+- Copilot : nouveautés oct.-nov. 2026 (Office dans l'application Copilot, Workspaces, Autopilot) visant les comptes professionnels (FV, Tech Community) ; aperçus audio OneDrive en anglais seulement (FV).
+- Perplexity Computer dans Pro (25 nov. 2026) : équivalent Cowork chez Claude et Microsoft ; pays non indiqués (NT).
 
 ---
 
-## 1. Envoyer des fichiers vers les applications connectées et en récupérer (Anthropic, offre Pro, bêta)
+## 1. Claude pour Outlook, disponibilité générale (Anthropic, Claude Pro) — NOUVEAUTÉ
+
+| # | Critère | Analyse |
+|---|---|---|
+| 1 | Nom, éditeur | Claude for Outlook (complément Outlook, Anthropic) |
+| 2 | Nouveauté | Sortie de la bêta publique ; boîte de réception et agenda (FV) |
+| 3 | Date | 17 nov. 2026 (FV, journal des modifications « out of public beta ») ; début de la bêta NT |
+| 4 | Problème résolu | Tri, résumé de fils avec citations, brouillons dans son style, créneaux, lecture des pièces jointes .docx/.xlsx (FV, documentation) |
+| 5 | Cible | « all paid plans » ; documentation : Pro, Max, Team, Enterprise (FV). Texte orienté professionnels (FV) |
+| 6 | Cas concrets | Organiser le souper de fin d’année (résumé cité, créneaux, brouillon non envoyé) ; tri du lundi matin |
+| 7 | Avant / après | Relecture d'un fil de 40 courriels → résumé cité (HY) |
+| 8 | Maturité | Disponibilité générale (journal) ; la documentation porte encore la mention « currently in beta » (FV, IN sur la mise à jour de la page) |
+| 9 | Canada | Aucune restriction régionale mentionnée (NT) |
+| 10 | Plateformes | Outlook web ; nouvel et ancien Outlook Windows et Outlook Mac avec abonnement Microsoft 365 ; pas iOS ni Android ; pas Outlook 2016/2019 perpétuels ni Exchange sur site (FV) |
+| 11 | Intégrations | Microsoft Graph ; contexte partagé avec Claude pour Excel, PowerPoint, Word (FV) |
+| 12 | Prix | Inclus dans les offres payantes ; Pro 20 $/mois, devise non précisée, CAD non vérifié |
+| 13 | Essai | NT |
+| 14 | Limites | PDF joints non lus directement (FV) ; perte d'historique signalée sur Windows après les mises à jour Microsoft 365 de sept.-oct. 2026 (FV) |
+| 15 | Sécurité | N'envoie jamais seul, pas de permission Mail.Send, brouillons non envoyés (FV) ; avertissement sur l'injection d'instructions dans les courriels (FV) |
+| 16 | Confidentialité | Jeton Graph reste dans le navigateur, jamais envoyé à Anthropic (DÉ) ; contenu lu envoyé à api.anthropic.com (FV) ; pas de copie ni d'index de la boîte côté serveur (DÉ) |
+| 17 | Entraînement | NT |
+| 18 | Stockage | Entrées et sorties supprimées sous 30 jours, sauf exceptions (DÉ) ; historique local (IndexedDB) dans le navigateur (FV) |
+| 19 | Conformité | Pro, Max, Team : pas d'export d'audit (FV) |
+| 20 | Limites techniques | Boîte sur Exchange Online via Microsoft 365 obligatoire (FV) ; comptes personnels Outlook.com/Hotmail non mentionnés (NT → IN) |
+| 21 | Limites opérationnelles | Consentement administrateur pour les organisations (FV) |
+| 22 | Risques | Injection d'instructions ; destinataires erronés (FV, recommandations de la documentation) |
+| 23 | Apprentissage | Faible (HY) |
+| 24 | Intérêt | Élevé pour une boîte Microsoft 365 ; incertain pour les comptes personnels |
+| 25 | Verdict | **À TESTER** (boîte Microsoft 365 / Exchange Online) ; **À SURVEILLER** (comptes personnels Outlook.com) |
+
+## 2. Envoyer des fichiers vers les applications connectées et en récupérer (Anthropic, Claude Pro, bêta) — NOUVEAUTÉ
+
 | # | Critère | Analyse |
 |---|---|---|
 | 1 | Nom, éditeur | « Send files to connected apps and save files from them (beta) » (Anthropic) |
@@ -25,7 +54,7 @@ Recherche faite le 3 décembre 2026 (heure de l'Est). Fenêtre d'antériorité :
 | 3 | Date | 24 nov. 2026 (FV, notes de version) |
 | 4 | Problème résolu | Le « dernier kilomètre » : télécharger, renommer, déposer un fichier au bon endroit |
 | 5 | Cible | Pro, Max, Ultra (déploiement progressif) ; Team/Enterprise si activé par le propriétaire ; Free « will follow » (FV) |
-| 6 | Cas concrets | Classeur des dépenses de la maison mis à jour depuis le stockage ; présentation d'association livrée dans un dossier partagé (un troisième cas, facture photographiée au garage, retiré de l'audio pour la durée) |
+| 6 | Cas concrets | Récapitulatif d’impôts envoyé dans le dossier du stockage sous un nouveau nom ; récupération du classeur Budget pour analyse |
 | 7 | Avant / après | 20 min de saisie mensuelle → ≈ 3 min de vérification (HY, estimation non mesurée) |
 | 8 | Maturité | Bêta, déploiement progressif (FV) |
 | 9 | Canada | Aucune restriction régionale sur la page (NT) ; Canada dans la politique des régions prises en charge d'Anthropic (FV, ép. 1) |
@@ -46,44 +75,74 @@ Recherche faite le 3 décembre 2026 (heure de l'Est). Fenêtre d'antériorité :
 | 24 | Intérêt | Élevé pour l'abonné Pro qui range ses documents dans un service en ligne |
 | 25 | Verdict | **À TESTER** (bêta ; nouveau nom de fichier plutôt qu'écrasement ; test sans risque d'abord) |
 
-## 2. Copilot Cowork pour les comptes personnels (Microsoft, Microsoft 365 Premium, préversion)
+## ChatGPT : modules iCloud Mail et agenda iCloud (OpenAI) — NOUVEAUTÉ hors Claude/Copilot
+Justification (règle « pas d'équivalent ») : aucun connecteur iCloud signé Anthropic trouvé dans la documentation de Claude (seulement des connecteurs tiers d'applications de courriel/agenda et des demandes de fonctionnalité) ; aucune prise en charge d'iCloud trouvée pour Copilot Cowork, qui travaille avec Outlook et OneDrive (IN, absence dans les pages consultées).
 | # | Critère | Analyse |
 |---|---|---|
-| 1 | Nom, éditeur | Microsoft Copilot Cowork for personal accounts (preview) (Microsoft) |
-| 2 | Nouveauté | Mode de délégation : « You define the task and it runs end-to-end » (DÉ, blogue 25 sept. 2026) ; crée et modifie Word, Excel, PowerPoint, PDF ; rédige, répond, envoie des courriels, gère l'agenda ; gère OneDrive ; recherche ; synthèses quotidiennes ; demandes planifiées ; tâches dans le navigateur (FV, page « Get started with Cowork ») |
-| 3 | Date | Date exacte d'ouverture aux particuliers NT. Pages d'aide « personal accounts » datées du 14 sept. 2026 (uses and stores) et du 9 nov. 2026 (get started) selon leurs métadonnées (IN) → dans la fenêtre de 6 mois |
-| 4 | Problème résolu | Passer de la réponse à l'action : courriels, agenda, fichiers |
-| 5 | Cible | « Cowork is a Premium or Pro feature in Preview » ; Personnel et Famille perdent l'accès (FV, page des changements de l'application Copilot, 1er déc. 2026) |
-| 6 | Cas concrets | Synthèse du matin planifiée (courriels et agenda) ; organisation du souper des fêtes (dates, invitation, classeur Excel) ; comparaison de forfaits cellulaires (retiré de l'audio pour la durée) |
-| 7 | Avant / après | 10 min de tri matinal → 2 min de lecture (HY) |
-| 8 | Maturité | Préversion, « prerelease product that may be substantially modified » (FV) ; accueil encore en déploiement (FV) ; navigateur distant « coming soon » (FV) |
-| 9 | Canada | « Currently only available in the US and Canada. Availability varies by platform and device. » (FV, page AI credits and limits) |
-| 10 | Plateformes | Navigateur (m365.cloud.microsoft), application de bureau Microsoft Copilot, application mobile Cowork (FV) ; Windows/Mac non distingués (NT) |
-| 11 | Intégrations | OneDrive, courriel et agenda via connecteurs ; Edge local pour les tâches web (FV) |
-| 12 | Prix | Premium : 27,00 $ CA/mois ou 270,00 $ CA/an (FV, microsoft.com/en-ca, ép. 1) |
-| 13 | Essai | NT |
-| 14 | Limites | Premium « Limited usage », Pro « Highest usage », aucun chiffre ; limites variables (FV) |
-| 15 | Sécurité | « You review and approve sensitive actions before it happens » (DÉ) ; liste des actions sensibles non précisée (IN) ; risque : « may be deceived by malicious hidden instructions » ; « You are responsible for actions Copilot takes on your behalf » (FV) |
-| 16 | Confidentialité | Accès aux services connectés « only as needed », pas de stockage indépendant (DÉ) ; ne pas donner accès à des données personnelles confidentielles ou sensibles (FV) |
-| 17 | Entraînement | Captures d'écran « not used for training » (DÉ) ; données d'interaction pour fins limitées ; révision automatisée et humaine possible (FV) ; déclaration générale sur l'entraînement pour Cowork NT |
-| 18 | Stockage | Demandes et réponses conservées ; journaux, captures et résultats conservés « for limited periods », sans durée (FV) ; lieu NT |
-| 19 | Conformité | NT (grand public) |
-| 20 | Limites techniques | Pas d'accès aux fichiers locaux ; ne peut pas supprimer de fichiers ni de dossiers dans OneDrive (FV) |
-| 21 | Limites opérationnelles | Migration de Copilot Tasks : tâches planifiées déplacées désactivées par défaut ; se connecter à la nouvelle application avant le 31 déc. 2026 pour conserver les conversations admissibles (FV) ; fonctions IA réservées au titulaire (FV) |
-| 22 | Risques | Mauvais destinataire ; courriel d'hameçonnage avec instructions cachées ; formulaires remplis sur le web |
-| 23 | Apprentissage | Faible à moyen |
-| 24 | Intérêt | Élevé pour les abonnés Premium |
-| 25 | Verdict | **À TESTER** (abonnés Premium) : commencer par OneDrive et documents, puis agenda ; envoi de courriels plus tard |
+| 1 | Nom, éditeur | iCloud Mail and Calendar plugins in ChatGPT (OpenAI) |
+| 2 | Nouveauté | « find emails, catch up on your inbox, check your schedule, and update calendar events » (FV, notes de version) |
+| 3 | Date | 27 oct. 2026 (FV) |
+| 4 | Problème résolu | Courriel et agenda Apple sans équivalent chez Claude Pro / Copilot Premium |
+| 5 | Cible | « Available to all ChatGPT plans » (FV) |
+| 6 | Cas concrets | Itinéraire du voyage des fêtes à partir des confirmations iCloud ; conflits d'agenda de décembre |
+| 7 | Avant / après | 3 courriels à retrouver + 5 événements à saisir → itinéraire vérifié en 5 min (HY) |
+| 8 | Maturité | Lancement (FV) ; Contacts et Reminders autonomes « outside this launch » (FV) |
+| 9 | Canada | Aucune restriction régionale mentionnée (NT) |
+| 10 | Plateformes | Web, application de bureau, iOS (FV) |
+| 11 | Intégrations | Deux connexions séparées (Mail, Calendar), recherche de contacts en lecture seule (FV) |
+| 12 | Prix | Inclus dans toutes les offres, dont la gratuite (FV) ; prix CAD des offres payantes non vérifié |
+| 13 | Essai | Sans objet (offre gratuite) |
+| 14 | Limites | Rappels et Contacts autonomes non inclus (FV) |
+| 15 | Sécurité | Mot de passe pour application Apple, jamais le mot de passe principal, jamais collé dans la conversation (FV) ; approbation possible avant lecture ou action (FV) |
+| 16 | Confidentialité | Contenu lu envoyé à OpenAI (HY raisonnable) ; déconnexion ne supprime pas conversations, fichiers ni mémoire (FV) |
+| 17 | Entraînement | Règle propre à iCloud NT ; réglages de données du compte (HY) |
+| 18 | Stockage | Voir « Chat and file retention » (non lu, NT) |
+| 19 | Conformité | NT |
+| 20 | Limites techniques | Reconnexion nécessaire si le mot de passe Apple change (FV) |
+| 21 | Limites opérationnelles | Déconnecter ne révoque pas le mot de passe chez Apple (FV) |
+| 22 | Risques | Erreur de fuseau horaire dans les événements créés (HY) ; agendas non connectés invisibles (HY) |
+| 23 | Apprentissage | Faible ; création d'un mot de passe pour application (HY) |
+| 24 | Intérêt | Élevé pour les utilisateurs d'iCloud (HY) |
+| 25 | Verdict | **À TESTER** (utilisateurs d'iCloud, mot de passe pour application dédié) |
 
-## Sources officielles consultées
-- Anthropic, notes de version de Claude : https://support.claude.com/en/articles/12138966-release-notes
+## 4. ASTUCE : Analyst pour analyser un relevé bancaire CSV (Microsoft, Microsoft 365 Premium)
+
+| Critère | Analyse |
+|---|---|
+| Offre | Analyst « Not available » dans Personnel et Famille, « Extensive usage » dans Premium (FV, page « How AI usage works across Microsoft 365 subscriptions for individuals », mise à jour déc. 2026) |
+| Date | Inclus dans Premium depuis le lancement de l'offre, 1er oct. 2025 (FV, ép. 1) → astuce, pas une nouveauté |
+| Mode d'emploi | Copilot > Accueil > Insights > Analyser des données ; bouton + pour joindre (appareil ou OneDrive) (FV, « Use Analyst for deep data analysis ») |
+| Capacités | « calculate statistics, identify trends, and show outliers », graphiques et tableaux (FV) |
+| Cas | Trois mois de transactions CSV téléchargées à la main (sans connexion bancaire) : catégories, récurrents, hausses silencieuses |
+| Prix / Canada | Premium 27 $ CA par mois (FV, page canadienne, ép. 1) |
+| Confidentialité | Section dédiée NT ; fichier envoyé à Microsoft pour l'analyse (HY raisonnable) |
+| Limites | Taille et nombre de lignes NT ; la page d'aide ne mentionne pas explicitement les comptes personnels (NT) |
+| Risques | Virements internes comptés comme dépenses (HY) ; pas un conseil financier personnalisé |
+| Verdict | **À TESTER** (abonnés Premium) |
+
+## 5. ASTUCE : Copilot dans Outlook pour résumer un long fil et répondre (Microsoft, Personnel, Famille, Premium)
+
+| Critère | Analyse |
+|---|---|
+| Offre | « quickly write great emails with the right tone and catch up on long email threads in Outlook » (FV, FAQ Copilot dans les abonnements Microsoft 365) ; résumé d'une discussion par courriel (FV, page « Copilot in Microsoft 365 Personal, Family, and Premium ») |
+| Réserve | Fonctions d'IA de Word, Excel, PowerPoint, Outlook réservées au titulaire, non partageables en Famille et Premium (FV) |
+| Date | Fonction établie (pas une nouveauté) |
+| Cas | Fil de la copropriété sur la porte du garage : résumé, montants vérifiés, réponse relue avant envoi |
+| Prix / Canada | Selon l'abonnement ; Premium 27 $ CA par mois (FV, ép. 1) |
+| Confidentialité | NT pour cette fonction |
+| Limites | Langues et versions d'Outlook NT ; utilisation comptée dans les limites d'IA (FV) |
+| Verdict | **À TESTER** (titulaires d'un abonnement Personnel, Famille ou Premium) |
+
+## Sources
+- Anthropic, Claude for Outlook is now generally available : https://claude.com/changelog/claude-for-outlook-generally-available
+- Anthropic, Use Claude for Outlook (documentation) : https://claude.com/docs/office-agents/outlook
 - Anthropic, Send files to connected apps and save files from them : https://support.claude.com/en/articles/18534325
 - Anthropic, Supported Regions Policy : https://www.anthropic.com/legal/supported-regions
 - Anthropic, tarifs : https://claude.com/pricing
-- Microsoft, Get started with Microsoft Copilot Cowork for personal accounts (preview) : https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-cowork
-- Microsoft, What Microsoft Copilot Cowork uses and stores (Preview) : https://support.microsoft.com/en-us/microsoft-365-copilot/cowork-uses-stores
-- Microsoft, Copilot App Updates for Personal, Work, and School Accounts : https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app
+- OpenAI, ChatGPT release notes (27 oct. 2026, iCloud Mail and Calendar) : https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+- OpenAI, Connecting and managing app accounts in ChatGPT : https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt
+- Microsoft, Use Analyst for deep data analysis : https://support.microsoft.com/en-US/Microsoft-365-Copilot/use-analyst-for-deep-data-analysis
 - Microsoft, AI credits and limits for Microsoft 365 subscriptions : https://support.microsoft.com/en-us/office/ai-credits-and-limits-for-microsoft-365-personal-family-and-premium-68530f1a-4459-4d02-9818-8233c1f673b8
+- Microsoft, FAQ Copilot dans les abonnements Microsoft 365 : https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-copilot-in-microsoft-365-subscriptions
+- Microsoft, Copilot in Microsoft 365 Personal, Family, and Premium : https://support.microsoft.com/topic/35b88a54-fe01-49f5-8789-b74e239d8dc0
 - Microsoft Canada, comparer les offres : https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products
-- Microsoft, Introducing the new Copilot with Home, Code and Autopilot (25 sept. 2026) : https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/
-- Lus pour écarter : Microsoft, Get started with Analyst (https://support.microsoft.com/Microsoft-365-Copilot/get-started-with-analyst-in-microsoft-365-copilot) ; Microsoft Tech Community, What's New in Microsoft Copilot, November 2026 (https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--november-2026/4576395).

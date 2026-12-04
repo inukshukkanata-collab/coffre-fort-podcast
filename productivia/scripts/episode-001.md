@@ -1,184 +1,184 @@
-# Productiv'IA, épisode 1 : Claude fait le travail, Copilot mène l'enquête
+# Productiv'IA, épisode 1 : déléguer pour de vrai, avec Claude, Copilot et Gemini
 
 ## Ouverture
 
-ANTOINE: Bonjour et bienvenue dans Productiv'IA, l'émission qui vous fait découvrir des outils d'intelligence artificielle pour votre productivité personnelle, à travers des cas pratiques que vous pouvez essayer le soir même.
-CAMILLE: Et on repart à zéro aujourd'hui ! Nouvel épisode un, nouvelle formule.
-ANTOINE: Oui. La règle est simple. À chaque épisode, on découvre une fonctionnalité de Claude, dans l'abonnement Pro, et une fonctionnalité de Copilot, dans l'abonnement Microsoft 365 Premium pour les particuliers.
-CAMILLE: Et pour chacune, on ne se contente pas de la décrire. On fait au moins deux cas pratiques complets : la situation, la demande exacte qu'on tape, ce qu'on obtient, ce qu'il faut vérifier, le piège à éviter, et l'avant après.
-ANTOINE: Tout ce qu'on dit vient des pages officielles des éditeurs : centres d'aide, notes de version, pages de prix. Quand une information n'existe pas sur ces pages, on vous le dit, et on ne la remplace pas par une supposition.
-CAMILLE: Et on parle pour le Canada, avec les prix en dollars canadiens quand l'éditeur les publie.
-ANTOINE: Aujourd'hui, deux fonctionnalités seulement. On aurait pu en ajouter d'autres, mais on préfère prendre le temps des cas pratiques.
-CAMILLE: Côté Claude : Cowork dans chaque conversation, autrement dit, Claude qui ne se contente plus de répondre, mais qui fait le travail, sur vos fichiers, et même pendant que vous dormez.
-ANTOINE: Et côté Copilot : Researcher, l'agent de recherche réservé aux abonnés Premium, qui vous rend un vrai rapport avec ses sources.
-CAMILLE: On commence.
+ANTOINE: Bonjour et bienvenue dans Productiv'IA, l'émission qui vous fait découvrir chaque matin des outils d'intelligence artificielle pour votre productivité personnelle, avec des cas pratiques à essayer le soir même.
+CAMILLE: Et c'est un nouveau départ : épisode un, avec une formule revue. Jusqu'à cinq nouveautés ou fonctionnalités par jour, sorties dans les six derniers mois, et pour chacune, au moins un cas pratique complet.
+ANTOINE: La méthode, en deux phrases. Tout ce qu'on vous dit vient des pages officielles des éditeurs, lues avant l'enregistrement, avec la date de lancement. Et quand une information n'y est pas, un prix au Canada par exemple, on vous le dit au lieu de deviner.
+CAMILLE: Les priorités aussi sont claires. D'abord Claude, dans l'abonnement Pro, et Copilot, dans Microsoft 365 Premium, l'offre grand public. Les autres, Gemini, ChatGPT, Perplexity, Kimi ou DeepSeek, seulement quand leur nouveauté n'a pas d'équivalent chez ces deux-là, ou qu'elle fait mieux.
+ANTOINE: Le fil conducteur d'aujourd'hui : déléguer. Passer de l'assistant qui répond à l'assistant qui fait le travail.
+CAMILLE: Au programme, cinq éléments. Chez Claude : Cowork, qui s'est installé dans chaque conversation avec ses tâches planifiées, puis la lecture des pièces jointes de Gmail. Chez Microsoft : Cowork pour les comptes personnels, en préversion, puis une astuce avec l'agent Researcher. Et chez Google : les tâches de Gemini, devenues gratuites au Canada.
+ANTOINE: Pour chaque cas, vous aurez la situation, la demande exacte, le résultat, la vérification, le piège et l'avant-après. On y va.
 
-## Claude Pro : Cowork dans chaque conversation, de quoi parle-t-on ?
+## Claude Pro : Cowork dans chaque conversation
 
-ANTOINE: Alors Camille, Cowork, c'est quoi exactement ?
-CAMILLE: Cowork, c'est la partie de Claude qui exécute des tâches complètes. Pas seulement une réponse dans une bulle de discussion, mais un travail : lire un dossier de fichiers, produire un tableur, renommer des documents, faire une recherche et livrer un fichier fini.
-ANTOINE: Et la nouveauté ?
-CAMILLE: Le seize septembre deux mille vingt-six, Anthropic a annoncé dans ses notes de version que Cowork arrivait dans chaque conversation. Avant, il fallait choisir entre le mode discussion et le mode Cowork. Maintenant, selon le centre d'aide, les deux sont fusionnés dans une seule conversation. Vous demandez ce dont vous avez besoin, et Claude décide quel outil utiliser.
-ANTOINE: Pour qui ?
-CAMILLE: Le déploiement est progressif sur les offres Pro, Max et Ultra, sur le web, sur l'application de bureau et sur mobile. Progressif, ça veut dire que deux personnes avec le même abonnement peuvent ne pas le voir en même temps.
-ANTOINE: Et au Canada ?
-CAMILLE: Le Canada figure dans la liste des régions prises en charge par Anthropic, une politique en vigueur depuis le douze novembre deux mille vingt-six, qui couvre explicitement Claude et Cowork.
-ANTOINE: Le prix ?
-CAMILLE: La page de prix officielle affiche l'offre Pro à vingt dollars par mois en paiement mensuel, ou dix-sept dollars par mois en paiement annuel, soit deux cents dollars payés d'avance. Attention : la page ne précise pas la devise, et elle n'affiche aucun prix en dollars canadiens. Donc prix en dollars canadiens non vérifié au moment de l'enregistrement.
-ANTOINE: Un point important sur le fonctionnement.
-CAMILLE: Oui. Depuis le six octobre deux mille vingt-six, sur les offres Pro, Max et Ultra, les nouvelles tâches Cowork tournent dans le nuage. C'est pour ça qu'une tâche longue continue même si vous fermez votre portable. Mais dès qu'une tâche a besoin de vos fichiers locaux, du navigateur intégré ou de l'utilisation de l'ordinateur, il faut que l'application Claude Desktop soit ouverte.
-ANTOINE: Et vos dossiers, ils partent chez Anthropic ?
-CAMILLE: Le centre d'aide dit que vos dossiers restent sur votre ordinateur, et que quand une tâche dans le nuage a besoin d'un fichier, Claude va chercher une copie de ce fichier-là seulement. C'est une déclaration de l'éditeur, on n'a pas trouvé d'audit indépendant là-dessus.
-ANTOINE: Bon. Passons aux cas pratiques, c'est là que ça devient intéressant.
+ANTOINE: Camille, Cowork, c'est quoi ?
+CAMILLE: C'est la partie de Claude qui exécute un travail complet, pas seulement une réponse dans une bulle. Lire un dossier de fichiers, produire un tableur, renommer des documents, faire une recherche et livrer un fichier fini.
+ANTOINE: Et qu'est-ce qui a changé ?
+CAMILLE: Le seize septembre deux mille vingt-six, Anthropic a annoncé dans ses notes de version que Cowork et la discussion ne font plus qu'un. Avant, il fallait choisir un mode. Maintenant, vous demandez ce dont vous avez besoin, et Claude décide lui-même quel outil utiliser.
+ANTOINE: Pour qui, et où ?
+CAMILLE: Offres Pro, Max et Ultra, sur le web, l'application de bureau et le mobile, avec un déploiement progressif. Deux personnes avec le même abonnement peuvent donc ne pas le voir le même jour. Depuis le six octobre, les nouvelles tâches tournent dans le nuage : une tâche longue continue même si vous fermez votre portable. Par contre, dès qu'elle a besoin de vos fichiers locaux, l'application Claude Desktop doit être ouverte.
+ANTOINE: Le Canada et le prix ?
+CAMILLE: Le Canada figure dans la politique des régions prises en charge par Anthropic, qui couvre explicitement Cowork. Pour le prix, la page officielle affiche Pro à vingt dollars par mois, ou dix-sept dollars par mois en paiement annuel, sans préciser la devise. Prix en dollars canadiens non vérifié au moment de l'enregistrement.
+ANTOINE: Et les tâches planifiées ?
+CAMILLE: C'est le morceau qui nous intéresse aujourd'hui. Le centre d'aide explique qu'on peut demander à Claude de refaire une tâche selon un horaire : chaque jour, chaque semaine. Le résultat vous attend quand vous revenez.
 
-## Claude, cas pratique numéro un : la boîte à reçus avant les impôts
+## Claude, cas pratique : le tableau des échéances de la maison
 
-ANTOINE: Premier cas. La situation : on est en décembre, vous avez un dossier sur votre Mac qui s'appelle Reçus deux mille vingt-six. Dedans, une soixantaine de fichiers : des P D F de pharmacie, des photos de factures de dentiste, des reçus de dons, des factures de garderie. Tout est mélangé.
-CAMILLE: Le classique. Et au printemps, il faudra tout retrouver pour la déclaration de revenus.
-ANTOINE: L'avant, c'est quoi ?
-CAMILLE: L'avant, c'est ouvrir chaque fichier un par un, recopier la date, le fournisseur et le montant dans un tableur, et essayer de deviner dans quelle catégorie ça va. Pour soixante reçus, comptez facilement deux heures, et quelques erreurs de frappe.
-ANTOINE: Et la demande exacte à Claude ?
-CAMILLE: D'abord, dans Claude Desktop, vous donnez accès à un dossier. Et je conseille de ne pas donner accès à tout votre disque, mais seulement à une copie du dossier des reçus. Ensuite, vous tapez : « Dans le dossier Reçus deux mille vingt-six, lis chaque reçu et crée un fichier Excel avec une ligne par reçu : date, fournisseur, montant, catégorie parmi frais médicaux, dons, frais de garde, autre. Ajoute une colonne avec le nom du fichier source, un onglet de totaux par catégorie, et une colonne À vérifier quand le reçu est illisible ou incomplet. Ne modifie et ne supprime aucun fichier. »
-ANTOINE: Pourquoi préciser « ne supprime aucun fichier » ?
-CAMILLE: Parce que c'est une bonne habitude. Cela dit, le centre d'aide précise que Claude demande avant de supprimer définitivement des fichiers. Mais il précise aussi que cette protection ne couvre pas l'utilisation de l'ordinateur, c'est-à-dire quand Claude clique et tape à l'écran.
-ANTOINE: Le résultat ?
-CAMILLE: Normalement, un classeur Excel avec ses lignes, ses totaux, et la liste des reçus douteux. Et si un reçu est une photo floue, il doit atterrir dans la colonne À vérifier plutôt que d'être deviné.
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Vous avez un dossier « Maison » sur votre ordinateur, avec en vrac les polices d'assurance auto et habitation, le contrat d'internet, l'abonnement au cellulaire, la garantie de la thermopompe. Chacun a une date de renouvellement, et chaque année, l'une d'elles vous surprend avec une hausse de prix.
+ANTOINE: L'avant, donc : on découvre le renouvellement quand le prélèvement passe.
+CAMILLE: Exactement. La demande exacte, maintenant. Je la lis : « Lis les documents du dossier Maison, sans rien modifier ni déplacer. Pour chaque contrat, relève le fournisseur, la nature du contrat, le montant, la date de renouvellement ou de fin, et le délai de préavis s'il est écrit. Fais-moi un classeur Excel trié par date. Ajoute une colonne Source avec le nom du fichier et la page. Si une information est absente ou illisible, écris "non trouvé" plutôt que de l'estimer. »
+ANTOINE: Pourquoi la colonne Source ?
+CAMILLE: Parce que c'est elle qui rend la vérification rapide. Le résultat, c'est un classeur avec une ligne par contrat, et pour chaque date, l'endroit exact où Claude l'a lue.
 ANTOINE: La vérification ?
-CAMILLE: Trois choses. Un : prenez cinq reçus au hasard et comparez avec le tableau, ligne par ligne. Deux : relisez toute la colonne À vérifier. Trois : vérifiez que le nombre de lignes correspond au nombre de fichiers du dossier.
-ANTOINE: Et le piège ?
-CAMILLE: Le piège, c'est la catégorie. Claude peut classer un reçu, mais ce qui est déductible ou non, c'est l'Agence du revenu du Canada qui le dit, pas l'outil. Donc considérez la colonne catégorie comme un premier tri, pas comme un avis fiscal. Et ce n'est évidemment pas un conseil financier personnalisé.
-ANTOINE: Il y a aussi un point de prudence de l'éditeur lui-même.
-CAMILLE: Oui, et c'est honnête de leur part. La page « Utiliser Cowork en toute sécurité » recommande d'éviter de donner accès à des informations sensibles, comme des documents financiers, et de choisir le mode d'approbation manuelle pour les fichiers sensibles. Donc si vous faites ce cas, faites-le sur un dossier dédié, avec l'approbation manuelle, et en restant devant l'écran.
-ANTOINE: L'après ?
-CAMILLE: L'après : une quinzaine de minutes de vérification au lieu de deux heures de saisie. C'est une estimation de notre part, pas une mesure.
-
-## Claude, cas pratique numéro deux : le dossier Téléchargements
-
-ANTOINE: Deuxième cas, plus léger. Le dossier Téléchargements. Chez moi, il contient huit cents fichiers avec des noms comme document, document un, document final, document final vraiment final.
-CAMILLE: On a tous ce dossier.
-ANTOINE: L'avant : je ne retrouve jamais rien, et je retélécharge la même facture trois fois.
-CAMILLE: La demande exacte : « Analyse mon dossier Téléchargements. Propose-moi un plan de rangement en sous-dossiers par thème : factures, documents administratifs, photos, installateurs de logiciels, autres. Pour chaque fichier, propose un nouveau nom au format année, mois, jour, puis une description courte. Montre-moi d'abord le plan sous forme de tableau, et attends mon accord avant de déplacer ou renommer quoi que ce soit. Ne supprime rien. »
-ANTOINE: Le mot clé, c'est « attends mon accord ».
-CAMILLE: Exactement. Le résultat attendu, c'est d'abord un tableau : ancien nom, nouveau nom proposé, dossier de destination. Vous relisez, vous corrigez, et seulement ensuite vous dites « vas-y ».
-ANTOINE: La vérification ?
-CAMILLE: Après le rangement, vérifiez qu'il y a le même nombre de fichiers qu'avant. Et ouvrez quelques fichiers renommés pour voir si la description colle au contenu.
+CAMILLE: Ouvrez trois contrats au hasard, allez à la page indiquée, et comparez la date et le montant. Et regardez la liste des « non trouvé » : c'est souvent là qu'il y a un contrat à renouvellement automatique sans date claire.
+ANTOINE: Et c'est là qu'arrive la tâche planifiée ?
+CAMILLE: Oui. Deuxième demande, une fois le classeur validé : « Chaque premier lundi du mois, relis ce classeur et dis-moi quels contrats arrivent à échéance dans les soixante prochains jours, avec le délai de préavis. » Vous recevez un rappel mensuel, sans application de plus.
 ANTOINE: Le piège ?
-CAMILLE: Les installateurs de logiciels et les fichiers temporaires. Un nom de fichier ne dit pas toujours ce qu'il y a dedans. Et surtout, gardez une sauvegarde avant de commencer : c'est d'ailleurs une recommandation explicite de la page de sécurité d'Anthropic.
+CAMILLE: Le premier, c'est de lui donner accès à tout votre disque. Donnez-lui le dossier Maison, et seulement lui. Le second, c'est de croire qu'un montant lu dans une police est le montant de l'année prochaine. Claude lit ce qui est écrit, il ne connaît pas votre prochaine facture.
 ANTOINE: L'après ?
-CAMILLE: Un dossier lisible, avec des noms qui se trient par date. Et la prochaine fois, vous pouvez redemander la même chose en une phrase.
+CAMILLE: Un tableau fait en un quart d'heure de vérification, et plus jamais de renouvellement découvert sur le relevé bancaire.
 
-## Claude, cas pratique numéro trois : la veille qui tourne toute seule
+## Claude, deuxième cas, plus court : renommer les relevés téléchargés
 
-ANTOINE: Troisième cas, et c'est là que Cowork devient vraiment un assistant : les tâches planifiées.
-CAMILLE: Le centre d'aide les décrit comme des tâches qui s'exécutent automatiquement, de façon récurrente ou à la demande, par exemple un briefing quotidien ou un rapport hebdomadaire. Elles sont disponibles sur toutes les offres payantes, donc Pro inclus, pas sur l'offre gratuite.
-ANTOINE: Et elles tournent même si mon ordinateur dort ?
-CAMILLE: Oui, par défaut elles tournent à distance, donc même si l'ordinateur est en veille ou si l'application est fermée. Vous choisissez la cadence : toutes les heures, tous les jours, chaque semaine, les jours de semaine, ou à la demande.
-ANTOINE: La situation ?
-CAMILLE: Vous voulez changer de voiture au printemps, ou vous suivez un sujet précis, disons les programmes de subventions pour une thermopompe. L'avant : vous y pensez le dimanche soir, vous ouvrez vingt onglets, et vous oubliez la moitié.
+ANTOINE: Un deuxième cas, plus rapide, toujours avec Cowork.
+CAMILLE: La situation : votre dossier Téléchargements contient quarante relevés en P D F, nommés « document », « document un », « releve final ». Impossible de retrouver celui de mars.
 ANTOINE: La demande exacte ?
-CAMILLE: Vous créez une tâche planifiée hebdomadaire, le lundi matin, avec cette consigne : « Chaque lundi, cherche sur le web les nouveautés de la semaine écoulée sur les programmes de subventions pour thermopompes au Québec et au fédéral. Ne retiens que les pages officielles des gouvernements et des fournisseurs d'électricité. Fais-moi un résumé d'une page : ce qui a changé, la date de chaque changement, et le lien de la source. Si rien n'a changé, dis-le en une phrase. »
-ANTOINE: Le « si rien n'a changé, dis-le » est essentiel, sinon l'outil trouvera toujours quelque chose à dire.
-ANTOINE: Le résultat ?
-CAMILLE: Chaque lundi, une session Cowork séparée tourne et vous laisse son résumé. Le centre d'aide précise que chaque exécution est sa propre session, et que vous pouvez mettre en pause, reprendre, modifier ou lancer la tâche à la main.
-ANTOINE: La vérification ?
-CAMILLE: Cliquez au moins sur les liens des changements importants, et vérifiez la date sur la page officielle elle-même. Une subvention, ça se confirme à la source avant de signer quoi que ce soit.
-ANTOINE: Et le piège ?
-CAMILLE: Il y en a deux. Un : la page de sécurité recommande d'éviter les données sensibles dans les tâches planifiées. Donc une veille sur le web, oui ; une tâche qui fouille vos relevés bancaires chaque semaine, non. Deux : si un outil connecté est réglé sur « toujours demander », la tâche peut attendre votre réponse, ou se terminer sans cet outil.
-ANTOINE: Et pour ceux qui ont entendu parler de la fonction Finances personnelles de Claude ?
-CAMILLE: Bonne question. Elle permet de relier des comptes bancaires, mais les notes de version la limitent aux États-Unis, et le centre d'aide précise que les tâches planifiées ne peuvent pas utiliser ces comptes reliés. Donc au Canada, ce n'est pas une option aujourd'hui.
-ANTOINE: L'après ?
-CAMILLE: Une veille qui se fait sans vous, et vous ne lisez que ce qui a changé.
+CAMILLE: « Dans le dossier Relevés que je t'ai donné, ouvre chaque P D F, repère l'institution et le mois du relevé, et propose-moi un nouveau nom de la forme année, tiret, mois, tiret, institution. Montre-moi d'abord la liste des changements sous forme de tableau, ancien nom et nouveau nom, et attends mon accord avant de renommer quoi que ce soit. »
+ANTOINE: Le résultat, puis la vérification ?
+CAMILLE: Un tableau de propositions. Vous le parcourez, vous corrigez deux ou trois lignes, puis vous donnez votre accord. Vérifiez surtout les relevés à cheval sur deux mois : la date d'émission n'est pas toujours le mois couvert.
+ANTOINE: Le piège ?
+CAMILLE: Laisser Claude renommer directement des centaines de fichiers sans liste préalable. Gardez toujours l'étape « montre-moi d'abord ». Et travaillez sur une copie du dossier la première fois.
+ANTOINE: L'avant-après ?
+CAMILLE: Une heure de renommage à la main, contre cinq minutes de relecture d'un tableau.
 
-## Claude : le pas à pas pour essayer ce soir
+## Claude Cowork : pas à pas, confidentialité et verdict
 
-ANTOINE: Le pas à pas pour ce soir, Camille ?
-CAMILLE: Un : mettez à jour Claude Desktop sur votre Mac ou votre P C. Deux : créez un dossier d'essai, avec une copie de dix fichiers sans rien de sensible. Trois : ouvrez une conversation et donnez à Claude l'accès à ce dossier seulement. Quatre : dans la zone de message, choisissez le mode d'approbation manuelle pour cette première fois. Cinq : demandez un tableau récapitulatif de ces dix fichiers, en précisant de ne rien modifier. Six : si ça vous plaît, créez votre première tâche planifiée, une petite veille hebdomadaire sur un sujet qui vous intéresse.
-ANTOINE: Et pour surveiller sa consommation ?
-CAMILLE: Le centre d'aide le dit clairement : tout ce que vous faites avec Claude compte dans les limites d'utilisation de votre offre. Vous les suivez dans les réglages, rubrique Utilisation. Les tâches longues consomment davantage, c'est logique.
-ANTOINE: Côté confidentialité, l'essentiel ?
-CAMILLE: L'utilisation de vos conversations pour améliorer les modèles dépend du réglage « Aider à améliorer nos modèles », dans les paramètres de confidentialité. Sur les offres grand public, la page de prix indique que c'est un réglage que vous pouvez désactiver. Si vous l'activez, Anthropic indique pouvoir conserver les données sous forme anonymisée jusqu'à cinq ans. Une conversation supprimée est effacée des serveurs dans les trente jours.
-ANTOINE: Le verdict ?
-CAMILLE: À tester. C'est la fonctionnalité qui transforme le plus l'abonnement Pro. Mais avec trois règles : un dossier dédié, l'approbation manuelle pour tout ce qui est sensible, et une vérification systématique du résultat.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un : mettez à jour Claude Desktop. Deux : créez un dossier d'essai avec des copies de cinq documents sans rien de sensible. Trois : ouvrez une conversation, donnez accès à ce dossier seulement, et choisissez l'approbation manuelle pour cette première fois. Quatre : demandez le tableau, en précisant de ne rien modifier. Cinq : si le résultat est bon, demandez à Claude d'en faire une tâche planifiée.
+ANTOINE: La confidentialité, en bref ?
+CAMILLE: Selon le centre d'aide, vos dossiers restent sur votre ordinateur, et une tâche dans le nuage ne récupère qu'une copie du fichier dont elle a besoin. C'est une déclaration de l'éditeur. L'utilisation de vos conversations pour améliorer les modèles dépend d'un réglage que vous pouvez désactiver. Et tout compte dans les limites d'utilisation de votre offre, que vous suivez dans les réglages.
+ANTOINE: Verdict ?
+CAMILLE: À tester. C'est la fonction qui transforme le plus l'abonnement Pro, à condition d'un dossier dédié et d'une vérification systématique.
 
-## Copilot Premium : Researcher, de quoi parle-t-on ?
+## Copilot dans Microsoft 365 Premium : Cowork pour les comptes personnels
 
-ANTOINE: Passons chez Microsoft. Researcher, Camille.
-CAMILLE: Researcher, c'est un agent de recherche dans l'application Microsoft Copilot. Le centre d'aide de Microsoft le décrit comme un assistant conçu pour les recherches complexes, en plusieurs étapes, qui livre un rapport structuré, avec ses sources citées.
-ANTOINE: Et qui y a accès ?
-CAMILLE: C'est le point clé. Selon la page d'aide, Researcher est disponible pour les abonnés Microsoft 365 Premium et Pro, et pour les entreprises qui ont une licence Microsoft 365 Copilot. Les abonnés Personnel et Famille n'y ont pas accès. Et la page de Microsoft sur les limites d'utilisation le confirme : pour Personnel et Famille, c'est marqué non disponible ; pour Premium, utilisation étendue.
-ANTOINE: Ce n'est pas tout neuf, Researcher ?
-CAMILLE: Non, et on le dit franchement. Researcher est arrivé chez les particuliers avec le lancement de Microsoft 365 Premium, annoncé le premier octobre deux mille vingt-cinq. Ce qui est récent, c'est que l'ancienne fonction Deep Research a été retirée, et que Researcher est désormais la seule expérience de recherche approfondie. La page d'aide qui l'annonce a été mise à jour en novembre deux mille vingt-six. On n'a pas trouvé de date officielle précise pour ce changement.
-ANTOINE: Et les prix au Canada ?
-CAMILLE: Là, on a des prix canadiens officiels. Sur le site canadien de Microsoft, Microsoft 365 Premium coûte vingt-sept dollars canadiens par mois, ou deux cent soixante-dix dollars canadiens par an. Pour comparer, Personnel est à cent quinze dollars canadiens par an, et Famille à cent quarante-cinq.
-ANTOINE: Il y a une offre de mise à niveau, non ?
-CAMILLE: Oui, la page de mise à niveau affiche deux cent neuf dollars canadiens pour la première année, au lieu de deux cent soixante-dix. Elle est réservée aux abonnés actuels de Copilot Pro, ou de Microsoft 365 Personnel, Famille, Classique ou Basique, hors périodes d'essai, et la réduction ne vaut que pour la première période de facturation. Le Canada est bien dans la liste des pays de l'offre.
-ANTOINE: Un détail qui compte pour les familles.
-CAMILLE: Oui. Premium se partage avec cinq autres personnes, mais les fonctions d'intelligence artificielle sont réservées au titulaire de l'abonnement et ne se partagent pas. C'est écrit en toutes lettres.
-ANTOINE: Et combien de recherches par mois ?
-CAMILLE: Microsoft ne donne aucun chiffre. La page parle d'utilisation étendue, et précise que les limites peuvent varier selon la fonction, le point d'entrée et les conditions du système. Donc on ne peut pas vous donner de nombre.
+ANTOINE: Passons chez Microsoft, avec un nom qui va prêter à confusion : Microsoft a aussi son Cowork.
+CAMILLE: Oui, Microsoft Copilot Cowork pour les comptes personnels, en préversion. Microsoft le décrit ainsi : vous définissez la tâche, et elle est exécutée de bout en bout. D'après la page d'aide, il peut créer et modifier des documents Word, des classeurs Excel, des présentations PowerPoint et des P D F, rédiger et envoyer des courriels, gérer votre agenda, gérer vos fichiers dans OneDrive, préparer des synthèses quotidiennes et exécuter des demandes selon un horaire. Il peut aussi faire des tâches dans le navigateur Edge, en cliquant comme un humain.
+ANTOINE: Depuis quand ?
+CAMILLE: Et là, honnêtement, il n'y a pas de date de lancement officielle précise. Les pages d'aide pour les comptes personnels ont été publiées et mises à jour entre septembre et novembre deux mille vingt-six. On est donc dans notre fenêtre de six mois, mais sans jour exact.
+ANTOINE: Pour quel abonnement ?
+CAMILLE: La page de Microsoft sur les changements de l'application Copilot le dit : Cowork est une fonction Premium ou Pro, en préversion. Les abonnés Personnel et Famille n'y ont pas accès. Et la page sur les limites d'utilisation précise : utilisation limitée pour Premium, actuellement disponible uniquement aux États-Unis et au Canada.
+ANTOINE: Bonne nouvelle pour nous. Et le prix ?
+CAMILLE: Là, on a un prix canadien officiel : Microsoft 365 Premium coûte vingt-sept dollars canadiens par mois, ou deux cent soixante-dix dollars canadiens par an. Et les fonctions d'intelligence artificielle sont réservées au titulaire de l'abonnement : elles ne se partagent pas avec la famille.
+ANTOINE: Et pour ceux qui utilisaient Copilot Tasks ?
+CAMILLE: Microsoft indique que Copilot Tasks migre vers Cowork pour les comptes personnels. Les tâches planifiées déplacées seront désactivées par défaut : il faudra les réactiver vous-même. Et Microsoft demande de se connecter à la nouvelle application Copilot avant le trente et un décembre deux mille vingt-six pour conserver vos conversations admissibles. C'est une date à noter.
 
-## Copilot, cas pratique numéro un : comprendre une règle avant d'agir
+## Copilot, cas pratique : le briefing du dimanche soir
 
-ANTOINE: Premier cas pratique. La situation : vous avez de l'argent à placer en janvier, et vous voulez comprendre les règles du C E L I et du R E E R pour l'année qui vient, avant d'en parler à votre conseiller.
-CAMILLE: L'avant : vous tapez la question dans un moteur de recherche, vous tombez sur des articles de blogue de différentes années, certains datés, et vous ne savez plus quel chiffre est le bon.
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Dimanche soir. Vous voulez savoir à quoi ressemble votre semaine avant qu'elle commence : les rendez-vous, les courriels restés sans réponse, ce qu'il faut préparer. Aujourd'hui, ça veut dire ouvrir l'agenda, puis la boîte de réception, puis faire une liste sur un bout de papier.
 ANTOINE: La demande exacte ?
-CAMILLE: Dans Researcher : « Je vis au Québec. Fais-moi un rapport sur les règles du C E L I et du R E E R pour deux mille vingt-sept : plafonds de cotisation, droits inutilisés, règles de retrait, et différences d'impact fiscal. Utilise en priorité les pages de l'Agence du revenu du Canada et de Revenu Québec. Pour chaque chiffre, donne la source et la date de la page. Signale clairement ce qui n'est pas encore publié. Termine par une liste de questions à poser à un conseiller. »
-ANTOINE: Pourquoi « signale ce qui n'est pas encore publié » ?
-CAMILLE: Parce que certains chiffres d'une année sont annoncés tard. Et un rapport qui comble les trous avec l'année précédente sans le dire, c'est dangereux.
-ANTOINE: Comment ça se passe concrètement ?
-CAMILLE: Selon la page d'aide, Researcher peut d'abord vous poser des questions de clarification. Vous répondez, ou vous dites simplement « vas-y ». Ensuite, il cherche et analyse les sources, ce qui prend plus de temps qu'une réponse normale, et il vous rend un rapport organisé en sections, avec ses principales conclusions, des citations, et des pistes pour la suite. Il peut aussi inclure des graphiques.
-ANTOINE: La vérification ?
-CAMILLE: Pour chaque chiffre, ouvrez la citation et retrouvez le chiffre sur la page de l'Agence du revenu du Canada. Si la source citée est un blogue et pas une page officielle, considérez le chiffre comme non vérifié.
-ANTOINE: Le piège ?
-CAMILLE: Votre propre situation : vos droits de cotisation inutilisés, eux, se trouvent dans votre dossier personnel à l'Agence du revenu, pas sur le web. Researcher vous explique la règle, il ne connaît pas votre dossier. Et encore une fois, ce n'est pas un conseil financier personnalisé.
-ANTOINE: L'après ?
-CAMILLE: Vous arrivez chez votre conseiller avec un document sourcé et une liste de questions précises, au lieu d'une impression floue tirée de trois articles.
-
-## Copilot, cas pratique numéro deux : préparer un gros achat
-
-ANTOINE: Deuxième cas. Vous voulez remplacer votre vieux chauffe-eau, et vous hésitez entre un modèle classique et un chauffe-eau thermodynamique.
-CAMILLE: L'avant : des soirées de comparatifs, des fiches techniques en anglais, et des avis contradictoires sur les forums.
-ANTOINE: La demande exacte ?
-CAMILLE: « Compare pour une maison de quatre personnes au Québec un chauffe-eau électrique classique et un chauffe-eau thermodynamique : prix d'achat typiques, coût d'installation, consommation annuelle, durée de vie, et programmes d'aide gouvernementaux ou d'Hydro-Québec en vigueur. Présente un tableau comparatif, indique la source et la date de chaque donnée, et sépare les faits des estimations. »
-ANTOINE: « Sépare les faits des estimations ». C'est un peu notre devise.
-CAMILLE: C'est la clé avec ce genre d'outil. Un coût d'installation typique, c'est une estimation ; un montant de subvention, c'est un fait, avec une date.
+CAMILLE: « Chaque dimanche à dix-neuf heures, prépare dans OneDrive un document Word intitulé Semaine, suivi de la date. Mets-y mes rendez-vous de la semaine qui vient, jour par jour, puis la liste des courriels des sept derniers jours qui attendent une réponse de ma part, avec l'expéditeur et ce qui est demandé. Termine par trois choses à préparer avant lundi. N'envoie aucun courriel et ne modifie aucun rendez-vous. »
 ANTOINE: Le résultat ?
-CAMILLE: Un rapport avec un tableau comparatif et des sources. Et la page d'aide précise que vous pouvez modifier le rapport, le partager, ou vous en servir pour démarrer une présentation ou un document.
+CAMILLE: Un document qui apparaît chaque dimanche dans OneDrive. Vous le lisez en cinq minutes, sur l'ordinateur ou le téléphone.
 ANTOINE: La vérification ?
-CAMILLE: Les programmes d'aide, toujours sur le site officiel du programme, parce qu'ils changent souvent et peuvent être suspendus. Et pour les prix, demandez deux soumissions réelles : le rapport vous donne un ordre de grandeur, pas un prix.
+CAMILLE: Les premières semaines, comparez avec votre agenda : un rendez-vous manquant, c'est souvent un agenda partagé auquel Cowork n'a pas accès. Et pour les courriels « en attente de réponse », ouvrez-en deux ou trois : c'est un jugement, pas un fait.
 ANTOINE: Le piège ?
-CAMILLE: Les sources d'autres pays. Une étude européenne sur les chauffe-eau thermodynamiques ne tient pas compte de notre hiver ni de nos tarifs d'électricité. Regardez d'où viennent les sources citées.
-ANTOINE: L'après ?
-CAMILLE: Une décision préparée en une soirée, avec un document que vous pouvez montrer à l'entrepreneur ou à votre conjoint.
+CAMILLE: La dernière phrase de la demande. Cowork sait envoyer des courriels et toucher à l'agenda. Pour une synthèse, vous voulez de la lecture seule, alors dites-le explicitement. Et c'est une préversion avec une utilisation limitée, non chiffrée par Microsoft : une tâche hebdomadaire est un bon usage, dix tâches par jour, peut-être pas.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, un quart d'heure de navigation entre trois applications. Après, cinq minutes de lecture d'un document déjà prêt.
 
-## Copilot, cas pratique numéro trois : la paperasse d'un voyage
+## Copilot Cowork : pas à pas, confidentialité et verdict
 
-ANTOINE: Un troisième, plus court ?
-CAMILLE: Allez. Vous partez en famille dans un pays où vous n'êtes jamais allés. La demande : « Fais un rapport sur les formalités pour un voyage de deux semaines de citoyens canadiens au Japon en avril : passeport, visa, assurance, conseils de santé, et avertissements du gouvernement du Canada. Utilise en priorité les pages officielles du gouvernement du Canada et du pays visité, avec la date de chaque page. Termine par une liste de vérification à cocher. »
-ANTOINE: La vérification ?
-CAMILLE: Les formalités d'entrée, toujours sur la page Conseils aux voyageurs du gouvernement du Canada et sur le site officiel du pays, juste avant de partir. Ça change.
-ANTOINE: Le piège ?
-CAMILLE: Prendre le rapport pour un document officiel. C'est une synthèse, utile pour ne rien oublier, mais ce n'est pas ce que regardera l'agent à la frontière.
-ANTOINE: L'après : une liste de vérification au lieu de dix onglets ouverts.
-
-## Copilot : le pas à pas pour essayer ce soir
-
-ANTOINE: Le pas à pas, Camille ?
-CAMILLE: Un : ouvrez l'application Microsoft Copilot et connectez-vous avec le compte Microsoft personnel qui porte l'abonnement Premium. C'est important, puisque les fonctions d'intelligence artificielle sont réservées au titulaire. Deux : sous Accueil, sélectionnez le plus dans la zone de discussion, puis Insights, puis Research a topic, c'est le libellé anglais de la page d'aide. Si vous ne le voyez pas, passez par Agents, puis More agents and plugins.
-ANTOINE: Les menus peuvent être en anglais ou différents ?
-CAMILLE: Oui. La page d'aide prévient elle-même que l'accueil est encore en déploiement, et que ce que vous voyez peut être différent. Et on n'a trouvé aucune liste officielle des langues prises en charge par Researcher. Donc testez en français, et voyez.
-ANTOINE: Ensuite ?
-CAMILLE: Trois : choisissez une vraie question qui vous occupe en ce moment, une question où vous avez besoin de sources. Quatre : écrivez votre demande avec les quatre ingrédients qu'on a utilisés : le contexte, les sources à privilégier, la date de chaque donnée, et la consigne de signaler ce qui manque. Cinq : répondez aux questions de clarification. Six : vérifiez trois citations au hasard.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un : vérifiez que votre compte Microsoft personnel porte bien l'abonnement Premium. Deux : ouvrez l'application de bureau Microsoft Copilot ou la version web, et cherchez l'icône Cowork à côté de Chat. Si elle n'y est pas, le déploiement n'est probablement pas arrivé chez vous. Trois : commencez par une tâche sans conséquence, un document Word dans OneDrive. Quatre : seulement ensuite, programmez le briefing du dimanche.
 ANTOINE: Côté confidentialité ?
-CAMILLE: Pour les comptes professionnels, Microsoft précise que Researcher respecte les autorisations et les règles de conformité de l'entreprise. Pour les particuliers, la page de Researcher ne dit rien sur l'utilisation des données. Microsoft renvoie à une page dédiée, « Copilot dans les applications Microsoft 365 pour la maison : vos données et votre confidentialité », qu'on vous invite à lire. On n'a pas vérifié son contenu pour cet épisode, donc on ne vous en dira pas plus.
-ANTOINE: Le verdict ?
-CAMILLE: À tester, si vous êtes abonné Premium. C'est probablement la fonction exclusive la plus utile de l'abonnement pour la recherche personnelle. Par contre, ce n'est pas à elle seule une raison de passer de Personnel à Premium : faites d'abord le calcul. De cent quinze à deux cent soixante-dix dollars canadiens par an, ça fait cent cinquante-cinq dollars de plus.
+CAMILLE: Selon la page officielle, Cowork n'accède pas aux fichiers stockés sur votre appareil, il travaille avec OneDrive et les services connectés. Il ne peut pas supprimer de fichiers dans OneDrive. Vos demandes sont conservées pour que vous puissiez revoir vos tâches, et certaines interactions sont révisées de façon automatisée et humaine. Microsoft recommande d'ailleurs de ne pas lui confier de données confidentielles ou sensibles.
+ANTOINE: Verdict ?
+CAMILLE: À tester, pour les abonnés Premium. Commencez par les documents, puis l'agenda, et gardez l'envoi de courriels pour plus tard.
+
+## Claude Pro : les pièces jointes de Gmail
+
+ANTOINE: Retour chez Claude, avec une nouveauté plus discrète, mais très pratique.
+CAMILLE: Le douze novembre deux mille vingt-six, Anthropic annonce que grâce au connecteur Gmail, Claude peut maintenant télécharger un fichier joint à un courriel, un P D F ou un fichier Office par exemple, puis le lire et travailler avec.
+ANTOINE: Pour qui ?
+CAMILLE: Offres Pro, Max, Ultra, Team et Enterprise, selon l'annonce. L'offre gratuite n'est pas mentionnée. Aucune restriction régionale n'est indiquée. Pour l'activer : connecter Gmail dans la page des connecteurs, puis activer l'exécution de code et la création de fichiers dans la conversation.
+
+## Claude, cas pratique : retrouver une garantie au moment où l'appareil tombe en panne
+
+ANTOINE: La situation ?
+CAMILLE: Votre lave-vaisselle s'arrête. Vous vous souvenez vaguement d'une garantie prolongée achetée en ligne, il y a deux ans, avec une facture reçue par courriel. Mais quel magasin, quelle date, quelle durée ?
+ANTOINE: L'avant, c'est vingt minutes de recherches dans Gmail.
+CAMILLE: Et souvent, on abandonne. La demande exacte : « Cherche dans mon Gmail les courriels des trois dernières années qui parlent d'un lave-vaisselle, d'une facture d'électroménager ou d'une garantie prolongée. Ouvre les pièces jointes. Dis-moi la date d'achat, le vendeur, le modèle, la durée de la garantie et ce qu'elle couvre, en citant le passage exact de la pièce jointe. Indique aussi les courriels que tu n'as pas pu lire. »
+ANTOINE: Le résultat ?
+CAMILLE: Une réponse qui cite le document : par exemple, la facture et la page des conditions de la garantie, avec la date de fin. Et la liste de ce qui n'a pas pu être lu.
+ANTOINE: La vérification ?
+CAMILLE: Ouvrez vous-même la pièce jointe citée et relisez le passage, surtout la durée et les exclusions. C'est ce document-là que vous présenterez au vendeur, pas la réponse de Claude.
+ANTOINE: Le piège ?
+CAMILLE: La recherche par mots-clés. Si la facture parle d'un « appareil encastrable » sans jamais écrire lave-vaisselle, elle peut passer sous le radar. Demandez ensuite : « Quels autres mots devrais-je chercher ? » Autre piège : une facture numérisée de mauvaise qualité peut être mal lue.
+ANTOINE: L'avant-après ?
+CAMILLE: Vingt minutes de recherche, ou un abandon, contre deux minutes et une citation exacte à montrer au service après-vente.
+ANTOINE: Un deuxième usage rapide ?
+CAMILLE: Les factures d'électricité. Demande : « Ouvre les factures d'électricité reçues en pièce jointe depuis janvier, et fais-moi un tableau mois par mois de la consommation en kilowattheures et du montant total. Signale le mois le plus élevé et cite la facture. » Vérification : faites vous-même le total dans le tableur plutôt que de croire le total écrit dans la conversation. Piège : une facture qui couvre deux mois peut fausser la comparaison. Après : un portrait de l'année en trois minutes, au lieu de douze P D F à ouvrir.
+ANTOINE: Pas à pas et verdict ?
+CAMILLE: Ce soir : connectez Gmail, puis posez une question simple sur la pièce jointe du dernier courriel de votre banque, et vérifiez en l'ouvrant vous-même. Limites : l'annonce ne donne ni la liste complète des types de fichiers ni de taille maximale. Et la pièce jointe est envoyée à Claude pour être lue, avec les règles générales de votre compte. Verdict : à tester.
+
+## Copilot Premium, astuce : Researcher pour préparer une décision
+
+ANTOINE: Quatrième élément, et on le dit franchement : ce n'est pas une nouveauté, c'est une astuce. On n'a pas trouvé d'autre nouveauté grand public de Copilot de moins de six mois sur les pages officielles. Alors plutôt que de remplir, on vous montre une fonction bien incluse dans Premium.
+CAMILLE: Researcher, l'agent de recherche de l'application Copilot. Microsoft le décrit comme un assistant pour les recherches complexes, en plusieurs étapes, qui livre un rapport structuré avec ses sources citées. Il est arrivé chez les particuliers avec le lancement de Premium, le premier octobre deux mille vingt-cinq. Il est réservé à Premium et Pro : non disponible pour Personnel et Famille, selon la page des limites.
+ANTOINE: Le cas pratique ?
+CAMILLE: La situation : vous déménagez le mois prochain, d'une province à l'autre. Il y a la carte d'assurance maladie, le permis de conduire, l'immatriculation, le changement d'adresse auprès des impôts. Vous ne savez pas dans quel ordre, ni avec quels délais.
+ANTOINE: La demande exacte ?
+CAMILLE: « Je déménage de l'Ontario vers le Québec le quinze janvier. Fais-moi un rapport sur les démarches à faire : assurance maladie, permis de conduire, immatriculation du véhicule, changement d'adresse auprès des gouvernements fédéral et provincial. Pour chaque démarche, donne le délai à respecter, l'organisme responsable et le lien vers sa page officielle. Privilégie les sites gouvernementaux. Indique la date de chaque information, et signale ce que tu n'as pas trouvé. »
+ANTOINE: Le résultat ?
+CAMILLE: Un rapport structuré, avec des citations vers les pages des organismes. Researcher peut d'abord vous poser des questions de clarification : répondez-y, c'est ce qui rend le rapport utile.
+ANTOINE: La vérification ?
+CAMILLE: Ouvrez chaque lien vers un site gouvernemental et vérifiez le délai sur la page officielle elle-même. Les délais, c'est exactement le genre de chiffre qu'un rapport peut résumer de travers.
+ANTOINE: Le piège ?
+CAMILLE: Prendre le rapport pour une liste complète. Ce que Researcher n'a pas trouvé, il peut l'oublier sans le dire, d'où la dernière phrase de la demande. Et aucune langue n'est garantie sur la page d'aide : testez en français.
+ANTOINE: L'avant-après ?
+CAMILLE: Une soirée et une dizaine d'onglets, contre un rapport sourcé à vérifier en une demi-heure.
+ANTOINE: Pas à pas ?
+CAMILLE: Dans l'application Copilot, sous Accueil, sélectionnez le plus, puis Insights, puis Research a topic, c'est le libellé anglais de la page d'aide. Si vous ne le voyez pas, passez par Agents. Microsoft ne donne pas de nombre de recherches par mois, seulement une utilisation étendue pour Premium. Verdict : à tester, pour les abonnés Premium.
+ANTOINE: Et si on est abonné Personnel, ça vaut le coup de monter en gamme ?
+CAMILLE: Faites le calcul avant. Sur la page canadienne officielle, Personnel coûte cent quinze dollars canadiens par an, et Premium deux cent soixante-dix. La différence, c'est cent cinquante-cinq dollars par an. Researcher seul ne la justifie pas forcément. Researcher plus Cowork, pour quelqu'un qui délègue beaucoup, c'est une autre discussion. Et une offre de mise à niveau existe pour la première année, réservée aux abonnés actuels : vérifiez les conditions sur la page officielle.
+
+## Gemini : les tâches en arrière-plan, gratuites au Canada
+
+ANTOINE: Dernier élément, chez Google. Pourquoi Gemini, alors que Claude et Copilot ont déjà des tâches planifiées ?
+CAMILLE: Parce que notre règle permet d'inclure un autre outil quand il fait mieux, et ici, l'argument, c'est le prix. Selon les notes de version de Google, depuis le dix-sept novembre deux mille vingt-six, les tâches dans Gemini sont gratuites, notamment au Canada. Les tâches planifiées de Claude demandent une offre payante, et Cowork chez Microsoft demande Premium. Et si votre vie est dans Gmail et Google Agenda, Gemini y travaille directement.
+ANTOINE: Concrètement ?
+CAMILLE: Des tâches qui travaillent en arrière-plan, sur des projets en plusieurs étapes ou des routines récurrentes, avec vos applications Google connectées : Gmail, Agenda, Drive, Keep, Google Tasks, entre autres. Il faut dix-huit ans ou plus, un compte Google personnel et l'historique activé. Google la présente comme une fonction expérimentale.
+ANTOINE: Les limites de la version gratuite ?
+CAMILLE: Sans abonnement, une tâche planifiée tourne au plus une fois par jour, dans une plage générale : nuit, jour ou soir. Maximum dix planifications actives. Pour une heure précise, il faut Google AI Pro, dont le prix au Canada n'a pas été vérifié au moment de l'enregistrement.
+
+## Gemini, cas pratique : le résumé des courriels de l'école
+
+ANTOINE: Le cas pratique ?
+CAMILLE: La situation : l'école des enfants, le service de garde et le club de soccer envoient chacun plusieurs courriels par semaine. Les sorties, les journées pédagogiques, les formulaires à signer. Il y en a toujours un qui passe à la trappe.
+ANTOINE: La demande exacte ?
+CAMILLE: « Chaque soir, lis les courriels reçus dans la journée de l'école, du service de garde et du club de soccer. Fais-moi un résumé avec les dates à retenir, les formulaires à remplir et l'argent à prévoir. Ajoute chaque date importante à ma liste Google Tasks intitulée Famille. N'envoie aucune réponse. »
+ANTOINE: Le résultat ?
+CAMILLE: Un résumé chaque soir, et des tâches datées dans Google Tasks.
+ANTOINE: La vérification ?
+CAMILLE: La première semaine, relisez les courriels originaux en parallèle. Vérifiez surtout les dates : un « vendredi prochain » mal interprété, et la sortie est notée la mauvaise semaine.
+ANTOINE: Le piège ?
+CAMILLE: Le centre d'aide le précise : Gemini demande votre accord avant d'envoyer des communications ou de supprimer des données, mais il peut faire des actions en lot sur vos tâches privées de Google Tasks sans confirmation. Utilisez une liste dédiée. Et les pages lues ne disent rien sur la prise en charge du français par les tâches : testez.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, un formulaire oublié une fois par mois. Après, une liste à jour, pour le prix de zéro dollar.
+ANTOINE: Pas à pas et verdict ?
+CAMILLE: Connectez-vous à Gemini avec un compte personnel, vérifiez que l'historique est activé, cliquez sur Task sous la zone de texte, et testez avec Run now dans la page Scheduled. Côté confidentialité, ne mettez jamais d'identifiants ni d'informations de paiement dans une tâche. Verdict : à tester, surtout si vous êtes dans Gmail sans abonnement. Si vous êtes déjà abonné à Claude Pro ou Premium, l'intérêt est moindre.
 
 ## Conclusion
 
-ANTOINE: Récapitulons. Côté Claude Pro, Cowork dans chaque conversation : Claude fait le travail sur vos fichiers et peut tourner tout seul avec les tâches planifiées. Verdict : à tester, avec un dossier dédié et l'approbation manuelle pour le sensible.
-CAMILLE: Côté Microsoft 365 Premium, Researcher : des rapports de recherche avec sources, réservés au titulaire de l'abonnement. Verdict : à tester pour les abonnés Premium, en vérifiant toujours les citations.
-ANTOINE: Et un point commun aux deux : la qualité du résultat dépend de la qualité de la demande. Contexte, sources à privilégier, dates, et la consigne de dire ce qui manque.
-CAMILLE: Et un sujet qu'on garde à l'œil pour un prochain épisode : la page de Microsoft sur les limites d'utilisation mentionne Copilot Cowork, en préversion, avec une utilisation limitée pour les abonnés Premium, et uniquement aux États-Unis et au Canada pour l'instant. On ira vérifier ce que ça permet concrètement.
-ANTOINE: Merci de nous avoir écoutés. À demain, pour une nouvelle fonctionnalité de Claude, une nouvelle fonctionnalité de Copilot, et de nouveaux cas pratiques.
-CAMILLE: Bonne soirée, et bons essais !
+ANTOINE: On récapitule les verdicts du jour.
+CAMILLE: Claude Pro, Cowork dans chaque conversation avec ses tâches planifiées : à tester, avec un dossier dédié. Claude Pro, la lecture des pièces jointes de Gmail : à tester. Copilot Cowork pour les comptes personnels, en préversion dans Premium : à tester, en commençant par les documents. Researcher, en astuce pour Premium : à tester. Et les tâches de Gemini, gratuites au Canada : à tester si vous vivez dans Gmail.
+ANTOINE: Et le fil rouge : déléguer, oui, mais en lecture seule d'abord, et avec une demande qui dit ce que l'outil ne doit pas faire.
+ANTOINE: Et si vous ne deviez en garder qu'un ?
+CAMILLE: Si vous êtes abonné Claude Pro, le tableau des échéances avec la tâche planifiée : c'est le meilleur rapport entre l'effort et le gain. Si vous êtes abonné Premium, le briefing du dimanche. Et si vous ne payez rien, les tâches de Gemini.
+CAMILLE: Votre devoir pour ce soir : choisissez un seul de ces cas, le plus proche de votre vie, et essayez-le sur des copies, sans rien de sensible.
+ANTOINE: Toutes les sources officielles sont dans la description de l'épisode. Demain, épisode deux, on parle courriel et fichiers : Outlook, iCloud et les classeurs qui se rangent tout seuls.
+CAMILLE: Merci de nous avoir écoutés, et à demain sur Productiv'IA.

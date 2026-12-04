@@ -1,161 +1,169 @@
-# Productiv'IA, épisode 2 : Claude livre vos fichiers, Copilot passe aux actes
+# Productiv'IA, épisode 2 : le courriel et les fichiers, d'Outlook à iCloud
 
 ## Ouverture
 
 ANTOINE: Bonjour et bienvenue dans Productiv'IA, l'émission qui vous fait découvrir des outils d'intelligence artificielle pour votre productivité personnelle, avec des cas pratiques à essayer le soir même.
-CAMILLE: Épisode deux ! Et on garde la méthode d'hier : une fonctionnalité de Claude, dans l'abonnement Pro, une fonctionnalité de Copilot, dans l'abonnement Microsoft 365 Premium pour les particuliers, et pour chacune, des cas pratiques complets.
-ANTOINE: Tout ce qu'on affirme vient des pages officielles des éditeurs. Et quand une information n'y figure pas, on vous le dit au lieu de la deviner.
-CAMILLE: Aujourd'hui, les deux fonctionnalités ont un point commun. Elles s'attaquent au même petit irritant du quotidien : le dernier kilomètre.
-ANTOINE: Le dernier kilomètre ?
-CAMILLE: Oui. L'intelligence artificielle vous prépare un beau tableau, un beau résumé, une belle lettre. Et ensuite ? Il faut télécharger le fichier, le renommer, le déposer dans le bon dossier, l'envoyer par courriel, l'inscrire à l'agenda.
-ANTOINE: Côté Claude, on découvre une nouveauté toute fraîche du vingt-quatre novembre : Claude peut maintenant envoyer des fichiers vers vos applications connectées, et aller y chercher des fichiers. En bêta.
-CAMILLE: Et côté Copilot, on tient la promesse faite hier : on est allés voir Copilot Cowork pour les comptes personnels, en préversion, réservé aux abonnés Premium et Pro, et disponible pour l'instant aux États-Unis et au Canada. Copilot qui ne se contente plus de répondre, mais qui rédige vos courriels, gère votre agenda et travaille dans vos fichiers OneDrive.
-ANTOINE: Deux fonctionnalités, pas plus. On préfère prendre le temps des cas pratiques. On y va.
+CAMILLE: Épisode deux. Et le fil conducteur du jour, c'est ce qui nous mange le plus de temps sans qu'on s'en rende compte : le courriel, et les fichiers qu'on télécharge, renomme et range à la main.
+ANTOINE: La méthode, toujours en deux phrases. Ce qu'on vous dit vient des pages officielles des éditeurs, lues avant l'enregistrement, avec la date de lancement. Et ce qu'on n'a pas trouvé, on vous dit qu'on ne l'a pas trouvé.
+CAMILLE: Au programme, cinq éléments. Deux nouveautés chez Claude, dans l'abonnement Pro : Claude pour Outlook, qui est sorti de la bêta, et l'envoi de fichiers vers vos applications connectées, en bêta. Une nouveauté chez ChatGPT, parce qu'elle n'a pas d'équivalent chez Claude ni chez Copilot : la connexion à iCloud Mail et à l'agenda iCloud.
+ANTOINE: Et deux astuces côté Copilot dans Microsoft 365 Premium. Des astuces, pas des nouveautés : on n'a pas trouvé aujourd'hui d'autre nouveauté grand public de moins de six mois sur les pages officielles de Microsoft. Alors on vous montre deux usages concrets de fonctions bien incluses dans l'offre : l'agent Analyst pour décortiquer un relevé bancaire, et Copilot dans Outlook pour répondre à un fil interminable.
+CAMILLE: On commence par Outlook, côté Claude.
+
+## Claude Pro : Claude pour Outlook sort de la bêta
+
+ANTOINE: Camille, de quoi parle-t-on ?
+CAMILLE: D'un complément qui s'installe dans Outlook et qui place Claude dans votre boîte de réception et dans votre agenda. Le dix-sept novembre deux mille vingt-six, Anthropic annonce dans son journal des modifications qu'il sort de la bêta publique, et qu'il est disponible pour toutes les offres payantes. La documentation nomme Pro, Max, Team et Enterprise.
+ANTOINE: Qu'est-ce qu'il sait faire ?
+CAMILLE: D'après la documentation officielle : trier vos courriels non lus entre ce qui demande votre attention, ce que Claude peut préparer pour vous, et le bruit à archiver. Rédiger des réponses dans votre style. Résumer un long fil avec une citation pour chaque affirmation. Lire les pièces jointes Word et Excel. Et trouver un créneau commun dans l'agenda pour préparer une invitation.
+ANTOINE: Il envoie tout seul ?
+CAMILLE: Non. La documentation dit que Claude n'envoie jamais de courriel ni d'invitation de lui-même. Le complément ne demande même pas la permission d'envoyer. Chaque brouillon atterrit dans la fenêtre de rédaction d'Outlook, et c'est vous qui cliquez sur Envoyer.
+ANTOINE: Sur quels Outlook ?
+CAMILLE: Outlook sur le web, le nouvel et l'ancien Outlook sur Windows, et Outlook sur Mac, ces deux derniers avec un abonnement Microsoft 365. Pas sur les applications Outlook pour iPhone et Android, et pas sur les versions perpétuelles comme Outlook deux mille seize ou deux mille dix-neuf.
+ANTOINE: Et la grosse réserve ?
+CAMILLE: La documentation exige une boîte aux lettres hébergée sur Exchange Online, par Microsoft 365. Elle ne dit nulle part si une adresse personnelle Outlook point com ou Hotmail fonctionne. On n'a pas pu le vérifier, donc on ne vous le promet pas.
+ANTOINE: Le Canada et le prix ?
+CAMILLE: Aucune restriction régionale n'est indiquée, et le Canada fait partie des régions prises en charge par Anthropic. C'est inclus dans Pro, sans supplément annoncé. Pro est affiché à vingt dollars par mois sur la page officielle, sans devise précisée. Prix en dollars canadiens non vérifié au moment de l'enregistrement.
+
+## Claude pour Outlook, cas pratique : organiser le souper de fin d'année
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Vous êtes travailleur autonome, votre boîte est sur Microsoft 365, et vous organisez un souper de fin d'année avec quatre anciens collègues. Il y a déjà douze courriels dans le fil : des dates proposées, deux restaurants, quelqu'un qui est allergique, quelqu'un qui part en voyage.
+ANTOINE: L'avant, c'est relire les douze courriels en prenant des notes.
+CAMILLE: Et rater la contrainte cachée au huitième message. La demande exacte, dans le panneau Claude, avec le fil ouvert : « Résume ce fil en trois parties : les dates déjà exclues et par qui, les restaurants proposés, et les contraintes de chacun, comme les allergies. Cite le courriel d'où vient chaque information. Ensuite, regarde mon agenda et propose deux soirées libres en décembre qui respectent ces contraintes. Prépare un brouillon de réponse à tous qui propose ces deux dates, sans l'envoyer. »
+ANTOINE: Le résultat ?
+CAMILLE: Un résumé avec une citation par affirmation, deux créneaux tirés de votre agenda, et un brouillon dans la fenêtre de rédaction d'Outlook.
+ANTOINE: La vérification ?
+CAMILLE: Cliquez sur deux ou trois citations pour voir le courriel d'origine. Surtout celle sur l'allergie : c'est l'information qui a des conséquences. Et relisez les destinataires du brouillon : la documentation elle-même recommande de vérifier les destinataires avant d'envoyer.
+ANTOINE: Le piège ?
+CAMILLE: Deux pièges. Claude ne voit que votre agenda, pas celui des autres : les deux dates sont libres pour vous, pas forcément pour eux. Et la documentation met en garde contre l'injection d'instructions : un courriel peut contenir du texte écrit pour tromper Claude. Restez maître de l'envoi, c'est justement pour ça qu'il ne peut pas envoyer.
+ANTOINE: L'avant-après ?
+CAMILLE: Vingt minutes de relecture et de calcul de dates, contre trois minutes de vérification et un brouillon prêt.
+ANTOINE: Un deuxième usage, plus court ?
+CAMILLE: Le tri du lundi matin. Demande : « Parmi mes courriels non lus depuis vendredi, sépare ce qui demande une action de ma part cette semaine, ce que tu peux préparer, et ce qui peut être archivé. Pour chaque courriel à action, une ligne : expéditeur, ce qui est demandé, échéance si elle est écrite. N'archive rien toi-même. » Résultat : trois listes. Vérification : parcourez la liste à archiver avant de faire quoi que ce soit, c'est là qu'une facture ou un avis important peut se glisser. Piège : un courriel qui ressemble à de la publicité mais qui contient une échéance réelle, comme un avis de renouvellement. Après : une boîte de réception lue en cinq minutes au lieu de vingt.
+
+## Claude pour Outlook : pas à pas, confidentialité et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un : ouvrez la fiche Claude pour Outlook dans la boutique de compléments de Microsoft et choisissez de l'obtenir. Deux : ouvrez un courriel dans Outlook et cliquez sur le bouton Claude dans le ruban. Trois : connectez-vous avec votre compte Claude. Quatre : premier essai simple, « Qu'est-ce qui demande mon attention aujourd'hui ? ». Si votre adresse est personnelle et que ça ne fonctionne pas, vous saurez pourquoi.
+ANTOINE: La confidentialité ?
+CAMILLE: Selon la documentation, le jeton d'accès à votre boîte reste dans votre navigateur et n'est jamais envoyé à Anthropic, et Anthropic ne copie ni n'indexe votre boîte sur ses serveurs. En revanche, le contenu que Claude lit pour répondre part chez Anthropic dans la demande. Les entrées et sorties sont supprimées sous trente jours, sauf exceptions. Ce sont des déclarations de l'éditeur. Petite limite pratique : les P D F joints ne sont pas lus directement dans le complément.
+ANTOINE: Verdict ?
+CAMILLE: À tester si votre boîte est sur Microsoft 365. À surveiller pour les comptes personnels Outlook point com, tant que la compatibilité n'est pas confirmée.
 
 ## Claude Pro : envoyer et récupérer des fichiers dans vos applications connectées
 
-ANTOINE: Camille, commençons par le contexte. C'est quoi, une application connectée dans Claude ?
-CAMILLE: Ce sont les connecteurs. Des passerelles entre Claude et vos services en ligne, que vous activez depuis le répertoire des connecteurs de Claude. Jusqu'ici, un connecteur permettait surtout à Claude de lire ou de chercher de l'information dans un service.
-ANTOINE: Et la nouveauté ?
-CAMILLE: Le vingt-quatre novembre deux mille vingt-six, les notes de version d'Anthropic annoncent qu'on peut désormais envoyer des fichiers vers les applications connectées, et enregistrer des fichiers qui en viennent. L'exemple donné par le centre d'aide est parlant : Claude peut téléverser dans votre stockage infonuagique une présentation qu'il vient de créer.
-ANTOINE: Donc dans les deux sens.
-CAMILLE: Dans les deux sens. Envoyer : un fichier que vous avez joint, ou un fichier que Claude a fabriqué. Récupérer : vous demandez à Claude d'aller chercher un document dans un dossier de votre service connecté, et il l'enregistre dans la conversation, où vous pouvez l'ouvrir ou le télécharger.
-ANTOINE: Avec n'importe quelle application ?
-CAMILLE: Non, et c'est important. Il faut que l'application soit dans le répertoire officiel des connecteurs, et que son développeur ait ajouté la prise en charge des fichiers. Les connecteurs personnalisés, ceux que vous ajoutez vous-même, ne fonctionnent pas avec les transferts de fichiers. Et la page d'aide ne donne aucune liste des applications compatibles. On ne peut donc pas vous dire, sources à l'appui, lesquelles le font aujourd'hui. Il faudra regarder dans votre propre répertoire.
+ANTOINE: Deuxième nouveauté chez Claude, plus discrète. Camille ?
+CAMILLE: Le vingt-quatre novembre deux mille vingt-six, les notes de version d'Anthropic annoncent que Claude peut désormais envoyer des fichiers vers vos applications connectées, et enregistrer des fichiers qui en viennent. En bêta. L'exemple du centre d'aide : Claude téléverse dans votre stockage infonuagique une présentation qu'il vient de créer.
+ANTOINE: Avec quelles applications ?
+CAMILLE: Celles du répertoire officiel des connecteurs dont le développeur a ajouté la prise en charge des fichiers. Les connecteurs personnalisés ne fonctionnent pas. Et la page d'aide ne donne aucune liste d'applications compatibles : il faudra regarder dans votre propre répertoire.
 ANTOINE: Pour qui ?
-CAMILLE: Le déploiement est progressif, en bêta, sur les offres Pro, Max et Ultra. L'offre gratuite suivra, sans date annoncée. Côté plateformes : Claude sur le web, l'application de bureau, iPhone, Android, et aussi Claude Code.
-ANTOINE: Et au Canada ?
-CAMILLE: La page d'aide ne mentionne aucune restriction régionale. Et le Canada figure dans la politique des régions prises en charge d'Anthropic. Mais comme c'est un déploiement progressif, il se peut que vous ne le voyiez pas encore.
-ANTOINE: Le prix ?
-CAMILLE: Pas de supplément annoncé : c'est inclus dans l'abonnement. La page de prix officielle affiche Pro à vingt dollars par mois en paiement mensuel, ou dix-sept dollars par mois en paiement annuel. Elle ne précise pas la devise et n'affiche aucun prix en dollars canadiens. Donc prix en dollars canadiens non vérifié au moment de l'enregistrement.
-ANTOINE: Il y a des limites de taille ?
-CAMILLE: Oui, et elles sont généreuses. Dans une conversation, vous pouvez envoyer jusqu'à dix fichiers à la fois, pour cinq cents mégaoctets au total, et quatre cents mégaoctets maximum par fichier. Pour récupérer, c'est jusqu'à dix fichiers à la fois, cinq cents mégaoctets chacun. Par contre, Claude envoie des fichiers, pas des dossiers. Et une application peut imposer une limite plus basse, ou n'accepter que certains types de fichiers.
-ANTOINE: Et est-ce qu'il demande la permission ?
-CAMILLE: C'est le point que j'aime. Claude demande toujours avant d'envoyer le premier fichier vers chaque application. Même en mode automatique, et même si l'outil du connecteur est réglé sur « toujours autoriser ». Ensuite, il peut envoyer d'autres fichiers sans demander, selon vos réglages. Pour la récupération, c'est le réglage de permission de l'outil du connecteur qui s'applique.
-ANTOINE: Passons aux cas pratiques.
+CAMILLE: Déploiement progressif sur Pro, Max et Ultra ; l'offre gratuite suivra, sans date. Sur le web, le bureau, iPhone et Android. Aucune restriction régionale sur la page.
+ANTOINE: Les limites de taille ?
+CAMILLE: Jusqu'à dix fichiers à la fois, cinq cents mégaoctets au total et quatre cents par fichier pour l'envoi. Des fichiers, pas des dossiers. Et Claude demande toujours votre accord avant d'envoyer le premier fichier vers chaque application, même en mode automatique.
 
-## Claude, cas pratique numéro un : le classeur des dépenses de la maison
+## Claude, cas pratique : le récapitulatif d'impôts qui se range tout seul
 
-ANTOINE: Premier cas. La situation : vous suivez les dépenses de la maison dans un classeur Excel rangé dans votre stockage infonuagique, dans un dossier Budget. Chaque mois, vous recevez vos factures d'électricité, d'internet et de cellulaire en P D F.
-CAMILLE: Et chaque mois, la même corvée.
+ANTOINE: Le cas pratique ?
+CAMILLE: La situation : vous préparez vos papiers pour la déclaration de revenus. Vous avez une quinzaine de feuillets et de reçus, et vous voulez un récapitulatif propre, rangé dans le dossier Impôts deux mille vingt-six de votre stockage en ligne, pour le retrouver au printemps ou l'envoyer à votre comptable.
 ANTOINE: L'avant ?
-CAMILLE: L'avant : vous ouvrez chaque facture, vous recopiez la date et le montant dans le classeur, vous enregistrez, et vous espérez ne pas avoir créé une deuxième version du fichier sur votre bureau. Une vingtaine de minutes par mois.
+CAMILLE: Faire le tableau, le télécharger, le renommer, ouvrir le stockage, trouver le dossier, glisser le fichier. Et l'oublier dans Téléchargements une fois sur deux.
 ANTOINE: La demande exacte ?
-CAMILLE: Vous joignez les trois factures du mois dans la conversation, et vous tapez : « Va chercher le fichier Dépenses maison deux mille vingt-six dans mon dossier Budget. Ajoute une ligne par facture jointe : date, fournisseur, montant taxes comprises, et le nom du fichier source. Ne modifie aucune ligne existante. Montre-moi les nouvelles lignes avant d'enregistrer, puis enregistre le classeur mis à jour sous un nouveau nom, Dépenses maison deux mille vingt-six, version de décembre, dans le même dossier. »
-ANTOINE: Pourquoi un nouveau nom plutôt que d'écraser l'ancien ?
-CAMILLE: Parce que la page d'aide ne dit rien sur ce qui se passe quand un fichier du même nom existe déjà. Rien sur l'écrasement. Donc par prudence, on demande un nouveau nom. Vous gardez l'ancienne version intacte tant que vous n'avez pas vérifié la nouvelle.
+CAMILLE: « Voici mes feuillets et reçus en pièces jointes. Fais un classeur Excel avec une ligne par document : émetteur, type de document, année, montant, et une colonne Source avec le nom du fichier. Ajoute un onglet Manquants qui liste les documents que j'avais l'an dernier et que je n'ai pas fournis cette année, d'après la liste que je te colle ci-dessous. Puis envoie le classeur dans le dossier Impôts deux mille vingt-six de mon stockage, sous le nom Récapitulatif impôts deux mille vingt-six version un. N'écrase aucun fichier existant. »
+ANTOINE: Pourquoi « version un » ?
+CAMILLE: Parce que la page d'aide ne décrit pas clairement ce qui se passe si un fichier du même nom existe déjà. Un nom nouveau à chaque fois, et le problème disparaît.
+ANTOINE: Le résultat et la vérification ?
+CAMILLE: Claude vous demande l'autorisation d'envoyer, puis le classeur apparaît dans le dossier. Ouvrez-le depuis le stockage, faites vous-même la somme d'une colonne, et comparez trois montants avec les feuillets originaux.
+ANTOINE: Le piège ?
+CAMILLE: Prendre ce tableau pour une déclaration. C'est un classement, pas un conseil fiscal : ce qui est déductible ou non dépend de votre situation. Et les fichiers passent par les serveurs d'Anthropic, qui garde une copie temporaire chiffrée selon la page d'aide. Pour vos documents les plus sensibles, posez-vous la question.
+ANTOINE: L'avant-après ?
+CAMILLE: Une demi-heure de manipulations, contre une demande et une vérification de cinq minutes.
+ANTOINE: Et dans l'autre sens, la récupération ?
+CAMILLE: Deuxième cas, court. La situation : votre budget familial est un classeur rangé dans votre stockage, et vous voulez l'analyser sans le télécharger. Demande : « Récupère le classeur Budget deux mille vingt-six dans mon dossier Finances, compare les dépenses de novembre à la moyenne des dix mois précédents, et dis-moi les trois postes qui ont le plus augmenté, avec les montants. Ne modifie pas le fichier d'origine. » Résultat : le fichier est enregistré dans la conversation, puis analysé. Vérification : refaites une des moyennes vous-même dans le classeur. Piège : demander à Claude de renvoyer le classeur modifié sous le même nom ; préférez un nouveau nom, par exemple avec la mention analyse. Après : l'analyse en deux minutes, et votre fichier original intact.
+ANTOINE: Pas à pas et verdict ?
+CAMILLE: Ce soir : connectez votre stockage dans le répertoire des connecteurs, ouvrez une nouvelle conversation, et demandez à Claude de créer un petit fichier texte et de l'envoyer dans un dossier Test. Puis faites le chemin inverse : demandez-lui de récupérer ce fichier. Attention, ça ne fonctionne ni en mode incognito ni dans les tâches planifiées. Et un fichier venant d'une application peut contenir du texte piégé : ne connectez que des applications de confiance. Verdict : à tester, en bêta.
+
+## ChatGPT : iCloud Mail et l'agenda iCloud
+
+ANTOINE: Troisième élément, chez OpenAI. Pourquoi ChatGPT aujourd'hui ?
+CAMILLE: Parce qu'une bonne partie de nos auditeurs ont une adresse iCloud, sur leur iPhone ou leur Mac. Le vingt-sept octobre deux mille vingt-six, les notes de version de ChatGPT annoncent des modules pour iCloud Mail et l'agenda iCloud : trouver des courriels, rattraper sa boîte de réception, consulter son horaire et modifier des événements.
+ANTOINE: Et chez Claude et Copilot ?
+CAMILLE: Dans les pages officielles qu'on a consultées, on n'a pas trouvé de connecteur iCloud signé Anthropic pour Claude, ni de prise en charge d'iCloud par Copilot. Il existe des connecteurs tiers dans le répertoire de Claude, mais c'est un intermédiaire de plus. C'est donc la règle du sans équivalent qui s'applique, avec cette réserve.
+ANTOINE: Pour qui ?
+CAMILLE: Selon les notes de version, toutes les offres de ChatGPT, y compris la gratuite, sur le web, l'application de bureau et iOS. Aucune restriction régionale n'est mentionnée. Donc pas de prix à vous donner : c'est inclus même sans abonnement.
+ANTOINE: Comment ça se connecte ?
+CAMILLE: C'est le point intéressant. Le centre d'aide d'OpenAI explique qu'iCloud utilise un mot de passe pour application d'Apple. Pour Mail, vous entrez votre adresse se terminant par icloud point com, me point com ou mac point com. Pour l'agenda, votre identifiant Apple principal, qui peut être différent. Et surtout, jamais votre mot de passe Apple normal, et jamais de mot de passe collé dans la conversation.
+ANTOINE: Mail et agenda, c'est la même connexion ?
+CAMILLE: Non, deux connexions séparées. Les deux incluent une recherche de contacts en lecture seule. Les rappels et les contacts en tant que modules autonomes ne font pas partie du lancement.
+
+## ChatGPT, cas pratique : le voyage des fêtes dispersé dans iCloud
+
+ANTOINE: Le cas pratique ?
+CAMILLE: La situation : vous partez voir la famille à Vancouver pour les fêtes. La confirmation du vol, celle de l'hôtel et celle de la location d'auto sont arrivées dans votre boîte iCloud à des semaines d'intervalle. Et rien n'est dans l'agenda.
+ANTOINE: La demande exacte ?
+CAMILLE: « Cherche dans mon iCloud Mail les confirmations de vol, d'hôtel et de location de voiture pour mon voyage à Vancouver en décembre. Fais-moi un itinéraire jour par jour avec les heures, les numéros de confirmation et les adresses, en citant le courriel d'origine. Puis propose-moi les événements à créer dans mon agenda iCloud, et attends mon accord avant de les ajouter. »
 ANTOINE: Le résultat ?
-CAMILLE: Claude récupère le classeur, ajoute les lignes, vous les montre, puis, au moment d'envoyer le fichier vers votre application de stockage pour la première fois, il vous demande votre accord. Vous vérifiez le nom du fichier et l'application de destination avant d'accepter. La page d'aide recommande justement de vérifier le fichier et l'application avant d'autoriser.
+CAMILLE: Un itinéraire consolidé, puis une liste d'événements proposés. ChatGPT peut demander votre approbation avant de lire ou d'agir, selon le centre d'aide.
 ANTOINE: La vérification ?
-CAMILLE: Ouvrez le nouveau classeur dans votre stockage. Comparez les trois montants avec les factures. Vérifiez que les totaux et les formules existantes fonctionnent toujours. Et que le nombre de lignes anciennes n'a pas changé.
+CAMILLE: Les heures de vol. Vérifiez-les dans le courriel de la compagnie, et surtout le fuseau horaire : Vancouver, c'est trois heures de moins que Montréal ou Toronto. Un événement créé à la mauvaise heure, et vous arrivez à l'aéroport en retard.
 ANTOINE: Le piège ?
-CAMILLE: Les formules et la mise en forme. Un classeur bien construit, avec des formules et des onglets, peut ressortir modifié d'une façon que vous n'aviez pas demandée. Testez d'abord sur une copie. Et bien sûr, ce classeur sert à suivre vos dépenses, ce n'est pas un conseil financier personnalisé.
-ANTOINE: L'après ?
-CAMILLE: Trois minutes de vérification au lieu de vingt minutes de saisie, et une seule version du fichier, au bon endroit. C'est notre estimation, pas une mesure.
+CAMILLE: La déconnexion. Le centre d'aide est clair : déconnecter iCloud dans ChatGPT ne révoque pas le mot de passe pour application chez Apple. Il faut le révoquer séparément dans les réglages de votre compte Apple. Et si vous changez votre mot de passe Apple principal, il faudra en créer un nouveau.
+ANTOINE: L'avant-après ?
+CAMILLE: Trois courriels à retrouver et cinq événements à saisir à la main, contre un itinéraire vérifié en cinq minutes.
+ANTOINE: Et côté agenda seulement ?
+CAMILLE: Un deuxième cas rapide. La situation : décembre est plein, entre les soupers, les spectacles des enfants et le travail. Demande : « Regarde mon agenda iCloud du quinze au trente et un décembre. Liste les conflits d'horaire et les journées où j'ai plus de trois engagements. Propose-moi quels événements déplacer, sans rien modifier. » Résultat : une liste de conflits et de journées surchargées. Vérification : ouvrez l'application Calendrier et regardez chaque conflit signalé, surtout les événements d'une journée entière, qui peuvent être mal interprétés. Piège : un agenda partagé par la famille qui n'est pas dans le compte connecté ; ce qui n'est pas connecté n'existe pas pour ChatGPT. Après : un mois de décembre lisible d'un coup d'œil.
 
-## Claude, cas pratique numéro deux : la présentation qui atterrit directement au bon endroit
+## ChatGPT iCloud : pas à pas, confidentialité et verdict
 
-ANTOINE: Deuxième cas. Vous êtes bénévole dans une association de quartier, et vous devez présenter le bilan de l'année à l'assemblée générale de janvier.
-ANTOINE: L'avant ?
-CAMILLE: L'avant : vous faites préparer les diapositives par Claude, vous téléchargez le fichier, vous le cherchez dans vos téléchargements, vous le renommez, vous ouvrez votre stockage, vous le glissez dans le dossier partagé du comité.
+ANTOINE: Le pas à pas ?
+CAMILLE: Un : dans les réglages de votre compte Apple, créez un mot de passe pour application, nommé ChatGPT. Deux : dans ChatGPT, ouvrez Réglages, puis Plugins, et choisissez iCloud Mail. Trois : entrez votre adresse iCloud et ce mot de passe dans le formulaire de connexion, pas dans la conversation. Quatre : premier essai en lecture : « Quels courriels importants ai-je reçus cette semaine ? »
+ANTOINE: La confidentialité ?
+CAMILLE: Le contenu lu est envoyé à OpenAI pour la réponse. Le centre d'aide précise que déconnecter une application ne supprime pas automatiquement les conversations, les fichiers ni la mémoire existants : il faut les gérer à part. Sur l'utilisation de ces données pour l'entraînement, on n'a pas lu de règle propre à iCloud ; ce sont les réglages de données de votre compte qui s'appliquent.
+ANTOINE: Verdict ?
+CAMILLE: À tester, pour les utilisateurs d'iCloud. Avec un mot de passe pour application dédié, que vous pouvez révoquer à tout moment.
+
+## Copilot Premium, astuce : Analyst et le relevé bancaire
+
+ANTOINE: On passe à Copilot dans Microsoft 365 Premium, avec la première astuce.
+CAMILLE: L'agent Analyst. Pas une nouveauté : il fait partie de Premium depuis le lancement de l'offre, le premier octobre deux mille vingt-cinq. Selon le centre d'aide de Microsoft, il calcule des statistiques, repère des tendances et fait ressortir les valeurs aberrantes, avec des graphiques et des tableaux. La page de Microsoft sur l'utilisation de l'I A dans les abonnements pour particuliers indique qu'il n'est pas disponible dans Personnel ni Famille, et qu'il est inclus dans Premium, vingt-sept dollars canadiens par mois.
+ANTOINE: Et pourquoi un relevé bancaire, dans une émission qui tient à la confidentialité ?
+CAMILLE: Justement parce qu'on ne connecte rien. Pas de lien avec la banque : vous téléchargez vous-même un fichier C S V depuis le site de votre institution, vous retirez le numéro de compte, et c'est tout.
+ANTOINE: Le cas pratique ?
+CAMILLE: La situation : vous avez l'impression que les abonnements et les petites dépenses ont gonflé cette année, sans savoir où. La demande exacte : « Voici trois mois de transactions. Classe chaque dépense dans une de ces catégories : épicerie, restaurants, transport, logement, abonnements, loisirs, autres. Donne-moi le total par catégorie et par mois, un graphique, et la liste des prélèvements qui reviennent chaque mois avec leur montant. Ignore les virements entre mes propres comptes. »
+ANTOINE: Le résultat ?
+CAMILLE: Un rapport avec tableaux et graphique, et surtout la liste des récurrents, là où se cachent souvent les abonnements oubliés.
+ANTOINE: La vérification ?
+CAMILLE: Faites vous-même le total d'une catégorie dans Excel, et comparez. Puis regardez la catégorie Autres : c'est là que se trouvent les erreurs de classement.
+ANTOINE: Le piège ?
+CAMILLE: Les virements internes et les remboursements de carte de crédit comptés comme des dépenses : ça double artificiellement les totaux. D'où la dernière phrase de la demande. Et c'est un portrait de vos dépenses, pas un conseil financier personnalisé.
+ANTOINE: L'avant-après ?
+CAMILLE: Une soirée de tableur, contre un rapport en dix minutes et deux abonnements oubliés repérés.
+ANTOINE: Et une question de suivi utile ?
+CAMILLE: Oui, une fois le rapport obtenu : « Parmi les prélèvements récurrents, lesquels ont changé de montant au cours des trois mois ? » C'est souvent comme ça qu'on découvre une hausse de prix silencieuse sur un abonnement de diffusion en continu ou un forfait cellulaire. Et une autre : « Quelles sont les cinq plus grosses dépenses ponctuelles, et à quelle date ? » Ça permet de distinguer une mauvaise habitude d'un mois exceptionnel, comme celui où la voiture est passée au garage. Dans les deux cas, retrouvez la ligne dans le fichier original avant de tirer une conclusion.
+ANTOINE: Pas à pas et verdict ?
+CAMILLE: Dans Copilot, sous Accueil, choisissez Insights, puis Analyser des données, et joignez le fichier avec le bouton plus. La page d'aide ne précise ni taille maximale ni limite de lignes, et pas de section dédiée à la confidentialité : le fichier est envoyé à Microsoft. Verdict : à tester, pour les abonnés Premium.
+
+## Copilot, astuce : répondre à un long fil dans Outlook
+
+ANTOINE: Dernière astuce, et elle boucle notre fil du jour : le courriel.
+CAMILLE: Selon la foire aux questions de Microsoft, dans les abonnements Personnel, Famille et Premium, Copilot aide à écrire des courriels avec le bon ton et à rattraper les longs fils de discussion dans Outlook. C'est une fonction établie, pas une nouveauté. Et c'est une piste pour ceux dont le compte personnel ne fonctionnerait pas avec Claude pour Outlook.
+ANTOINE: Une nuance sur l'offre ?
+CAMILLE: Oui : dans Famille et Premium, ces fonctions sont réservées au titulaire de l'abonnement, elles ne se partagent pas. Et elles comptent dans les limites d'utilisation de l'I A de votre abonnement.
+ANTOINE: Le cas pratique ?
+CAMILLE: La situation : le syndicat de copropriété, ou l'association de votre immeuble, discute depuis deux semaines du remplacement de la porte du garage. Trente courriels. On vous demande votre avis d'ici vendredi.
 ANTOINE: La demande exacte ?
-CAMILLE: « À partir des notes jointes, crée une présentation de huit diapositives sur le bilan deux mille vingt-six de l'association : activités, nombre de participants, budget, projets deux mille vingt-sept. Style sobre, une idée par diapositive. Quand j'aurai validé le contenu, enregistre-la dans le dossier Comité, sous-dossier Assemblée deux mille vingt-sept, avec le nom Bilan deux mille vingt-six, brouillon. »
-ANTOINE: « Quand j'aurai validé le contenu. »
-CAMILLE: Exactement. On sépare la création de la livraison. Vous relisez d'abord dans la conversation, vous corrigez, et seulement ensuite vous dites : « c'est bon, envoie ».
-ANTOINE: La vérification ?
-CAMILLE: Ouvrez le fichier depuis le dossier de destination, pas depuis la conversation, pour vous assurer que c'est bien la version finale qui est arrivée. Et relisez les chiffres du budget : Claude met en page ce que vous lui donnez, mais il peut mal recopier un nombre.
+CAMILLE: D'abord, dans le fil ouvert, le résumé : « Résume ce fil : les options proposées, les coûts avancés par chacun, et la décision qu'on attend de moi. » Puis la réponse : « Rédige une réponse courte et cordiale qui soutient l'option la moins chère, demande une deuxième soumission avant de voter, et propose une date limite au quinze janvier. »
+ANTOINE: Le résultat et la vérification ?
+CAMILLE: Un résumé, puis un brouillon. Vérifiez les montants : un résumé peut confondre la soumission initiale et la soumission révisée. Retrouvez les deux chiffres dans les courriels d'origine avant de répondre.
 ANTOINE: Le piège ?
-CAMILLE: Le dossier partagé. Si le dossier Comité est partagé avec dix personnes, le fichier sera visible par ces dix personnes dès son arrivée. D'où le mot brouillon dans le nom. Et autre point : la page d'aide précise que supprimer la conversation dans Claude ne supprime pas le fichier dans l'application connectée. Une fois envoyé, il vit sa vie là-bas.
-ANTOINE: L'après ?
-CAMILLE: Une présentation créée et rangée au bon endroit, dans la même conversation, sans passer par le dossier Téléchargements.
-
-## Claude : le pas à pas pour essayer ce soir
-
-ANTOINE: Le pas à pas, Camille ?
-CAMILLE: Un : ouvrez le répertoire des connecteurs de Claude et connectez le service où vous rangez vos documents. Deux : démarrez une nouvelle conversation. La page d'aide précise que certaines anciennes conversations ne peuvent pas envoyer ni récupérer de fichiers, donc repartez à neuf. Trois : faites un premier test sans risque. Demandez à Claude de créer un petit fichier texte avec votre liste d'épicerie, et de l'envoyer dans un dossier Test.
-ANTOINE: Et là, il doit demander la permission.
-CAMILLE: Oui, la première fois pour chaque application. Quatre : vérifiez que le fichier est arrivé. Cinq : faites le chemin inverse. Demandez à Claude de récupérer ce même fichier, et de vous le résumer. Si ça ne fonctionne pas, c'est soit que la bêta n'est pas encore arrivée sur votre compte, soit que ce connecteur ne gère pas encore les fichiers.
-ANTOINE: Des endroits où ça ne marche pas ?
-CAMILLE: Oui : pas dans les conversations en mode incognito, et pas dans les tâches planifiées. Donc pas question, pour l'instant, d'une tâche planifiée qui déposerait un rapport chaque lundi matin dans votre stockage.
-ANTOINE: Et la confidentialité ?
-CAMILLE: Les fichiers passent par les serveurs d'Anthropic. La page d'aide dit qu'Anthropic garde une copie temporaire chiffrée des fichiers envoyés, que certaines images et vidéos peuvent être conservées pour une vérification de sécurité, en général supprimées sous deux semaines, et que les fichiers restent liés à la conversation et suivent les règles de conservation des offres grand public.
-ANTOINE: Et la sécurité ?
-CAMILLE: Un avertissement très clair d'Anthropic : un fichier venant d'une application peut contenir du texte écrit pour tromper Claude. Ne connectez que des applications de confiance.
-ANTOINE: Le verdict ?
-CAMILLE: À tester. C'est une bêta, le déploiement est progressif, et on ne connaît pas la liste des applications compatibles. Mais l'idée est excellente, la permission demandée à chaque nouvelle application est rassurante, et ça ferme enfin la boucle entre ce que Claude produit et l'endroit où vous rangez vos affaires.
-
-## Copilot Premium : Cowork pour les comptes personnels
-
-ANTOINE: Passons à Copilot. Camille, hier, on avait repéré une ligne mystérieuse sur la page des limites d'utilisation de Microsoft.
-CAMILLE: Oui. Sur la page qui compare les abonnements Personnel, Famille, Premium et Pro, il y a une ligne Cowork, en préversion. Non disponible pour Personnel et Famille. Utilisation limitée pour Premium. Utilisation la plus élevée pour Pro. Avec une note : actuellement disponible uniquement aux États-Unis et au Canada, et la disponibilité varie selon la plateforme et l'appareil.
-ANTOINE: Bonne nouvelle pour nous, donc.
-CAMILLE: Et cette fois, on a trouvé la page d'aide officielle : « Bien démarrer avec Microsoft Copilot Cowork pour les comptes personnels ».
-ANTOINE: Qu'est-ce que c'est ?
-CAMILLE: Cowork, c'est le mode de Copilot pour le travail qu'on délègue. Microsoft le décrit ainsi : vous définissez la tâche, et elle est exécutée de bout en bout pour vous rendre un résultat terminé. Selon la page d'aide, Cowork peut créer et modifier des documents Word, des classeurs Excel, des présentations PowerPoint et des P D F. Rédiger des courriels, y répondre, les envoyer, et gérer votre agenda. Gérer vos fichiers dans OneDrive. Faire des recherches sur plusieurs sources et compiler les résultats. Préparer des synthèses quotidiennes. Et exécuter des demandes selon un horaire, pour que les tâches récurrentes se fassent toutes seules.
-ANTOINE: Il navigue aussi sur le web ?
-CAMILLE: Oui. Pour les tâches dans le navigateur, Cowork interagit avec les sites comme un humain : il clique, fait défiler, tape. Vous pouvez regarder la tâche se dérouler, l'arrêter à tout moment, ou reprendre la main. Pour l'instant, c'est le navigateur local, Microsoft Edge, qui sert. Un navigateur distant est annoncé comme « bientôt disponible ».
-ANTOINE: Où est-ce qu'on le trouve ?
-CAMILLE: Dans le navigateur, à l'adresse de Microsoft 365 indiquée sur la page d'aide, et dans l'application de bureau Microsoft Copilot. La page parle aussi d'une application mobile Cowork. Dans l'application Copilot, il y a une icône Cowork à côté de Chat, en haut à gauche. Mais attention, Microsoft prévient que l'accueil, là où Chat et Cowork se rejoignent, est encore en déploiement. Ce que vous voyez peut différer.
-ANTOINE: Depuis quand ?
-CAMILLE: Et là, honnêtement, on n'a pas de date de lancement précise. Les pages d'aide sur Cowork pour les comptes personnels ont été publiées et mises à jour entre septembre et novembre deux mille vingt-six, donc dans notre fenêtre de six mois. Mais aucune annonce officielle ne donne le jour exact de l'ouverture de la préversion aux particuliers.
-ANTOINE: Et l'abonnement ?
-CAMILLE: La page sur les changements de l'application Copilot est claire : Cowork est une fonctionnalité Premium ou Pro, en préversion. Les abonnés Personnel ou Famille n'y ont pas accès. Au Canada, Microsoft 365 Premium coûte vingt-sept dollars canadiens par mois, ou deux cent soixante-dix dollars canadiens par an, selon la page canadienne officielle.
-ANTOINE: Et combien de tâches, avec utilisation limitée ?
-CAMILLE: Aucun chiffre. Microsoft dit seulement que les limites peuvent varier selon la fonction, le point d'entrée et l'état du système.
-ANTOINE: Et un détail pour ceux qui utilisaient Copilot Tasks.
-CAMILLE: Oui. Copilot Tasks migre vers Cowork pour les comptes personnels, dans les prochaines semaines selon Microsoft. Les tâches planifiées déplacées seront désactivées par défaut, donc il faudra les réactiver. Et Microsoft demande de se connecter à la nouvelle application Copilot avant le trente et un décembre deux mille vingt-six pour conserver vos conversations admissibles.
-
-## Copilot, cas pratique numéro un : la synthèse du matin
-
-ANTOINE: Premier cas. La situation : vous jonglez entre le travail, les enfants, les activités. Votre boîte Outlook personnelle déborde : infolettres, rappels de l'école, confirmations de rendez-vous.
-CAMILLE: Et l'agenda familial qui n'est jamais à jour.
-ANTOINE: L'avant ?
-CAMILLE: L'avant : chaque matin, dix minutes à faire défiler les courriels pour repérer ce qui compte vraiment, et la découverte, à seize heures, que la sortie scolaire c'est aujourd'hui.
-ANTOINE: La demande exacte ?
-CAMILLE: Dans Cowork : « Chaque jour de semaine à six heures trente, prépare-moi une synthèse de mes courriels personnels reçus depuis la veille et de mon agenda de la journée. Mets en premier ce qui demande une action de ma part avant la fin de la semaine, avec la date limite. Ensuite les rendez-vous du jour. Ignore les infolettres et les promotions. Ne réponds à aucun courriel et ne modifie pas mon agenda. »
-ANTOINE: Encore une fois, on borne ce qu'il ne doit pas faire.
-CAMILLE: Toujours. Le résultat attendu, c'est une synthèse prête au réveil, grâce à la planification, puisque Cowork peut exécuter des demandes selon un horaire.
-ANTOINE: La vérification ?
-CAMILLE: Les premiers jours, comparez la synthèse avec votre boîte. Est-ce qu'un courriel important a été rangé dans les promotions ? Est-ce qu'une date limite a été mal lue ? Faites ça une semaine avant de faire confiance.
-ANTOINE: Le piège ?
-CAMILLE: Les instructions cachées. La page d'aide de Microsoft le dit elle-même : Copilot peut se tromper, mal interpréter des consignes, ou être trompé par des instructions malveillantes cachées. Un courriel d'hameçonnage peut contenir du texte destiné à l'intelligence artificielle. D'où l'intérêt de la consigne « ne réponds à aucun courriel ». Et autre piège : si vous aviez une tâche similaire dans Copilot Tasks, elle arrivera désactivée.
-ANTOINE: L'après ?
-CAMILLE: Deux minutes de lecture au lieu de dix minutes de défilement.
-
-## Copilot, cas pratique numéro deux : organiser le souper des fêtes
-
-ANTOINE: Deuxième cas, de saison. Vous recevez la famille pour un souper des fêtes. Il faut trouver une date, inviter tout le monde, et répartir qui apporte quoi.
-ANTOINE: L'avant ?
-CAMILLE: L'avant : un courriel groupé, quinze réponses dans tous les sens, deux personnes qui n'ont pas vu le message, et un tableau griffonné sur un coin de papier.
-ANTOINE: La demande exacte ?
-CAMILLE: « Regarde mes disponibilités dans mon agenda entre le vingt décembre et le quatre janvier, le soir et les fins de semaine. Propose-moi trois dates. Ensuite, rédige un courriel d'invitation chaleureux pour ma famille, avec ces trois dates au choix, et une question sur les allergies. Crée aussi un classeur Excel dans OneDrive avec les colonnes : invité, date préférée, allergies, plat apporté. Ne m'envoie rien avant que j'aie relu le courriel. »
-ANTOINE: Et c'est là que l'approbation intervient.
-CAMILLE: Oui. Selon la page d'aide, vous révisez et approuvez les actions sensibles avant qu'elles se produisent. Copilot vous demande votre accord, ou vous rend la main. Et parmi les points à surveiller de près, Microsoft cite justement les communications avec d'autres personnes. Une petite nuance, par contre : la page ne dit pas précisément quelles actions sont considérées comme sensibles. D'où notre consigne explicite.
-ANTOINE: La vérification ?
-CAMILLE: Relisez le courriel, et surtout la liste des destinataires. Vérifiez que les trois dates proposées sont vraiment libres dans votre agenda. Et ouvrez le classeur dans OneDrive pour voir s'il est bien là.
-ANTOINE: Le piège ?
-CAMILLE: Les destinataires. Si vous avez deux contacts qui s'appellent Michel, Copilot peut choisir le mauvais. Et Microsoft le rappelle noir sur blanc : vous êtes responsable des actions que Copilot effectue en votre nom. La page sur les données de Cowork ajoute : traitez les courriels générés comme des brouillons, et relisez toujours avant d'approuver un envoi ou un partage.
-ANTOINE: L'après ?
-CAMILLE: Une invitation envoyée et un tableau de suivi créé en dix minutes, au lieu d'une soirée de messages.
-
-## Copilot : le pas à pas pour essayer ce soir
-
-ANTOINE: Le pas à pas, Camille ?
-CAMILLE: Un : vérifiez que vous êtes bien abonné à Microsoft 365 Premium ou Pro, sur le compte Microsoft personnel que vous utilisez. Les fonctions d'intelligence artificielle sont réservées au titulaire de l'abonnement et ne se partagent pas. Deux : ouvrez l'application de bureau Microsoft Copilot, ou la version web, et connectez-vous avec ce compte. Trois : cherchez l'icône Cowork à côté de Chat. Si vous ne la voyez pas, c'est probablement que le déploiement n'est pas encore arrivé chez vous.
-ANTOINE: Et le premier test ?
-CAMILLE: Quatre : commencez par une tâche sans conséquence, comme : « Crée un document Word dans OneDrive avec une liste de cadeaux de Noël en trois colonnes : personne, idée, budget. » Cinq : regardez le fichier apparaître dans OneDrive. Six : seulement ensuite, essayez une tâche liée au courriel ou à l'agenda, en précisant ce qu'il ne doit pas faire.
-ANTOINE: Côté confidentialité ?
-CAMILLE: Plusieurs éléments, tous tirés de la page officielle sur ce que Cowork utilise et conserve. Cowork ne peut pas accéder aux fichiers stockés sur votre appareil : il travaille avec OneDrive et les autres services infonuagiques connectés. Il ne peut pas supprimer de fichiers ni de dossiers dans OneDrive. Il accède aux informations de vos services connectés seulement au besoin, et ne les stocke pas de façon indépendante. Vos demandes et ses réponses sont conservées pour que vous puissiez revoir vos tâches. Les captures d'écran prises pendant les tâches dans le navigateur sont conservées pour une durée limitée et ne servent pas à l'entraînement.
-ANTOINE: Et l'entraînement des modèles, de façon générale ?
-CAMILLE: La page sur Cowork ne le dit pas explicitement. Elle indique que Microsoft utilise les données d'interaction avec Cowork pour des fins limitées, comme le dépannage, la prévention des abus et l'amélioration des performances, et que certaines interactions font l'objet d'une révision automatisée et humaine. Et Microsoft recommande de ne pas donner à Cowork accès à des données personnelles confidentielles ou sensibles.
-ANTOINE: Le verdict ?
-CAMILLE: À tester, pour les abonnés Premium. C'est le complément naturel de Researcher, qu'on a vu hier : Researcher cherche, Cowork agit. Mais c'est une préversion, avec une utilisation limitée et non chiffrée, une date de lancement non publiée, et une liste d'actions sensibles qui reste floue. Commencez par OneDrive et les documents, puis l'agenda, et gardez l'envoi de courriels pour plus tard, une fois la confiance établie.
+CAMILLE: Envoyer le brouillon tel quel. Le ton proposé peut être plus tranché que vous ne le voudriez avec vos voisins. Relisez, adoucissez, et c'est vous qui envoyez.
+ANTOINE: L'avant-après ?
+CAMILLE: Trente courriels à lire, contre un résumé, deux chiffres vérifiés et une réponse en dix minutes. Verdict : à tester, pour les titulaires d'un abonnement Personnel, Famille ou Premium.
 
 ## Conclusion
 
-ANTOINE: Récapitulons. Côté Claude Pro : l'envoi et la récupération de fichiers dans vos applications connectées, en bêta depuis le vingt-quatre novembre. Claude demande la permission avant le premier envoi vers chaque application. Verdict : à tester.
-CAMILLE: Côté Microsoft 365 Premium : Copilot Cowork pour les comptes personnels, en préversion, disponible aux États-Unis et au Canada. Documents, OneDrive, courriels, agenda, tâches planifiées. Verdict : à tester pour les abonnés Premium, en commençant par des tâches sans conséquence.
-ANTOINE: Et le point commun aux deux, c'est une seule consigne : dites toujours à l'outil ce qu'il ne doit pas faire. Ne rien supprimer, ne rien envoyer avant relecture, ne rien modifier sans accord.
-CAMILLE: Et donnez des noms de fichiers nouveaux plutôt que d'écraser les anciens. Vous remercierez votre vous du futur.
-ANTOINE: Merci de nous avoir écoutés. À demain, pour une nouvelle fonctionnalité de Claude, une nouvelle fonctionnalité de Copilot, et de nouveaux cas pratiques.
-CAMILLE: Bonne journée, et bons essais !
+ANTOINE: On récapitule les verdicts.
+CAMILLE: Claude pour Outlook, sorti de la bêta : à tester si votre boîte est sur Microsoft 365, à surveiller pour les comptes personnels. L'envoi de fichiers vers les applications connectées dans Claude Pro : à tester, en bêta. ChatGPT avec iCloud Mail et l'agenda iCloud : à tester pour les utilisateurs d'iCloud, avec un mot de passe pour application dédié. Analyst sur un relevé bancaire, en astuce Premium : à tester. Et Copilot dans Outlook pour un long fil : à tester.
+ANTOINE: Le fil rouge du jour : l'outil prépare, vous envoyez. Aucun de ces outils ne devrait envoyer un courriel ou écraser un fichier sans que vous l'ayez vu.
+CAMILLE: Votre devoir : prenez le fil de courriels le plus long de votre boîte, et faites-le résumer par l'outil que vous avez sous la main. Puis vérifiez deux affirmations dans les courriels d'origine.
+ANTOINE: Les sources officielles sont dans la description de l'épisode. Demain, épisode trois : on se fabrique ses propres outils, on met de l'ordre dans ses documents, et Claude s'installe au poignet.
+CAMILLE: Merci de votre écoute, et à demain sur Productiv'IA.
