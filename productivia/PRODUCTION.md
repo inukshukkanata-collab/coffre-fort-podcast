@@ -40,6 +40,7 @@ Application pratique :
 - **Aucune hallucination** : ce qui n'a pas été lu sur une source officielle n'est pas dit. Sécurité non publique : « Information de sécurité non trouvée dans les sources publiques consultées. »
 - Pages officielles bloquées depuis le conteneur (ex. help.openai.com, refusé par le proxy) : les lire avec le navigateur intégré si disponible, sinon ne rien affirmer.
 - Durée : environ 20 minutes (19 à 21 min).
+- Flux public pour Apple Podcasts (décision de l'auditeur du 4 décembre 2026) : pas de balise itunes:block dans le flux de Productiv'IA, sinon Apple refuse l'abonnement par URL.
 
 ## 1. Numéro et continuité
 - N = (plus grand `num` dans `episodes.json`) + 1 (1 si la liste est vide). Si un épisode porte déjà la date du jour en heure de l'Est (`TZ=America/Toronto date +%F`, comparée aux dix premiers caractères du champ `date` de `episodes.json`), ne rien faire. Le champ `date` s'écrit toujours avec la date et le décalage de l'heure de l'Est (-05:00 ou -04:00).
