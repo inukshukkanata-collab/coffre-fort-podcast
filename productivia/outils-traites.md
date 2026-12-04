@@ -12,6 +12,10 @@
 | 3 | Claude pour Apple Watch (Anthropic) | Toutes offres dont Pro | Conversations vocales depuis la montre, approbations par cartes | 2026-12-01 | À TESTER (propriétaires de montre) | Langues prises en charge ; création de rappels |
 | 3 | Tâches dans Gemini, gratuites (Google) | Gratuit (Canada inclus) | Tâches en arrière-plan et routines planifiées sans abonnement | 2026-11-17 | À TESTER (utilisateurs de Gmail) | Français ; fonctions réservées aux États-Unis |
 
+## Astuces déjà présentées (compléments quand il manque de nouveautés)
+| Épisode | Outil | Astuce / cas concret |
+|---|---|---|
+
 ## Pistes pour les prochains épisodes (non traitées)
 - Claude : modifier un brouillon sur place (12 juin 2026) ; mémoire en entrées catégorisées (10 juil. 2026).
 - Copilot Premium : Analyst (pages d'aide lues = comptes professionnels seulement ; chercher un mode d'emploi grand public) ; Code en préversion pour Premium (statut à vérifier) ; Copilot dans Word, Excel, PowerPoint, Outlook (vérifier les nouveautés de moins de 6 mois).

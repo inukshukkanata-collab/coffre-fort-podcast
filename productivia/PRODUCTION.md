@@ -17,6 +17,7 @@ Priorité à Claude Pro et à Copilot dans Microsoft 365 Premium grand public, e
 Inclure aussi des nouvelles fonctionnalités de Gemini, ChatGPT, Perplexity, Kimi, DeepSeek à condition que ces nouveautés n'aient pas leur équivalent (ou qu'elles soient supérieures ) dans Claude Pro et Copilot 365 Premium.
 Le cœur de l'émission, ce sont les cas pratiques avec la situation, la demande exacte, le résultat, la vérification, le piège et l'avant/après, plus un « pas à pas pour essayer ce soir ».
 Toute la productivité personnelle est couverte : courriel, agenda, documents, réunions, recherche, paperasse, finances personnelles, gestion de projets, tableaux de bord, gestion de tâches, prise de notes, gestion du temps, etc.
+Si il manque de nouveautés ou fonctionnalités à mentionner pour en avoir 5 alors compléter en priorité avec des astuces / cas concrets d'utilisation de Claude Pro et Copilot MSFT 365 Premium puis secondairement de Gemini, ChatGPT, Perplexity, DeepSeek et Kimi. (Ajout de l'auditeur du 4 décembre 2026.)
 
 ### Rigueur
 
@@ -31,7 +32,8 @@ Chaque élément a une fiche écrite de 25 critères (prix, confidentialité, s�
 - **Priorité** : chercher d'abord dans Claude Pro et Copilot Premium ; un élément n'y figurant pas n'est retenu que s'il n'a pas d'équivalent ou s'il est supérieur (justification dans la fiche, et dite simplement à l'antenne).
 - **Prix inconnu** : « prix non vérifié au moment de l'enregistrement ». **Sécurité non publique** : « information de sécurité non trouvée dans les sources publiques consultées ».
 - Pour un cas financier, rappeler qu'il ne s'agit pas d'un conseil financier personnalisé.
-- On en présente moins plutôt que de remplir. Durée : 19 à 21 min.
+- **Toujours 5 éléments** (ajout du 4 décembre 2026) : d'abord les nouveautés vérifiées de moins de 6 mois (on n'invente jamais de nouveauté pour remplir) ; s'il en manque, compléter **en priorité** avec des astuces ou cas concrets d'utilisation de Claude Pro et de Copilot dans Microsoft 365 Premium, **puis secondairement** de Gemini, ChatGPT, Perplexity, DeepSeek et Kimi. Une astuce est annoncée comme telle à l'antenne (pas présentée comme une nouveauté), porte sur une fonction vérifiée sur une source officielle comme incluse dans l'offre, et ne répète ni un outil, ni un cas, ni une astuce déjà présentés (`outils-traites.md`, section « Astuces »). Chaque astuce a au moins un cas concret complet ; sa fiche écrite peut être abrégée, mais garde prix/offre, disponibilité au Canada, confidentialité, limites et verdict.
+- Durée : 19 à 21 min ; avec 5 éléments, écourter chaque élément plutôt que dépasser.
 
 ## 1. Numéro et continuité
 - N = (plus grand `num` dans `episodes.json`) + 1 (1 si la liste est vide). Si un épisode porte déjà la date du jour en heure de l'Est (`TZ=America/Toronto date +%F`, comparée aux dix premiers caractères du champ `date` de `episodes.json`), ne rien faire. Le champ `date` s'écrit toujours avec la date et le décalage de l'heure de l'Est (-05:00 ou -04:00).
