@@ -29,10 +29,11 @@
   },
   {
     "num": 5,
-    "titre": "Épisode 5 : Catégoriser et dédoublonner, sans nuage",
-    "description": "Transformer une liste de transactions en information, entièrement sur le Mac : catégories à deux niveaux, nettoyage des libellés, règles créées à partir de vos corrections, apprentissage sur l'appareil avec seuil de confiance et assistant local qui ne fait que suggérer. Et la chasse au double comptage : transferts, paiements de carte, placements et remboursements.",
+    "titre": "Épisode 5 (nouvelle version) : Catégoriser et dédoublonner, sans nuage",
+    "description": "Transformer une liste de transactions en information, entièrement sur le Mac : catégories à deux niveaux, nettoyage des libellés, règles nées de vos corrections, apprentissage sur l'appareil avec seuil de confiance, modèle de langage local qui ne fait que suggérer, boîte de tri et détection des abonnements. Et la chasse au double comptage et aux doublons subtils : transferts, paiements de carte, placements, remboursements et transactions en attente.",
     "date": "2026-11-30T23:55:00-05:00",
-    "fichier": "coffre-fort-005.mp3"
+    "fichier": "coffre-fort-005b.mp3",
+    "guid": "coffre-fort-005b"
   },
   {
     "num": 6,
