@@ -38,7 +38,7 @@ feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 <atom:link href="{base}/feed.xml" rel="self" type="application/rss+xml"/>
 <description>{html.escape(desc)}</description><itunes:summary>{html.escape(desc)}</itunes:summary>
 <itunes:subtitle>Nouveautés IA pour la productivité : cas pratiques, sources vérifiées</itunes:subtitle>
-<itunes:author>Productiv'IA</itunes:author><itunes:image href="{base}/cover.jpg"/><itunes:block>Yes</itunes:block>
+<itunes:author>Productiv'IA</itunes:author><itunes:image href="{base}/cover.jpg"/>
 <image><url>{base}/cover.jpg</url><title>Productiv'IA</title><link>{base}/</link></image>
 <itunes:category text="Technology"/><itunes:category text="Business"/>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
