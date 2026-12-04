@@ -154,5 +154,50 @@
     "url": "https://support.google.com/gemini/answer/17094710?hl=en"
    }
   ]
+ },
+ {
+  "num": 4,
+  "titre": "Épisode 4 : vos pièces jointes, votre boîte Outlook et vos visuels, avec Claude et Copilot",
+  "description": "Trois nouveautés de Claude Pro et deux astuces Copilot. Claude lit désormais les pièces jointes de Gmail (12 novembre 2026, À tester) ; Claude pour Outlook sort de la bêta (17 novembre 2026, À tester pour une boîte Microsoft 365, À surveiller pour les comptes personnels Outlook.com) ; Claude Design s'installe dans Claude sur toutes les offres (1er décembre 2026, À tester). Côté Microsoft 365 Premium : l'agent Analyst pour analyser un relevé bancaire CSV téléchargé à la main, et Copilot dans Outlook pour rattraper un long fil (astuces, À tester).",
+  "date": "2026-12-04T05:51:00-05:00",
+  "fichier": "productivia-004.mp3",
+  "sources": [
+   {
+    "titre": "Anthropic, Work with your Gmail attachments in Claude",
+    "url": "https://claude.com/changelog/claude-reads-gmail-attachments"
+   },
+   {
+    "titre": "Anthropic, Claude for Outlook is now generally available",
+    "url": "https://claude.com/changelog/claude-for-outlook-generally-available"
+   },
+   {
+    "titre": "Anthropic, Use Claude for Outlook",
+    "url": "https://claude.com/docs/office-agents/outlook"
+   },
+   {
+    "titre": "Anthropic, Claude Design has moved into Claude",
+    "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+   },
+   {
+    "titre": "Anthropic, Get started with Claude Design",
+    "url": "https://support.claude.com/en/articles/14604416-get-started-with-claude-design"
+   },
+   {
+    "titre": "Microsoft, AI usage across Microsoft 365 subscriptions for individuals",
+    "url": "https://support.microsoft.com/en-us/office/ai-credits-and-limits-for-microsoft-365-personal-family-and-premium-68530f1a-4459-4d02-9818-8233c1f673b8"
+   },
+   {
+    "titre": "Microsoft, Use Analyst for deep data analysis",
+    "url": "https://support.microsoft.com/en-US/Microsoft-365-Copilot/use-analyst-for-deep-data-analysis"
+   },
+   {
+    "titre": "Microsoft, FAQ Copilot dans les abonnements Microsoft 365",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/frequently-asked-questions-about-copilot-in-microsoft-365-subscriptions"
+   },
+   {
+    "titre": "Microsoft Canada, comparer les offres",
+    "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+   }
+  ]
  }
 ]
