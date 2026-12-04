@@ -45,6 +45,9 @@ feed = f'''<?xml version="1.0" encoding="UTF-8"?>
 {chr(10).join(items)}
 </channel></rss>'''
 open(os.path.join(site, 'feed.xml'), 'w', encoding='utf-8').write(feed)
+# Flux privé (itunes:block) à une adresse jamais soumise à Podcasts Connect : s'abonner par URL dans Apple Podcasts
+prive = feed.replace(f'{base}/feed.xml', f'{base}/prive.xml').replace('<itunes:author>', '<itunes:block>Yes</itunes:block><itunes:author>', 1)
+open(os.path.join(site, 'prive.xml'), 'w', encoding='utf-8').write(prive)
 print('feed.xml :', len(eps), 'épisode(s)')
 
 # Pages web de partage (index.html et e/NNN.html)
