@@ -90,5 +90,12 @@
     "description": "Le ratio des frais de gestion prélevé chaque jour sans facture, puis le courtage, l'écart caché sur la conversion de devises, les frais de compte et de conseil, et ce que deux pour cent coûtent vraiment sur vingt ans. On construit un détecteur de frais qui trouve tous ses chiffres sans aucune connexion, avec un moteur de règles qui rend visible sans juger.",
     "date": "2026-12-04T05:23:00-05:00",
     "fichier": "coffre-fort-013.mp3"
+  },
+  {
+    "num": 14,
+    "titre": "Épisode 14 : Les diagnostics automatiques, passer son portefeuille aux rayons X",
+    "description": "Inspirés du X-ray de Ghostfolio, on construit des diagnostics qui repèrent les concentrations cachées une fois les F N B ouverts, les grappes de risque par devise, institution et classe d'actifs, le fonds d'urgence et la fraîcheur des données. Des règles lisibles, réglables, sans rouge ni conseil, que l'IA locale explique sans jamais inventer un chiffre.",
+    "date": "2026-12-05T05:24:00-05:00",
+    "fichier": "coffre-fort-014.mp3"
   }
 ]
