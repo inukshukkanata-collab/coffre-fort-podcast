@@ -14,6 +14,10 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 3 | Installer un artefact comme application (Anthropic) | Toutes offres dont Pro | Artefact installé sur Mac ou Windows, permissions une à une (bêta) | 2026-11-24 | À TESTER | Fin de la bêta ; conservation des données des applications |
 | 3 | Claude Design intégré à Claude (Anthropic) | Toutes offres dont Pro | Design devient un type d'artefact ; export PDF, PPTX, Google Slides ; site séparé fermé le 14 déc. | 2026-12-01 | À TESTER | Historique des versions |
 | 3 | Claude pour Apple Watch (Anthropic) | Toutes offres dont Pro | Conversations vocales depuis la montre, approbations par cartes | 2026-12-01 | À TESTER (propriétaires de montre) | Langues prises en charge ; création de rappels |
+| 4 | Connecteur Microsoft 365 pour comptes personnels (Anthropic) | Free, Pro, Max, Ultra | Outlook.com/Hotmail/Live/MSN : courriel, calendrier, OneDrive, outils d'écriture avec approbation | 2026-11-02 | À TESTER | Compatibilité du complément Claude pour Outlook avec Outlook.com (toujours ouverte) ; pièces jointes en écriture |
+| 4 | Claude Sheets (Anthropic) | Pro et offres payantes (bêta) | Tableur intégré : onglets, formules, formule écrite en mots, import/export xlsx et CSV | 2026-11-10 | À TESTER | Export PDF ; données en direct ; fin de la bêta |
+| 4 | Claude Whiteboards (Anthropic) | Pro et offres payantes (bêta) | Tableau blanc partagé, dictée, organisation en étapes, conversion en document ou présentation | 2026-11-10 | À SURVEILLER | Contexte des applications connectées ; import de tableaux ; fin de la bêta |
+| 4 | Claude pour Google Docs, Sheets et Slides (Anthropic) | Pro et offres payantes (bêta) | Module complémentaire : panneau latéral, lecture du fichier ouvert, modifications sur place | 2026-10-06 | À TESTER (utilisateurs de Google) | Fin de la bêta ; fichiers Office sans conversion |
 
 ## Astuces déjà présentées (compléments quand il manque de nouveautés)
 | Épisode | Outil | Astuce / cas concret |
@@ -23,10 +27,12 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 2 | Copilot dans Outlook (Personnel, Famille, Premium) | Résumer le fil de la copropriété et rédiger la réponse |
 | 3 | Projets (Claude Pro) | Projet dédié à une réclamation d'assurance habitation, fiche avant chaque appel |
 | 3 | Copilot dans Excel, PowerPoint et OneNote (Personnel, Famille, Premium) | Budget, présentation et itinéraire d'un voyage en famille |
+| 4 | Copilot dans Word (Personnel, Famille, Premium) | Lettre formelle pour contester des frais sur une facture |
 
 ## Pistes pour les prochains épisodes (non traitées, à revérifier)
 - ChatGPT : Live Dictation (18 nov. 2026, toutes offres, mondial) — vérifier s'il fait mieux que la dictée de Claude ; verrouillage de conversations (oct. 2026).
-- Claude : modifier un brouillon sur place (12 juin 2026) ; mémoire en entrées catégorisées (10 juil. 2026) ; connexion automatique aux applications (disponibilité générale 1er déc. 2026, offres à vérifier) ; Claude Science dans Claude (2 déc. 2026, bêta) ; récapitulatif mensuel et cartes sur mobile (mineurs).
+- Claude : modifier un brouillon sur place (12 juin 2026) ; mémoire entre discussion et Cowork, rubriques modifiables (25 août 2026) ; Claude in Chrome en disponibilité générale (26 août 2026, offres payantes) ; connecteurs interactifs ouverts en plein écran (10 nov. 2026, toutes offres) ; partage de fils de projet par lien (13 nov. 2026, Pro et Max) ; Claude Science dans Claude (2 déc. 2026, bêta). La connexion automatique (1er déc. 2026) exige un administrateur : offres organisation.
+- Copilot : Copilot Code en préversion pour Windows Insiders (4 déc. 2026), offres à vérifier.
 - Claude Duet : États-Unis seulement (à revérifier pour le Canada). Personal Finance : banques américaines seulement.
 - Copilot Premium : Code en préversion pour Premium (statut à vérifier) ; nouveautés grand public de Word, Excel, PowerPoint, Outlook de moins de 6 mois ; aperçus audio OneDrive si le français arrive.
 - Perplexity : Computer inclus chaque semaine dans Pro (25 nov. 2026) — équivalent Cowork ; pays non indiqués.
