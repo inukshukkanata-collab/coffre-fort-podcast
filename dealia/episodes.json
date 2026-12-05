@@ -84,5 +84,50 @@
     "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
    }
   ]
+ },
+ {
+  "num": 3,
+  "titre": "Épisode 3 : le chiffrier de Claude pour un premier LBO, une veille de cibles automatique, et Copilot Code au Canada",
+  "description": "Le fil conducteur : le chiffre et l'automatisation. Claude Sheets (bêta dans Pro depuis le 10 novembre 2026) pour un premier modèle de LBO d'une investisseuse et le pont de normalisation du BAIIA d'un banquier, verdict À tester. Les tâches planifiées de Claude, qui tournent à distance, pour une veille de cibles et une revue sectorielle d'administratrice, verdict À tester. Copilot Code, en préversion depuis le 4 décembre pour les abonnés Microsoft 365 Premium inscrits au programme Windows Insider au Canada, pour le tableau de bord du plan des 100 jours d'un PDG, verdict À surveiller.",
+  "date": "2026-12-05T05:51:00-05:00",
+  "fichier": "dealia-003.mp3",
+  "sources": [
+   {
+    "titre": "Anthropic, Introducing Claude Whiteboards, Claude Sheets, and Claude Data (10 nov. 2026)",
+    "url": "https://claude.com/es/resources/articles/sheets-whiteboards-data"
+   },
+   {
+    "titre": "Anthropic, Get started with Claude Sheets",
+    "url": "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets"
+   },
+   {
+    "titre": "Anthropic, Claude Cowork is now available on web and mobile (7 juil. 2026)",
+    "url": "https://claude.com/changelog/cowork-on-web-and-mobile"
+   },
+   {
+    "titre": "Anthropic, Schedule recurring tasks in Claude Cowork",
+    "url": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork"
+   },
+   {
+    "titre": "Anthropic, tarifs",
+    "url": "https://claude.com/pricing"
+   },
+   {
+    "titre": "Microsoft, Copilot Code (Preview) now available to Windows Insiders (4 déc. 2026)",
+    "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+   },
+   {
+    "titre": "Microsoft, Get started with Copilot Code for personal accounts (Preview)",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-copilot-code"
+   },
+   {
+    "titre": "Microsoft, Copilot Code security considerations (Preview)",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-code-security-considerations"
+   },
+   {
+    "titre": "Microsoft Canada, comparer les offres Microsoft 365",
+    "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+   }
+  ]
  }
 ]
