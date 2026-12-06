@@ -97,5 +97,12 @@
     "description": "Inspirés du X-ray de Ghostfolio, on construit des diagnostics qui repèrent les concentrations cachées une fois les F N B ouverts, les grappes de risque par devise, institution et classe d'actifs, le fonds d'urgence et la fraîcheur des données. Des règles lisibles, réglables, sans rouge ni conseil, que l'IA locale explique sans jamais inventer un chiffre.",
     "date": "2026-12-05T05:24:00-05:00",
     "fichier": "coffre-fort-014.mp3"
+  },
+  {
+    "num": 15,
+    "titre": "Épisode 15 : Les cours de marché sans fuite de données",
+    "description": "Demander chaque jour le cours de ses cinq titres, c'est déjà livrer l'empreinte de son portefeuille. On construit des prix toujours datés et sourcés, tirés des relevés et des fichiers O F X, et un module optionnel isolé qui ne télécharge que des fichiers communs à tous, comme les taux de la Banque du Canada.",
+    "date": "2026-12-06T05:24:00-05:00",
+    "fichier": "coffre-fort-015.mp3"
   }
 ]

@@ -7,6 +7,13 @@
 Écouter et partager les épisodes : https://inukshukkanata-collab.github.io/coffre-fort-podcast/</description>
 <itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Épisode 15 : Les cours de marché sans fuite de données</title><description>Demander chaque jour le cours de ses cinq titres, c&#x27;est déjà livrer l&#x27;empreinte de son portefeuille. On construit des prix toujours datés et sourcés, tirés des relevés et des fichiers O F X, et un module optionnel isolé qui ne télécharge que des fichiers communs à tous, comme les taux de la Banque du Canada.
+
+Partager cet épisode : https://inukshukkanata-collab.github.io/coffre-fort-podcast/e/015.html</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-015.mp3" length="18418370" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-015</guid><pubDate>Sun, 06 Dec 2026 05:24:00 -0500</pubDate>
+<content:encoded><![CDATA[<p>Demander chaque jour le cours de ses cinq titres, c&#x27;est déjà livrer l&#x27;empreinte de son portefeuille. On construit des prix toujours datés et sourcés, tirés des relevés et des fichiers O F X, et un module optionnel isolé qui ne télécharge que des fichiers communs à tous, comme les taux de la Banque du Canada.</p><p><a href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/e/015.html">Partager cet épisode</a></p>]]></content:encoded>
+<itunes:duration>19:11</itunes:duration><itunes:episode>15</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 14 : Les diagnostics automatiques, passer son portefeuille aux rayons X</title><description>Inspirés du X-ray de Ghostfolio, on construit des diagnostics qui repèrent les concentrations cachées une fois les F N B ouverts, les grappes de risque par devise, institution et classe d&#x27;actifs, le fonds d&#x27;urgence et la fraîcheur des données. Des règles lisibles, réglables, sans rouge ni conseil, que l&#x27;IA locale explique sans jamais inventer un chiffre.
 
 Partager cet épisode : https://inukshukkanata-collab.github.io/coffre-fort-podcast/e/014.html</description>
