@@ -129,5 +129,38 @@
     "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
    }
   ]
+ },
+ {
+  "num": 4,
+  "titre": "Épisode 4 : le tableau blanc du plan des cent jours, un teaser anonyme avec Claude Design, et les baux passés en tableau",
+  "description": "Le fil conducteur : ce qu'on montre au conseil, à un acheteur, à un prêteur. Claude Whiteboards (bêta dans Pro depuis le 10 novembre 2026) pour le plan des cent jours d'un investisseur et la retraite d'un conseil sur la relève, verdict À tester. Claude Design, intégré à Claude depuis le 1er décembre et offert dans toutes les offres, pour le teaser anonyme d'un banquier et la présentation d'une PDG à son prêteur, verdict À tester. La galerie d'artefacts juridiques de Claude (28 octobre) pour une première passe sur des baux en vérification diligente, verdict À surveiller.",
+  "date": "2026-12-06T05:51:00-05:00",
+  "fichier": "dealia-004.mp3",
+  "sources": [
+   {
+    "titre": "Get started with Claude Whiteboards (centre d'aide Claude)",
+    "url": "https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards"
+   },
+   {
+    "titre": "Claude Design has moved into Claude (1er décembre 2026)",
+    "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+   },
+   {
+    "titre": "Claude Design (page officielle)",
+    "url": "https://claude.com/design"
+   },
+   {
+    "titre": "Introducing artifacts for legal work (28 octobre 2026)",
+    "url": "https://claude.com/blog/introducing-artifacts-for-legal-work"
+   },
+   {
+    "titre": "Claude, notes de version",
+    "url": "https://claude.com/changelog"
+   },
+   {
+    "titre": "What's New in Microsoft Copilot (novembre 2026)",
+    "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%e2%80%99s-new-in-microsoft-copilot--november-2026/4576395"
+   }
+  ]
  }
 ]
