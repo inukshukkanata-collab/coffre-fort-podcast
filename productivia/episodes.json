@@ -234,5 +234,50 @@
         "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
       }
     ]
+  },
+  {
+    "num": 5,
+    "titre": "Épisode 5 : Claude agit dans Chrome, une mémoire à votre main, et vos outils ouverts dans la conversation",
+    "description": "Quatre nouveautés de Claude : Claude dans Chrome qui agit seul dans le navigateur (retourner un achat en ligne), À tester ; la mémoire partagée entre la discussion et Cowork, avec des rubriques modifiables (le grand ménage d'automne), À tester ; les connecteurs interactifs qui ouvrent l'outil complet dans Claude (la maison prête pour l'hiver dans Asana), À tester si votre outil est compatible ; la retouche d'un brouillon sur place (une lettre de motivation), À tester. Astuce : la vision de Copilot avec la caméra du téléphone pour programmer un thermostat, À tester.",
+    "date": "2026-12-06T05:43:00-05:00",
+    "fichier": "productivia-r3-005.mp3",
+    "sources": [
+      {
+        "titre": "Anthropic, Claude in Chrome is now generally available (26 août 2026)",
+        "url": "https://claude.com/changelog/claude-in-chrome-generally-available"
+      },
+      {
+        "titre": "Anthropic, Claude in Chrome is generally available (article)",
+        "url": "https://claude.com/resources/articles/claude-in-chrome-generally-available"
+      },
+      {
+        "titre": "Anthropic, Memory across chat and Cowork (25 août 2026)",
+        "url": "https://claude.com/changelog/memory-across-chat-and-cowork"
+      },
+      {
+        "titre": "Anthropic, Managing memory",
+        "url": "https://support.claude.com/en/articles/11817273"
+      },
+      {
+        "titre": "Anthropic, Interactive connectors can now open the whole tool (10 nov. 2026)",
+        "url": "https://claude.com/changelog/interactive-connectors-full-tool"
+      },
+      {
+        "titre": "Anthropic, Highlight part of a draft and Claude edits it right there (12 juin 2026)",
+        "url": "https://claude.com/changelog/edit-drafts-in-place"
+      },
+      {
+        "titre": "Microsoft, Get started with vision in Microsoft Copilot",
+        "url": "https://support.microsoft.com/microsoft-365-copilot/get-started-vision-microsoft-365-copilot"
+      },
+      {
+        "titre": "Microsoft, How vision in Microsoft Copilot works",
+        "url": "https://support.microsoft.com/microsoft-365-copilot/how-vision-microsoft-365-works"
+      },
+      {
+        "titre": "Microsoft Canada, comparer les offres Microsoft 365",
+        "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+      }
+    ]
   }
 ]

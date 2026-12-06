@@ -18,6 +18,10 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 4 | Claude Sheets (Anthropic) | Pro et offres payantes (bêta) | Tableur intégré : onglets, formules, formule écrite en mots, import/export xlsx et CSV | 2026-11-10 | À TESTER | Export PDF ; données en direct ; fin de la bêta |
 | 4 | Claude Whiteboards (Anthropic) | Pro et offres payantes (bêta) | Tableau blanc partagé, dictée, organisation en étapes, conversion en document ou présentation | 2026-11-10 | À SURVEILLER | Contexte des applications connectées ; import de tableaux ; fin de la bêta |
 | 4 | Claude pour Google Docs, Sheets et Slides (Anthropic) | Pro et offres payantes (bêta) | Module complémentaire : panneau latéral, lecture du fichier ouvert, modifications sur place | 2026-10-06 | À TESTER (utilisateurs de Google) | Fin de la bêta ; fichiers Office sans conversion |
+| 5 | Claude dans Chrome, disponibilité générale et actions autonomes (Anthropic) | Offres payantes dont Pro | Agit seul dans le navigateur (approbation automatique désactivable), plusieurs onglets, classificateur et sondes anti-injection | 2026-08-26 | À TESTER | Conservation des pages lues ; sites bloqués par défaut ; arrivée sur mobile |
+| 5 | Mémoire partagée discussion et Cowork, rubriques modifiables (Anthropic) | Free, Pro, Max, Ultra | Mémoire suivie dans Cowork ; rubriques (Topics) à lire, modifier, supprimer ; sujets sensibles exclus par défaut | 2026-08-25 | À TESTER | Fin du statut expérimental de l'import/export |
+| 5 | Connecteurs interactifs : outil complet dans Claude (Anthropic) | Toutes offres (web, bureau) | Outil ouvert à côté ou en plein écran, modifications en direct, épinglage | 2026-11-10 | À TESTER (outil compatible) / À SURVEILLER | Liste des connecteurs compatibles (Figma, Shopify à venir) ; confidentialité |
+| 5 | Retoucher un brouillon sur place (Anthropic) | Offres individuelles dont Pro, Team, Enterprise | Surligner un passage d'un brouillon, Claude ne modifie que ce passage | 2026-06-12 | À TESTER | — |
 
 ## Astuces déjà présentées (compléments quand il manque de nouveautés)
 | Épisode | Outil | Astuce / cas concret |
@@ -28,10 +32,11 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 3 | Projets (Claude Pro) | Projet dédié à une réclamation d'assurance habitation, fiche avant chaque appel |
 | 3 | Copilot dans Excel, PowerPoint et OneNote (Personnel, Famille, Premium) | Budget, présentation et itinéraire d'un voyage en famille |
 | 4 | Copilot dans Word (Personnel, Famille, Premium) | Lettre formelle pour contester des frais sur une facture |
+| 5 | Vision dans Copilot (Personnel, Famille, Premium) | Caméra du téléphone pour se faire guider dans la programmation d'un thermostat |
 
 ## Pistes pour les prochains épisodes (non traitées, à revérifier)
 - ChatGPT : Live Dictation (18 nov. 2026, toutes offres, mondial) — vérifier s'il fait mieux que la dictée de Claude ; verrouillage de conversations (oct. 2026).
-- Claude : modifier un brouillon sur place (12 juin 2026) ; mémoire entre discussion et Cowork, rubriques modifiables (25 août 2026) ; Claude in Chrome en disponibilité générale (26 août 2026, offres payantes) ; connecteurs interactifs ouverts en plein écran (10 nov. 2026, toutes offres) ; partage de fils de projet par lien (13 nov. 2026, Pro et Max) ; Claude Science dans Claude (2 déc. 2026, bêta). La connexion automatique (1er déc. 2026) exige un administrateur : offres organisation.
+- Claude : partage de fils de projet par lien (13 nov. 2026, Pro et Max) ; Claude Science dans Claude (2 déc. 2026, bêta) ; page Plugins unique (20 nov. 2026, mineur). La connexion automatique (1er déc. 2026) exige un administrateur : offres organisation.
 - Copilot : Copilot Code en préversion pour Windows Insiders (4 déc. 2026), offres à vérifier.
 - Claude Duet : États-Unis seulement (à revérifier pour le Canada). Personal Finance : banques américaines seulement.
 - Copilot Premium : Code en préversion pour Premium (statut à vérifier) ; nouveautés grand public de Word, Excel, PowerPoint, Outlook de moins de 6 mois ; aperçus audio OneDrive si le français arrive.
