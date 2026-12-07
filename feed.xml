@@ -7,6 +7,13 @@
 Écouter et partager les épisodes : https://inukshukkanata-collab.github.io/coffre-fort-podcast/</description>
 <itunes:author>Coffre-Fort</itunes:author><itunes:image href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/cover-v2.jpg"/><itunes:block>Yes</itunes:block>
 <itunes:category text="Technology"/><itunes:explicit>false</itunes:explicit>
+<item><title>Épisode 16 : La fiscalité canadienne, comptes enregistrés et prix de base rajusté</title><description>CELI, REER, CELIAPP et REEE vus comme des enveloppes à règles, avec un registre des droits de cotisation ancré sur l&#x27;avis de cotisation officiel. Puis le prix de base rajusté au coût moyen, les distributions fantômes, l&#x27;imposition des gains en capital et le piège de la perte apparente entre comptes.
+
+Partager cet épisode : https://inukshukkanata-collab.github.io/coffre-fort-podcast/e/016.html</description>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/episodes/coffre-fort-016.mp3" length="18228226" type="audio/mpeg"/>
+<guid isPermaLink="false">coffre-fort-016</guid><pubDate>Mon, 07 Dec 2026 05:24:00 -0500</pubDate>
+<content:encoded><![CDATA[<p>CELI, REER, CELIAPP et REEE vus comme des enveloppes à règles, avec un registre des droits de cotisation ancré sur l&#x27;avis de cotisation officiel. Puis le prix de base rajusté au coût moyen, les distributions fantômes, l&#x27;imposition des gains en capital et le piège de la perte apparente entre comptes.</p><p><a href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/e/016.html">Partager cet épisode</a></p>]]></content:encoded>
+<itunes:duration>18:59</itunes:duration><itunes:episode>16</itunes:episode><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 15 : Les cours de marché sans fuite de données</title><description>Demander chaque jour le cours de ses cinq titres, c&#x27;est déjà livrer l&#x27;empreinte de son portefeuille. On construit des prix toujours datés et sourcés, tirés des relevés et des fichiers O F X, et un module optionnel isolé qui ne télécharge que des fichiers communs à tous, comme les taux de la Banque du Canada.
 
 Partager cet épisode : https://inukshukkanata-collab.github.io/coffre-fort-podcast/e/015.html</description>

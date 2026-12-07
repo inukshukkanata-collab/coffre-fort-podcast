@@ -104,5 +104,12 @@
     "description": "Demander chaque jour le cours de ses cinq titres, c'est déjà livrer l'empreinte de son portefeuille. On construit des prix toujours datés et sourcés, tirés des relevés et des fichiers O F X, et un module optionnel isolé qui ne télécharge que des fichiers communs à tous, comme les taux de la Banque du Canada.",
     "date": "2026-12-06T05:24:00-05:00",
     "fichier": "coffre-fort-015.mp3"
+  },
+  {
+    "num": 16,
+    "titre": "Épisode 16 : La fiscalité canadienne, comptes enregistrés et prix de base rajusté",
+    "description": "CELI, REER, CELIAPP et REEE vus comme des enveloppes à règles, avec un registre des droits de cotisation ancré sur l'avis de cotisation officiel. Puis le prix de base rajusté au coût moyen, les distributions fantômes, l'imposition des gains en capital et le piège de la perte apparente entre comptes.",
+    "date": "2026-12-07T05:24:00-05:00",
+    "fichier": "coffre-fort-016.mp3"
   }
 ]
