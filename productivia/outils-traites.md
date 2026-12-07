@@ -22,6 +22,11 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 5 | Mémoire partagée discussion et Cowork, rubriques modifiables (Anthropic) | Free, Pro, Max, Ultra | Mémoire suivie dans Cowork ; rubriques (Topics) à lire, modifier, supprimer ; sujets sensibles exclus par défaut | 2026-08-25 | À TESTER | Fin du statut expérimental de l'import/export |
 | 5 | Connecteurs interactifs : outil complet dans Claude (Anthropic) | Toutes offres (web, bureau) | Outil ouvert à côté ou en plein écran, modifications en direct, épinglage | 2026-11-10 | À TESTER (outil compatible) / À SURVEILLER | Liste des connecteurs compatibles (Figma, Shopify à venir) ; confidentialité |
 | 5 | Retoucher un brouillon sur place (Anthropic) | Offres individuelles dont Pro, Team, Enterprise | Surligner un passage d'un brouillon, Claude ne modifie que ce passage | 2026-06-12 | À TESTER | — |
+| 6 | Copilot Code, préversion (Microsoft) | Microsoft 365 Premium (et Pro), Windows Insiders, É.-U. et Canada | Décrire un outil, Copilot le construit sur le PC (dossier choisi, bac à sable, demandes avant Internet/commandes/suppressions) | 2026-12-04 | À TESTER (Premium + Insider) / À SURVEILLER | Sortie hors programme Insider ; Personnel et Famille ; quotas ; français |
+| 6 | Claude Docs, disponibilité générale (Anthropic) | Toutes offres dont Free et Pro | Documents vivants : questions, commentaires de Claude, onglets, mention @Claude, partage lien/courriel, export Word/PDF/Markdown/Google Docs | 2026-10-08 | À TESTER | Graphiques rafraîchis automatiquement ; suivi des modifications |
+| 6 | Utilisation de l'ordinateur en arrière-plan sur Mac (Anthropic) | Pro et Max (bêta) | Claude utilise les applications Mac dans des fenêtres en arrière-plan ; accord par application ; captures enregistrées | 2026-09-02 | À TESTER (tâche non sensible) | Windows ; fin de la bêta ; conservation des captures |
+| 6 | Navigateur intégré de Cowork (Anthropic) | Pro, Max, Ultra | Navigateur propre à Claude dans le panneau latéral, import de témoins site par site, connexions persistantes | 2026-08-26 | À TESTER | Effacement des connexions ; liste des sites bloqués |
+| 6 | Partage par lien d'une conversation de projet (Anthropic) | Pro et Max (bêta) | Lien en lecture seule, lecteur connecté, sans pièces jointes | 2026-11-13 | À SURVEILLER | Retrait et expiration des liens ; pièces jointes |
 
 ## Astuces déjà présentées (compléments quand il manque de nouveautés)
 | Épisode | Outil | Astuce / cas concret |
@@ -36,9 +41,8 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 
 ## Pistes pour les prochains épisodes (non traitées, à revérifier)
 - ChatGPT : Live Dictation (18 nov. 2026, toutes offres, mondial) — vérifier s'il fait mieux que la dictée de Claude ; verrouillage de conversations (oct. 2026).
-- Claude : partage de fils de projet par lien (13 nov. 2026, Pro et Max) ; Claude Science dans Claude (2 déc. 2026, bêta) ; page Plugins unique (20 nov. 2026, mineur). La connexion automatique (1er déc. 2026) exige un administrateur : offres organisation.
-- Copilot : Copilot Code en préversion pour Windows Insiders (4 déc. 2026), offres à vérifier.
+- Claude : Claude Data (10 nov. 2026, offres payantes) si un connecteur grand public est confirmé ; Claude Motion (8 oct. 2026, bêta) ; Claude Science dans Claude (2 déc. 2026, bêta) ; page Plugins unique (20 nov. 2026, mineur). La connexion automatique (1er déc. 2026) exige un administrateur : offres organisation.
 - Claude Duet : États-Unis seulement (à revérifier pour le Canada). Personal Finance : banques américaines seulement.
-- Copilot Premium : Code en préversion pour Premium (statut à vérifier) ; nouveautés grand public de Word, Excel, PowerPoint, Outlook de moins de 6 mois ; aperçus audio OneDrive si le français arrive.
+- Copilot Premium : nouveautés grand public de Word, Excel, PowerPoint, Outlook de moins de 6 mois ; aperçus audio OneDrive si le français arrive.
 - Perplexity : Computer inclus chaque semaine dans Pro (25 nov. 2026) — équivalent Cowork ; pays non indiqués.
 - Gemini : utilisation de l'ordinateur sur Mac (États-Unis seulement au 19 nov. 2026).

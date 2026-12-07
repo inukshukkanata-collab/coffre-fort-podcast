@@ -279,5 +279,50 @@
         "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
       }
     ]
+  },
+  {
+    "num": 6,
+    "titre": "Épisode 6 : Copilot fabrique vos petits outils, Claude rédige des documents vivants et travaille en arrière-plan sur votre Mac",
+    "description": "Cinq nouveautés : Copilot Code, en préversion pour les abonnés Microsoft 365 Premium inscrits au programme Windows Insider aux États-Unis et au Canada (un suivi des garanties de la maison), À tester, sinon À surveiller ; Claude Docs, les documents vivants (le guide de la maison pour les Fêtes), À tester ; l'utilisation de l'ordinateur en arrière-plan sur Mac (la liste des cartes de vœux), À tester sur une tâche non sensible ; le navigateur intégré de Cowork (changer d'adresse sur ses sites marchands), À tester ; le partage par lien d'une conversation de projet, À surveiller.",
+    "date": "2026-12-07T05:45:00-05:00",
+    "fichier": "productivia-r3-006.mp3",
+    "sources": [
+      {
+        "titre": "Microsoft, Copilot Code (Preview) now available to Windows Insiders (4 déc. 2026)",
+        "url": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/"
+      },
+      {
+        "titre": "Microsoft Canada, comparer les offres Microsoft 365",
+        "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
+      },
+      {
+        "titre": "Anthropic, Claude Docs, Slides, and Design are now out of beta (8 oct. 2026)",
+        "url": "https://claude.com/changelog/docs-slides-design-out-of-beta"
+      },
+      {
+        "titre": "Anthropic, Get started with Claude Docs",
+        "url": "https://support.claude.com/en/articles/16923645-get-started-with-claude-docs"
+      },
+      {
+        "titre": "Anthropic, Background mode for computer use (2 sept. 2026)",
+        "url": "https://claude.com/changelog/computer-use-background-mode"
+      },
+      {
+        "titre": "Anthropic, Let Claude use your computer in Cowork",
+        "url": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork"
+      },
+      {
+        "titre": "Anthropic, Claude gets its own browser in Cowork (26 août 2026)",
+        "url": "https://claude.com/changelog/cowork-built-in-browser"
+      },
+      {
+        "titre": "Anthropic, Use the built-in browser in Claude Cowork",
+        "url": "https://support.claude.com/en/articles/16607400-use-the-built-in-browser-in-claude-cowork"
+      },
+      {
+        "titre": "Anthropic, Share project threads by link (13 nov. 2026)",
+        "url": "https://claude.com/changelog/share-threads-by-link"
+      }
+    ]
   }
 ]
