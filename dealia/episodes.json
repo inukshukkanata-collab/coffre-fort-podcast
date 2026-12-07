@@ -162,5 +162,38 @@
     "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%e2%80%99s-new-in-microsoft-copilot--november-2026/4576395"
    }
   ]
+ },
+ {
+  "num": 5,
+  "titre": "Épisode 5 : les teasers arrivés par Gmail, une petite application pour suivre ses clauses bancaires, et la limite hebdomadaire de Copilot au Canada",
+  "description": "Le fil conducteur : la boîte de réception qui déborde et les petits suivis faits à la main. Les pièces jointes Gmail dans Claude (Pro, depuis le 12 novembre 2026) pour trier les teasers d'un investisseur et comparer deux propositions de financement d'une PDG, verdict À tester. Les artefacts de Claude installés comme applications de bureau (bêta, toutes offres, 24 novembre) pour suivre des ratios bancaires et les échéances de dossiers, verdict À tester avec prudence. Retour sur Cowork dans Copilot : limite hebdomadaire confirmée au Canada depuis le 1er décembre, sans chiffre publié, verdict À surveiller.",
+  "date": "2026-12-07T05:51:00-05:00",
+  "fichier": "dealia-005.mp3",
+  "sources": [
+   {
+    "titre": "Work with your Gmail attachments in Claude (12 novembre 2026)",
+    "url": "https://claude.com/changelog/claude-reads-gmail-attachments"
+   },
+   {
+    "titre": "Use Google Workspace connectors (centre d'aide Claude)",
+    "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+   },
+   {
+    "titre": "Install Claude artifacts as apps (24 novembre 2026)",
+    "url": "https://claude.com/changelog/install-claude-artifacts-as-apps"
+   },
+   {
+    "titre": "Installer un artefact comme application (centre d'aide Claude)",
+    "url": "https://support.claude.com/en/articles/18516354"
+   },
+   {
+    "titre": "Understand AI usage and Copilot Credits in Microsoft 365",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/understand-copilot-credits-microsoft-365"
+   },
+   {
+    "titre": "Claude, notes de version",
+    "url": "https://claude.com/changelog"
+   }
+  ]
  }
 ]
