@@ -228,5 +228,42 @@
         "url": "https://claude.com/changelog"
       }
     ]
+  },
+  {
+    "num": 7,
+    "titre": "Épisode 7 : la trésorerie de la PME prévue à 90 jours, la clôture du mois préparée pour le conseil, et Claude aux commandes de vos vieux logiciels",
+    "description": "Un épisode très PME. Le module Claude pour les petites entreprises (enrichi le 15 septembre 2026, compris dans Pro) : un PDG prépare sa rencontre bancaire avec une prévision de trésorerie à 90 jours, et une investisseuse installe une clôture mensuelle dans le plan des 100 jours d'une société de portefeuille, verdict À tester (intégrations au Canada à vérifier). L'utilisation de l'ordinateur en arrière-plan (bêta depuis le 2 septembre) : un essai encadré sur un vieux logiciel de production, verdict Pas prioritaire pour des données financières réelles. Point Microsoft : compétences prometteuses, rien de confirmé pour Premium ; QuickBooks dans Claude écarté (États-Unis seulement).",
+    "date": "2026-12-09T05:53:00-05:00",
+    "fichier": "dealia-007.mp3",
+    "sources": [
+      {
+        "titre": "Claude for Small Business adds 27 integrations (15 septembre 2026)",
+        "url": "https://claude.com/changelog/claude-for-small-business-27-integrations"
+      },
+      {
+        "titre": "Claude for Small Business launches new workflows, integrations, and training programs",
+        "url": "https://claude.com/resources/articles/claude-for-small-business-launches-new-workflows-integrations-and-training-programs"
+      },
+      {
+        "titre": "How to install the Claude for Small Business plugin (tutoriel officiel)",
+        "url": "https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin"
+      },
+      {
+        "titre": "Background mode for computer use (2 septembre 2026)",
+        "url": "https://claude.com/changelog/computer-use-background-mode"
+      },
+      {
+        "titre": "Let Claude use your computer in Cowork (centre d'aide Claude)",
+        "url": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork"
+      },
+      {
+        "titre": "Use Intuit QuickBooks in Claude (centre d'aide Claude)",
+        "url": "https://support.claude.com/en/articles/18795823"
+      },
+      {
+        "titre": "Create and edit skills in Copilot (aide Microsoft)",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/create-edit-skills-copilot"
+      }
+    ]
   }
 ]
