@@ -1,322 +1,190 @@
-# Productiv'IA — Épisode 5 : Vos applications ouvertes dans Claude, et vos méthodes en compétences
-
-*Podcast quotidien : chaque jour, de nouvelles fonctionnalités d'IA pour la productivité personnelle, avec des cas pratiques, analysées à partir de sources officielles.*
-*Animateurs : Antoine et Camille. Enregistré le 1er décembre 2026. Sources : voir `sources/episode-005.md`.*
-
----
+# Productiv'IA, épisode 5 : Claude agit dans Chrome, une mémoire à votre main, et vos outils ouverts dans la conversation
 
 ## Ouverture
 
-ANTOINE: Bonjour et bienvenue dans Productiv'IA. Je suis Antoine.
-
-CAMILLE: Et moi, Camille. Aujourd'hui, un épisode très pratique, consacré à deux fonctionnalités de Claude qui changent la façon de travailler avec vos outils habituels.
-
-ANTOINE: La première : vos applications s'ouvrent maintenant à côté de la conversation, en entier, et Claude peut travailler dedans pendant que vous regardez. Notion, Confluence, Box, Canva, Adobe, et d'autres.
-
-CAMILLE: La seconde : les compétences, ou « Skills » en anglais. L'idée, c'est d'apprendre à Claude votre façon de faire une tâche, une seule fois, pour qu'il la refasse ensuite exactement comme vous l'aimez.
-
-ANTOINE: Comme d'habitude, on s'appuie sur les sources officielles, et on distingue à voix haute : fait vérifié, déclaration de l'éditeur, résultat indépendant, calcul, hypothèse, incertitude.
-
-CAMILLE: Et pour chaque fonctionnalité, au moins deux situations concrètes : la demande exacte, ce que vous devriez obtenir, ce qu'il faut vérifier, et le piège à éviter. On termine par un pas à pas pour essayer ce soir.
-
-ANTOINE: Un mot sur la fenêtre de recherche : la première fonctionnalité date du dix novembre, donc il y a trois semaines. La seconde, les compétences personnalisées, a une page d'aide datée du trente octobre. On reste bien dans nos six mois.
-
-## Fonctionnalité 1 : vos applications s'ouvrent dans Claude
-
-CAMILLE: Alors, première fonctionnalité. De quoi parle-t-on exactement ?
-
-ANTOINE: Fait vérifié : le dix novembre deux mille vingt-six, Anthropic a publié un article intitulé, en français, « Vos applications peuvent maintenant s'ouvrir dans Claude, et Claude peut travailler dedans ». Il prolonge les connecteurs interactifs lancés en janvier, qui affichaient déjà des aperçus de vos outils dans la conversation.
-
-CAMILLE: Et qu'est-ce qui change par rapport à janvier ?
-
-ANTOINE: Trois choses, toutes vérifiées dans l'article. Un : l'outil entier s'ouvre à côté de la conversation, et vous pouvez masquer la discussion ou passer en plein écran. Pour Confluence ou Notion, Anthropic précise que c'est l'éditeur complet, connecté à votre propre compte, et pas un aperçu limité.
-
-CAMILLE: Deux ?
-
-ANTOINE: Deux : Claude peut travailler dans l'outil ouvert. Vous lui demandez de modifier une page, une ligne de tableau ou un fichier, vous approuvez ses actions comme vous approuvez déjà celles d'un connecteur, et les modifications apparaissent dans l'outil au fur et à mesure.
-
-CAMILLE: Et trois ?
-
-ANTOINE: Trois : vous pouvez ouvrir un outil connecté directement, sans écrire de demande, et l'épingler dans la barre latérale. Un clic, et il est là.
-
-CAMILLE: Quels outils sont concernés ?
-
-ANTOINE: Fait vérifié, selon l'article : le premier groupe comprend Asana, Canva, Carta, Dropbox, monday point com, Smartsheet, Vercel et Webflow. Les exemples détaillés mentionnent aussi Adobe, Atlassian avec Confluence, Box, HubSpot et Notion. Et Anthropic indique que Figma, Harvey et Shopify « préparent aussi des intégrations ». Donc pas encore disponibles.
-
-CAMILLE: Et qui y a accès ?
-
-ANTOINE: Fait vérifié : le déploiement se fait sur le web et dans l'application de bureau Claude, sur toutes les offres. Les nouveautés apparaissent une fois votre compte passé au nouveau Claude, celui qui fusionne la discussion et Cowork, ou quand votre organisation les active. Le téléphone n'est pas mentionné pour ces nouveautés de novembre.
-
-CAMILLE: Donc y compris l'offre gratuite.
-
-ANTOINE: Selon l'article, oui, toutes les offres. Mais attention : l'outil lui-même, Notion, Canva ou Adobe, a sa propre offre. Si une fonction est payante dans Canva, elle le reste quand vous l'ouvrez dans Claude. Ça, c'est une hypothèse de bon sens, l'article ne le dit pas explicitement.
-
-CAMILLE: Passons aux cas pratiques. Le premier ?
-
-ANTOINE: Premier cas : la page de projet qu'on ne met jamais à jour. La situation : vous organisez un déménagement, ou les rénovations de votre cuisine, et vous avez une page Notion avec la liste des tâches, les devis et les dates. Le problème, c'est que les décisions se prennent ailleurs : dans une conversation, dans un courriel, au téléphone avec l'entrepreneur. Et la page n'est jamais à jour.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous ouvrez Notion le dimanche, vous relisez vos notes de la semaine, et vous recopiez les décisions une par une. Quand vous y pensez.
-
-CAMILLE: Et après ? La demande exacte ?
-
-ANTOINE: Vous ouvrez votre page Notion à côté de la conversation. Puis vous collez vos notes de la semaine, ou vous dictez ce qui s'est passé, et vous écrivez : « Mets à jour la page Rénovation cuisine avec ces décisions. Coche les tâches terminées, ajoute la nouvelle date de livraison des armoires au quinze janvier, et crée une tâche pour rappeler l'électricien. Ne supprime rien sans me demander. »
-
-CAMILLE: Et qu'est-ce qu'on voit à l'écran ?
-
-ANTOINE: Selon l'article, les modifications apparaissent dans l'outil pendant que Claude les fait, et chaque action vous est soumise pour approbation. Vous voyez donc la case se cocher, la date changer, la nouvelle tâche apparaître.
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: Deux choses. Les dates, d'abord : une date mal comprise, quinze janvier au lieu de cinq, et votre planning est faux. Ensuite, ce qui a été supprimé ou remplacé : relisez la page après coup, pas seulement les approbations une par une.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Approuver machinalement. Quand Claude enchaîne dix actions, on a tendance à cliquer « oui » dix fois sans lire. La parade : demandez d'abord un résumé de ce qu'il compte faire, validez le plan, puis laissez-le exécuter.
-
-CAMILLE: Deuxième cas pratique ?
-
-ANTOINE: Deuxième cas : comparer deux versions d'un document. La situation : votre propriétaire, votre assureur ou un fournisseur vous renvoie un contrat modifié. Vous avez la version d'avant et la nouvelle, toutes les deux dans Box ou Dropbox.
-
-CAMILLE: Et avant ?
-
-ANTOINE: Avant, vous ouvrez les deux fichiers côte à côte et vous lisez ligne par ligne, en espérant ne rien rater. Ou alors, vous signez sans tout relire, ce qui arrive plus souvent qu'on ne l'avoue.
-
-CAMILLE: Et après ?
-
-ANTOINE: Fait vérifié : l'article donne justement l'exemple de Box, où l'on ouvre un fichier, le révise, et compare des versions côte à côte. La demande : « Ouvre le bail dans Box et compare la version d'octobre avec celle reçue hier. Liste toutes les différences, clause par clause, et signale en priorité ce qui change pour moi : montant, durée, pénalités, responsabilités d'entretien. »
-
-CAMILLE: Le résultat attendu ?
-
-ANTOINE: Une liste des différences, avec la clause concernée, et un classement par importance. Et vous gardez les deux versions sous les yeux pour vérifier vous-même.
-
-CAMILLE: Et la vérification ?
-
-ANTOINE: Pour chaque différence importante, retournez lire la phrase dans le document original. Claude peut résumer une clause de travers. Et surtout, une IA ne remplace pas un avis juridique : si l'enjeu est important, faites relire par un professionnel.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Croire que l'absence de différence signalée veut dire qu'il n'y en a pas. Hypothèse : sur un long document, un changement d'un seul mot peut passer inaperçu. Demandez explicitement : « Y a-t-il des changements de chiffres, de dates ou de mots comme doit, peut, ou exclusivement ? »
-
-CAMILLE: Un troisième cas, plus visuel ?
-
-ANTOINE: Oui, et c'est notre petit cas finances de la semaine. Le caviardage d'un P D F. La situation : vous devez envoyer un relevé bancaire à une agence de location, pour prouver vos revenus, mais vous ne voulez pas que vos numéros de compte et le détail de vos dépenses circulent.
-
-CAMILLE: Et c'est là qu'Adobe intervient.
-
-ANTOINE: Fait vérifié : l'article cite Adobe pour retoucher des photos et pour modifier ou caviarder des P D F. La demande : « Ouvre ce relevé dans Adobe. Caviarde tous les numéros de compte et de carte, et toutes les lignes de dépenses. Garde visibles mon nom, l'adresse, la période et les dépôts de salaire. »
-
-CAMILLE: Et ce qu'il faut vérifier ?
-
-ANTOINE: C'est crucial : vérifiez que le caviardage est réel, c'est-à-dire que le texte a été supprimé du fichier, et pas simplement recouvert d'un rectangle noir. Ouvrez le P D F final, essayez de sélectionner le texte sous la zone noire, ou faites une recherche sur les quatre derniers chiffres de votre compte. S'ils apparaissent, le caviardage n'a pas fonctionné.
-
-CAMILLE: Et sur le fond, envoyer un relevé bancaire dans Claude, c'est raisonnable ?
-
-ANTOINE: Bonne question. Information de sécurité non trouvée dans les sources publiques consultées, en ce qui concerne la conservation des fichiers ouverts dans ces outils et l'entraînement des modèles. L'article ne dit rien là-dessus. Le fichier passe par Adobe, sous les conditions d'Adobe, et par Claude, sous les conditions d'Anthropic. Pour un document aussi sensible, à vous de juger.
-
-## Fonctionnalité 1, suite : une affiche avec Canva
-
-CAMILLE: Un dernier cas, plus léger ?
-
-ANTOINE: Oui, avec Canva. La situation : vous organisez une vente de garage de quartier, ou la fête de fin d'année du club de soccer de votre enfant, et il vous faut une affiche et une publication pour le groupe Facebook du quartier.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous ouvrez Canva, vous cherchez un modèle pendant vingt minutes, vous changez les textes, les couleurs, et vous recommencez pour le format carré des réseaux sociaux.
-
-CAMILLE: Et après ?
-
-ANTOINE: Fait vérifié : Canva fait partie du premier groupe d'outils qui s'ouvrent en entier dans Claude, et l'article de janvier décrivait déjà le passage d'un plan à une mise en forme en temps réel. La demande : « Ouvre Canva et crée une affiche pour la vente de garage de la rue des Érables, samedi douze juin de huit heures à midi, beau temps mauvais temps. Ton joyeux, grandes lettres lisibles de loin. Puis décline-la en format carré pour une publication. »
-
-CAMILLE: Et l'intérêt par rapport à Claude Design, dont on parlait hier ?
-
-ANTOINE: Bonne question. Claude Design crée un visuel dans Claude. Ici, le visuel est créé dans votre compte Canva, avec vos polices, votre trousse de marque si vous en avez une, et vous pouvez le retoucher ensuite dans Canva comme n'importe quel autre design. Hypothèse : c'est plus pratique si Canva est déjà votre outil habituel.
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: La date et l'heure, évidemment, et le jour de la semaine qui va avec. Une affiche qui dit samedi pour une date qui tombe un dimanche, ça arrive plus souvent qu'on ne le croit. Et les droits sur les images : si Claude choisit une image dans la bibliothèque de Canva, vérifiez qu'elle est bien incluse dans votre offre Canva.
-
-CAMILLE: Et le piège ?
-
-ANTOINE: Laisser trop de texte. Une affiche se lit en trois secondes. Si Claude a mis cinq lignes de détails, demandez-lui : « Garde seulement la date, l'heure, l'adresse et un titre. »
-
-CAMILLE: Faisons le tour des critères, rapidement.
-
-ANTOINE: Maturité : en déploiement progressif, et Anthropic précise que, côté développeurs, le support de ces capacités est en préversion publique. Plateformes : web et bureau. Intégrations : les outils cités. Prix : inclus dans toutes les offres selon l'article, qui ne mentionne aucun supplément ni aucune limite précise. Le prix des offres Claude, lui : prix non vérifié au moment de l'enregistrement.
-
-CAMILLE: Et la sécurité ?
-
-ANTOINE: Fait vérifié : chaque action de Claude dans un outil doit être approuvée, vous travaillez dans votre propre compte connecté, et les administrateurs peuvent restreindre les outils d'un connecteur. Pour l'entraînement sur les données et la durée de conservation : information de sécurité non trouvée dans les sources publiques consultées.
-
-CAMILLE: Les limites ?
-
-ANTOINE: Fait vérifié : seulement « là où un connecteur le prend en charge ». Donc tous vos connecteurs ne s'ouvriront pas en plein écran. Et hypothèse : l'expérience dépendra beaucoup de chaque éditeur, puisque ce sont eux qui construisent l'intégration.
-
-CAMILLE: Le verdict ?
-
-ANTOINE: À tester. Si vous utilisez déjà Notion, Canva, Box, Dropbox ou Asana, c'est probablement la nouveauté la plus concrète de l'automne : vous arrêtez de faire des allers-retours entre deux fenêtres.
-
-## Fonctionnalité 2 : les compétences personnalisées de Claude
-
-CAMILLE: Deuxième fonctionnalité : les compétences. Antoine, explique-nous le principe.
-
-ANTOINE: Une compétence, c'est un petit dossier d'instructions que Claude consulte quand une tâche s'y prête. Fait vérifié : selon l'aide officielle, Claude dispose déjà de compétences intégrées, créées par Anthropic : la création avancée de tableurs Excel, de documents Word professionnels, de présentations PowerPoint, et la création ou le traitement de P D F. Claude les utilise automatiquement.
-
-CAMILLE: Et la nouveauté, c'est qu'on peut créer les siennes.
-
-ANTOINE: Exactement. Fait vérifié : la page d'aide « Comment créer des compétences personnalisées » est datée du trente octobre deux mille vingt-six. Et les compétences sont disponibles sur les offres gratuite, Pro, Max, Ultra, Équipe et Entreprise, à une condition : l'exécution de code doit être activée.
-
-CAMILLE: Concrètement, ça sert à quoi ? Parce qu'on peut aussi simplement écrire ses consignes dans la conversation.
-
-ANTOINE: Oui, mais il faut les réécrire à chaque fois. La compétence, c'est votre méthode, écrite une fois pour toutes, avec éventuellement des fichiers de référence : un modèle, un exemple réussi, une liste de vérification. Et Claude la retrouve tout seul quand vous en avez besoin, grâce à sa description.
-
-CAMILLE: Premier cas pratique ?
-
-ANTOINE: Le compte rendu de réunion, toujours au même format. La situation : vous êtes trésorier d'une association, ou responsable d'une petite équipe, et vous rédigez un compte rendu après chaque réunion. Vous avez un format précis : participants, décisions, actions avec responsable et échéance, points reportés.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, soit vous rédigez à la main, soit vous demandez à Claude, mais vous devez réexpliquer votre format à chaque fois. Et le résultat varie d'une semaine à l'autre.
-
-CAMILLE: Et après ?
-
-ANTOINE: Vous créez une compétence qui s'appelle, par exemple, compte-rendu-asso. Dans le fichier principal, vous écrivez votre format, vos règles : « toujours un tableau des actions avec trois colonnes : action, responsable, échéance ; jamais de nom sans prénom ; signaler en fin de document toute décision prise sans vote ». Vous ajoutez un exemple d'un compte rendu que vous avez trouvé parfait.
-
-CAMILLE: Et ensuite ?
-
-ANTOINE: Ensuite, il suffit de coller vos notes et d'écrire : « Fais le compte rendu de la réunion de ce soir. » Claude reconnaît la tâche grâce à la description de la compétence et applique votre format.
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: Qu'il a bien utilisé la compétence. La première fois, demandez-lui : « Quelle compétence as-tu utilisée ? ». Et vérifiez les responsables et les échéances, parce que ce sont des engagements pour d'autres personnes.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Une description trop vague. Fait vérifié : l'aide insiste, la description est « critique ». Elle est limitée à deux cents caractères, et c'est elle qui permet à Claude de savoir quand utiliser la compétence. Écrivez quelque chose de précis, comme : « Rédige les comptes rendus de réunion de l'association, au format maison, à partir de notes brutes ».
-
-CAMILLE: Comment on la crée, techniquement ? Est-ce que c'est compliqué ?
-
-ANTOINE: Un peu artisanal, mais faisable. Fait vérifié, selon l'aide : vous créez un dossier qui porte le nom de la compétence. Dedans, un fichier skill point m d, avec en en-tête un nom de soixante-quatre caractères maximum et une description de deux cents caractères maximum. Puis vous compressez le dossier en zip, en veillant à ce que le dossier soit à la racine du zip.
-
-CAMILLE: Et on l'importe où ?
-
-ANTOINE: Dans Personnaliser, puis Compétences, puis le bouton plus, Créer une compétence, et Importer une compétence. Ensuite vous l'activez, et vous la testez avec plusieurs demandes différentes.
-
-CAMILLE: Et l'astuce, c'est qu'on peut demander à Claude de l'écrire.
-
-ANTOINE: Exactement, et c'est ce que je conseille. Hypothèse, mais ça fonctionne bien en pratique : décrivez votre méthode à Claude dans une conversation, puis demandez-lui de préparer le dossier de la compétence et le zip. Vous relisez, vous ajustez, et vous l'importez.
-
-CAMILLE: Deuxième cas pratique ?
-
-ANTOINE: Deuxième cas : les réponses aux courriels répétitifs. La situation : vous êtes travailleur autonome, vous louez un chalet, ou vous gérez les inscriptions d'un club. Vous recevez toujours les mêmes questions : disponibilités, tarifs, conditions d'annulation, comment venir.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous avez un document avec des réponses toutes faites, et vous faites des copier-coller, en adaptant à la main. Vingt minutes par jour, facilement.
-
-CAMILLE: Et après ?
-
-ANTOINE: Une compétence reponses-chalet, avec un fichier de référence qui contient vos vraies conditions : tarifs, politique d'annulation, règlement, itinéraire. Et vos consignes de ton : « tutoiement interdit, toujours remercier, toujours proposer un appel si la demande est complexe, ne jamais promettre une date sans vérifier l'agenda ».
-
-CAMILLE: La demande ?
-
-ANTOINE: Vous collez le courriel reçu et vous écrivez : « Prépare une réponse. » Claude rédige une réponse dans votre ton, avec vos vraies conditions.
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: Les chiffres et les dates, toujours. Et surtout : que Claude n'a pas inventé une règle qui n'existe pas dans votre fichier. Si un client demande quelque chose que vos conditions ne couvrent pas, la consigne devrait être de le signaler plutôt que d'improviser. Écrivez-le noir sur blanc dans la compétence.
-
-CAMILLE: Et le piège ?
-
-ANTOINE: Oublier de mettre à jour le fichier de référence quand vos tarifs changent. La compétence répétera fidèlement l'ancien tarif. Calcul : si vous avez trois saisons tarifaires, c'est au minimum trois mises à jour par année. Notez-les dans votre agenda.
-
-## Fonctionnalité 2, suite : enregistrer une compétence
-
-CAMILLE: Il y a aussi une façon de créer une compétence sans rien écrire, non ?
-
-ANTOINE: Oui, et c'est assez spectaculaire. Fait vérifié : sur Mac, dans Cowork, avec une offre Pro, Max, Ultra ou Équipe, vous pouvez enregistrer votre écran pendant que vous faites la tâche, environ dix minutes, et Claude en tire une compétence. Selon l'aide, la vidéo et le son ne sont pas conservés, mais des captures d'écran sont gardées dans la tâche Cowork.
-
-CAMILLE: Avec quelles restrictions ?
-
-ANTOINE: Fait vérifié : pas dans la discussion classique, pas sur Windows, pas sur l'offre gratuite ni sur Entreprise. Il faut accorder à l'application les permissions d'accessibilité et d'enregistrement d'écran de mac O S. Et l'aide est très claire : ne tapez ni mot de passe ni secret pendant l'enregistrement.
-
-CAMILLE: Un exemple ?
-
-ANTOINE: Hypothèse d'usage : votre routine mensuelle de classement des factures. Vous téléchargez les factures, vous les renommez selon un format date, fournisseur, montant, et vous les rangez dans les bons dossiers. Vous la faites une fois devant l'enregistrement, et Claude apprend la méthode.
-
-CAMILLE: Passons aux critères.
-
-ANTOINE: Maturité : disponible sur les offres grand public. Plateformes : web et bureau, Claude Code, Cowork, et les compléments Claude pour Excel, PowerPoint, Word et Outlook. L'enregistrement, lui, seulement sur Mac. Prix : inclus dans les offres, aucune limite chiffrée dans les pages consultées ; le prix des offres : prix non vérifié au moment de l'enregistrement.
-
-CAMILLE: Et la sécurité ? Parce que là, on parle de dossiers qu'on importe.
-
-ANTOINE: C'est le point le plus important. Fait vérifié, selon l'aide : une compétence peut contenir, ou demander à Claude d'installer, des logiciels tiers. Et Anthropic écrit que les risques les plus importants sont l'injection d'instructions malveillantes et l'exfiltration de données. La consigne officielle : n'installez des compétences que de sources de confiance, et relisez les fichiers et les connexions réseau avant d'activer.
-
-CAMILLE: Donc on ne télécharge pas la première compétence trouvée sur un forum.
-
-ANTOINE: Surtout pas. Et l'aide ajoute : ne mettez jamais de clé d'accès ou de mot de passe dans une compétence. Pour l'entraînement sur les données : information de sécurité non trouvée dans les sources publiques consultées.
-
-CAMILLE: Les limites ?
-
-ANTOINE: Fait vérifié : sans l'exécution de code, les compétences sont grisées. Les compétences personnelles ne suivent pas si vous migrez votre compte vers une offre Équipe ou Entreprise. Et le partage entre personnes est réservé aux offres Équipe et Entreprise. Sur les offres individuelles, chacun importe ses compétences dans son propre compte.
-
-CAMILLE: Le verdict ?
-
-ANTOINE: À tester, en commençant par une compétence que vous écrivez vous-même, sur une tâche répétitive et sans données sensibles. L'effort d'apprentissage est faible à moyen : la première compétence prend une demi-heure, les suivantes dix minutes.
-
-## L'astuce du jour : épingler vos outils
-
-CAMILLE: L'astuce du jour, rapide.
-
-ANTOINE: Si vous ouvrez souvent le même outil, épinglez-le. Fait vérifié : les outils connectés peuvent être épinglés à la barre latérale et au menu plus, et s'ouvrir sans écrire de demande. Pour les connecter, l'article renvoie au répertoire des connecteurs, dans la section des connecteurs interactifs.
-
-CAMILLE: Et pourquoi c'est utile ?
-
-ANTOINE: Parce que ça transforme Claude en point d'entrée unique. Hypothèse : si vous ouvrez votre liste de tâches Asana ou votre tableau Smartsheet depuis Claude le matin, vous êtes à une phrase de lui demander de les réorganiser. Le frottement disparaît.
-
-## Le flux de travail de la semaine : la revue du dimanche soir
-
-CAMILLE: Et maintenant, le flux de travail de la semaine, qui combine les deux fonctionnalités.
-
-ANTOINE: La revue hebdomadaire du dimanche soir. L'objectif : en quinze minutes, faire le point sur la semaine écoulée et préparer la suivante.
-
-CAMILLE: Étape un ?
-
-ANTOINE: Étape un : une compétence revue-hebdo, que vous écrivez une fois. Votre méthode : relire les tâches terminées, reporter celles qui ne le sont pas, choisir trois priorités pour la semaine, et repérer les rendez-vous qui demandent une préparation.
-
-CAMILLE: Étape deux ?
-
-ANTOINE: Étape deux : vous ouvrez votre outil de tâches à côté de la conversation, que ce soit Asana, monday point com ou Notion, et vous écrivez : « Fais ma revue hebdomadaire. » Claude applique votre méthode, et propose des modifications directement dans l'outil.
-
-CAMILLE: Étape trois ?
-
-ANTOINE: Étape trois : vous validez les modifications une par une, ou plutôt le plan d'ensemble, comme on l'a dit tout à l'heure. Et Claude met à jour les échéances et les priorités sous vos yeux.
-
-CAMILLE: Et le gain ?
-
-ANTOINE: Hypothèse : une revue faite à la main prend trente à quarante-cinq minutes, quand on la fait. Avec ce flux, on peut viser quinze minutes. Calcul : trente minutes gagnées par semaine, c'est environ deux heures par mois. Mais le vrai gain, à mon avis, c'est que la revue se fait enfin chaque semaine.
-
-CAMILLE: Et la vérification ?
-
-ANTOINE: Les trois priorités, c'est vous qui les choisissez. Claude propose, vous décidez.
-
-## Et Microsoft 365 Premium ?
-
-CAMILLE: Et du côté de Copilot avec Microsoft 365 Premium ?
-
-ANTOINE: Toujours la même situation que dans l'épisode quatre. Nous n'avons pas trouvé de nouveauté récente clairement confirmée pour l'offre Premium grand public dans les sources officielles. Une lettre d'information indépendante mentionne des annonces de Microsoft Ignite autour des applications Office dans Copilot, mais sans préciser les offres concernées. Incertitude, donc. On vérifie, et on vous en parle dès que c'est confirmé.
+ANTOINE: Bonjour et bienvenue dans Productiv'IA, l'émission qui vous fait découvrir des outils d'intelligence artificielle pour votre productivité personnelle, avec des cas pratiques à essayer le soir même.
+CAMILLE: Épisode cinq. Le fil conducteur du jour : laisser l'assistant faire davantage, sans jamais perdre le contrôle. Qu'il agisse dans votre navigateur, qu'il se souvienne de vous, qu'il travaille directement dans vos outils, et qu'il retouche vos textes au bon endroit.
+ANTOINE: La méthode, en deux phrases : on lit les pages officielles des éditeurs avant l'enregistrement, avec la date de lancement. Et ce qu'on n'a pas trouvé, on vous le dit.
+CAMILLE: Au programme, cinq éléments. Quatre nouveautés de Claude, sorties depuis juin. Claude dans Chrome, qui peut maintenant agir tout seul dans le navigateur. La mémoire partagée entre la discussion et Cowork, que vous pouvez lire et corriger. Les connecteurs interactifs, qui ouvrent l'outil complet dans la conversation. Et la retouche d'un brouillon sur place, au surligneur.
+ANTOINE: Puis une astuce Copilot dans Microsoft 365 : la vision, avec la caméra de votre téléphone, pour vous faire guider devant un appareil récalcitrant.
+CAMILLE: Pourquoi une astuce et pas une nouveauté Copilot ?
+ANTOINE: Parce que les nouveautés Copilot publiées ces dernières semaines sur les pages officielles de Microsoft visent surtout les comptes professionnels. Pour le grand public, rien de neuf qu'on ne vous ait pas déjà présenté. Plutôt qu'inventer, on vous montre un usage concret d'une fonction déjà incluse dans votre abonnement.
+
+## Claude dans Chrome : l'assistant qui agit dans le navigateur
+
+ANTOINE: Camille, première nouveauté. De quoi parle-t-on ?
+CAMILLE: De Claude dans Chrome, l'extension qui place Claude dans votre navigateur. Le vingt-six août deux mille vingt-six, Anthropic annonce sa disponibilité générale, sur toutes les offres payantes, donc Pro compris. L'offre gratuite n'est pas mentionnée.
+ANTOINE: Qu'est-ce qui change par rapport à la version d'essai ?
+CAMILLE: Claude peut désormais agir de lui-même dans le navigateur, au lieu de vous demander votre accord à chaque clic. Il lit et tape du texte, clique sur des liens, passe d'une page à l'autre, remplit des formulaires, et mène des tâches en plusieurs étapes sur plusieurs onglets. Le tout avec les comptes où vous êtes déjà connecté.
+ANTOINE: Agir tout seul, avec mes comptes ouverts, ça fait un peu peur.
+CAMILLE: C'est la bonne réaction. Voici ce qu'Anthropic décrit. Claude approuve automatiquement les actions qu'il juge sûres. Un classificateur de sécurité vérifie chaque action avant qu'elle soit exécutée, en la comparant à votre demande de départ : si l'action ne correspond pas à votre demande, elle est bloquée. Et des sondes analysent le contenu des pages pour repérer les tentatives d'injection, c'est-à-dire des instructions cachées dans une page pour détourner l'assistant. Si une attaque probable est détectée, Claude peut vous demander votre accord avant d'agir.
+ANTOINE: Et ça marche ?
+CAMILLE: Selon les évaluations d'Anthropic lui-même, avec ces protections, aucune attaque n'a réussi contre plusieurs de ses modèles, et le taux de réussite était de zéro virgule trois pour cent contre Claude Fable cinq. Anthropic écrit aussi que l'injection reste une cible mouvante. Ce sont les chiffres de l'éditeur, pas un test indépendant.
+ANTOINE: Et si je préfère valider chaque action ?
+CAMILLE: L'approbation automatique peut être désactivée dans les réglages. Côté limites : l'extension ne fonctionne pas sur les autres navigateurs basés sur Chromium, ni sur mobile pour l'instant. Pour travailler avec les fichiers de votre ordinateur ou d'autres applications, il faut l'application de bureau de Claude. Et vous pouvez poursuivre la conversation dans les applications de bureau, mobiles et web.
+ANTOINE: Le Canada ?
+CAMILLE: La page d'annonce ne précise pas de régions. Le Canada fait partie des régions prises en charge par Anthropic. Le prix de Pro en dollars canadiens n'a pas été vérifié au moment de l'enregistrement.
+
+## Claude dans Chrome, cas pratique : retourner un achat en ligne
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Vous avez acheté un casque d'écoute en ligne le mois dernier. Il ne vous convient pas. La fenêtre de retour se ferme bientôt, et la procédure du marchand compte six écrans : trouver la commande, choisir l'article, le motif, le mode de remboursement, l'étiquette d'expédition. Vous repoussez depuis deux semaines.
+ANTOINE: La demande exacte ?
+CAMILLE: « Sur le site du marchand, où je suis déjà connecté, ouvre mon historique de commandes. Trouve la commande du casque d'écoute passée en novembre. Lance une demande de retour pour cet article seulement, motif : ne correspond pas à mes attentes, remboursement sur le mode de paiement d'origine. Arrête-toi avant le bouton de confirmation finale, et montre-moi le récapitulatif : montant remboursé, frais éventuels, date limite d'envoi du colis. Ne modifie rien d'autre dans mon compte. »
+ANTOINE: Pourquoi insister sur « arrête-toi avant » ?
+CAMILLE: Parce que le classificateur compare chaque action à votre demande. Si votre demande dit de vous arrêter avant de confirmer, une confirmation ne correspond plus à la demande. Vous écrivez vous-même la limite. C'est votre meilleure protection.
+ANTOINE: Le résultat ?
+CAMILLE: Claude navigue d'écran en écran pendant que vous regardez, remplit les champs, puis s'arrête et vous présente le récapitulatif. Vous cliquez vous-même sur Confirmer.
+ANTOINE: La vérification ?
+CAMILLE: Trois points sur l'écran final, avant de confirmer : le bon article, le bon montant de remboursement, et les frais de retour. Puis, après confirmation, le courriel du marchand doit reprendre les mêmes chiffres.
+ANTOINE: Le piège ?
+CAMILLE: Lancer une tâche qui touche à de l'argent avec l'approbation automatique activée et une demande vague. « Occupe-toi de mon retour » laisse trop de place. Pour tout ce qui touche à un paiement, désactivez l'approbation automatique, ou au minimum écrivez où Claude doit s'arrêter. Autre piège : laisser l'extension travailler dans un onglet où un site douteux est ouvert. Fermez ce qui ne sert pas à la tâche.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, un retour repoussé jusqu'à rater la date limite. Après, cinq minutes : une demande précise, un récapitulatif relu, un clic.
+
+## Claude dans Chrome : pas à pas et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Installez l'extension Claude dans Chrome et connectez votre compte Pro. Commencez par une tâche sans argent ni envoi : par exemple, relever les heures d'ouverture et les conditions d'inscription de trois piscines municipales dans trois onglets, et les mettre dans un petit tableau. Observez comment Claude navigue. Ensuite seulement, passez à une démarche avec un formulaire, en écrivant toujours l'endroit où il doit s'arrêter.
+ANTOINE: Confidentialité ?
+CAMILLE: Claude utilise vos sessions ouvertes dans le navigateur. La page d'annonce ne détaille ni la conservation ni le stockage des pages lues. Information non trouvée dans les sources publiques consultées, au-delà des réglages généraux de votre compte Claude.
+ANTOINE: Verdict ?
+CAMILLE: À tester, en commençant par des tâches de consultation, et avec une limite écrite dans chaque demande.
+
+## La mémoire de Claude, partagée entre la discussion et Cowork
+
+ANTOINE: Deuxième nouveauté : la mémoire.
+CAMILLE: Le vingt-cinq août deux mille vingt-six, Anthropic annonce que la mémoire fonctionne entre la discussion et Cowork dans le nuage. Ce que Claude apprend de vous en discutant le suit quand vous lui confiez une tâche. Vous n'avez plus à vous répéter.
+ANTOINE: Pour quelles offres ?
+CAMILLE: La mémoire est activée par défaut pour les offres gratuite, Pro, Max et Ultra.
+ANTOINE: Et c'est quoi, cette idée de « vous décidez ce qu'il y a dedans » ?
+CAMILLE: Claude enregistre sa mémoire sous forme de rubriques séparées, au fil des conversations, plutôt que de résumer vos discussions après coup. Ces rubriques sont toutes visibles. Dans les Réglages, section « Your Claude », vous choisissez « Manage » à côté de « Your memory ». Tout est rangé sous « Topics », les rubriques. Vous en ouvrez une pour la lire, vous la modifiez avec l'icône d'édition, ou vous la supprimez.
+ANTOINE: On peut aussi lui parler directement ?
+CAMILLE: Oui. Dans une conversation, vous pouvez dire quoi retenir, quoi changer, quoi oublier. La mise à jour s'applique à votre conversation suivante.
+ANTOINE: Et les sujets délicats ?
+CAMILLE: Par défaut, Claude n'enregistre pas les sujets sensibles comme la santé, la politique ou la religion. Il faut activer une option pour les inclure. Et certaines informations, comme les numéros de pièces d'identité gouvernementales et les numéros de comptes financiers, ne sont jamais enregistrées.
+ANTOINE: Et les projets ?
+CAMILLE: Chaque projet a sa propre mémoire. Dans un projet, Claude utilise la mémoire du projet et votre mémoire générale, mais jamais celle des autres projets. Pour isoler complètement un projet, vous désactivez « Use account memory » sur la page du projet.
+
+## Mémoire, cas pratique : le grand ménage d'automne
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Vous utilisez Claude depuis des mois. Il croit encore que vous travaillez chez votre ancien employeur, il vous écrit des courriels trop formels, et il vous donne des montants en dollars américains. Et quand vous passez en Cowork pour préparer votre semaine, vous recommencez vos explications.
+ANTOINE: Première étape ?
+CAMILLE: Le ménage. Ouvrez les rubriques et lisez-les toutes. Supprimez celles qui sont périmées, comme l'ancien emploi. Corrigez celles qui sont presque justes.
+ANTOINE: Puis la demande exacte ?
+CAMILLE: Dans une nouvelle conversation : « Retiens ces préférences. Je travaille de huit heures à seize heures, du lundi au jeudi. Mes courriels sont en français, ton direct et cordial, sans formules ampoulées. Mes montants sont toujours en dollars canadiens. Le vendredi est réservé aux tâches personnelles. Oublie tout ce qui concerne mon ancien employeur. Puis résume-moi ce que tu as retenu. »
+ANTOINE: Le résultat ?
+CAMILLE: Claude confirme ce qu'il retient. Dans la conversation suivante, vous lancez une tâche Cowork : « Organise mes tâches de la semaine prochaine. » Et il place d'office les tâches personnelles le vendredi, sans que vous le répétiez.
+ANTOINE: La vérification ?
+CAMILLE: Retournez dans les rubriques : vos préférences doivent y apparaître, et l'ancien emploi doit avoir disparu. Puis faites un test simple dans une nouvelle conversation : « Combien coûterait un abonnement à cent vingt dollars par an, par mois ? » Vous devez voir des dollars canadiens.
+ANTOINE: Le piège ?
+CAMILLE: Croire que supprimer une conversation efface ce que Claude en a retenu. Ce n'est pas le cas : les souvenirs tirés d'une conversation restent, il faut les supprimer un par un dans les rubriques. Autre nuance : mettre la mémoire en pause garde les souvenirs existants, alors que la réinitialiser les efface définitivement. Et pour une question que vous ne voulez pas voir mémorisée, utilisez une conversation incognito, l'icône du fantôme, disponible sur toutes les offres.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, trois phrases de contexte au début de chaque demande. Après, dix minutes de ménage, et un assistant qui part de la bonne information.
+
+## Mémoire : pas à pas, limites et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Ouvrez les Réglages, puis « Your Claude », puis « Manage » à côté de « Your memory ». Lisez chaque rubrique. Supprimez une rubrique fausse, corrigez-en une. Puis dictez trois préférences de travail dans une conversation, et testez-les le lendemain dans Cowork. Si vous avez un projet délicat, par exemple vos impôts, désactivez « Use account memory » sur ce projet.
+ANTOINE: Une limite ?
+CAMILLE: L'import et l'export de la mémoire vers d'autres assistants existent, mais Anthropic les dit expérimentaux. Et la recherche dans les anciennes conversations est réservée aux offres payantes.
+ANTOINE: Une question qu'on nous posera sûrement : est-ce que la mémoire garde mes chiffres bancaires si je parle de mon budget ?
+CAMILLE: Les numéros de comptes financiers ne sont jamais enregistrés, selon Anthropic. Mais le reste de la conversation peut l'être. Pour une question d'argent que vous voulez garder pour vous, la conversation incognito reste le bon réflexe. Et rappel : on parle d'outils, pas de conseils financiers personnalisés.
+ANTOINE: Verdict ?
+CAMILLE: À tester. C'est gratuit, ça prend dix minutes, et ça améliore toutes vos demandes suivantes.
+
+## Les connecteurs interactifs : l'outil complet dans la conversation
+
+ANTOINE: Troisième nouveauté, les connecteurs interactifs.
+CAMILLE: Le dix novembre deux mille vingt-six, Anthropic annonce que les connecteurs interactifs peuvent ouvrir l'outil complet dans Claude. Jusqu'ici, vous aviez un petit aperçu en direct. Désormais, l'outil connecté s'ouvre à côté de la conversation, ou en plein écran.
+ANTOINE: Concrètement ?
+CAMILLE: Vous demandez à Claude de modifier une page, une ligne ou un fichier ouvert, et la modification apparaît dans l'outil au moment où Claude la fait. Vous approuvez ses actions comme pour n'importe quel connecteur. Vous pouvez aussi ouvrir un outil connecté directement, sans écrire de demande, et épingler vos outils favoris dans la barre latérale et dans le menu plus.
+ANTOINE: Quels outils ?
+CAMILLE: Anthropic parle d'un petit groupe pour commencer : Asana, Canva, Carta, Dropbox, monday point com, Smartsheet, Vercel et Webflow. L'article donne aussi des exemples avec Adobe, Box, Notion ou Confluence, sans confirmer le plein écran pour chacun. Figma et Shopify sont encore en préparation. Et ça ne fonctionne qu'avec les connecteurs qui le prennent en charge.
+ANTOINE: Pour qui ?
+CAMILLE: Toutes les offres, sur le web et dans l'application de bureau, en déploiement progressif. Une précision : la fonction arrive avec la nouvelle version de Claude, qui réunit discussion et Cowork. Elle n'apparaît donc qu'une fois votre compte passé à cette version. Et il vous faut évidemment un compte chez l'outil connecté.
+
+## Connecteurs interactifs, cas pratique : la maison prête pour l'hiver
+
+ANTOINE: La situation ?
+CAMILLE: Début décembre. La liste des tâches d'hiver est dans votre tête : pneus d'hiver, gouttières, filtre de la fournaise, tuyau d'arrosage à vider, pelle et sel à racheter, détecteurs de fumée à tester. Vous utilisez Asana pour organiser la maison, mais vous ne prenez jamais le temps de tout saisir.
+ANTOINE: La demande exacte ?
+CAMILLE: Avec le connecteur Asana branché, vous ouvrez votre projet « Maison » à côté de la conversation, puis : « Dans mon projet Maison, crée une section Hiver. Ajoute ces tâches : pose des pneus d'hiver, nettoyage des gouttières, changement du filtre de la fournaise, vidange du tuyau d'arrosage, achat de sel et d'une pelle, test des détecteurs de fumée. Répartis-les sur les trois prochaines fins de semaine, deux par fin de semaine, et ajoute à chacune une sous-tâche avec ce qu'il faut acheter. Ne touche à aucune autre section. »
+ANTOINE: Le résultat ?
+CAMILLE: Vous voyez les tâches apparaître dans le vrai tableau Asana, au fur et à mesure, à côté de la conversation. Vous approuvez les créations. Et si une date ne vous plaît pas, vous la changez vous-même dans l'outil, sans quitter Claude.
+ANTOINE: La vérification ?
+CAMILLE: Ouvrez Asana sur votre téléphone : les tâches doivent y être, avec les bonnes dates. Vérifiez surtout qu'aucune tâche existante n'a été déplacée ou modifiée.
+ANTOINE: Le piège ?
+CAMILLE: Oublier que vous travaillez dans votre vrai compte, pas dans une copie. Une modification approuvée est une modification réelle. Et pour la confidentialité, l'article d'Anthropic donne peu de détails sur le traitement des données. Information de sécurité non trouvée dans les sources publiques consultées, au-delà des approbations et des réglages du connecteur.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, des allers-retours entre deux fenêtres et une liste jamais saisie. Après, une demande, une relecture, et la liste prête en cinq minutes.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Ouvrez la page des connecteurs dans Claude, et regardez si un outil que vous utilisez déjà fait partie des connecteurs interactifs. Branchez-le, ouvrez-le à côté de la conversation, épinglez-le, et confiez-lui une seule petite modification à vérifier.
+ANTOINE: Verdict ?
+CAMILLE: À tester si vous utilisez déjà un des outils compatibles. Sinon, à surveiller, le temps que la liste s'allonge.
+
+## Retoucher un brouillon sur place, au surligneur
+
+ANTOINE: Quatrième nouveauté, plus discrète, mais qu'on utilise tous les jours.
+CAMILLE: Le douze juin deux mille vingt-six, Anthropic annonce qu'on peut surligner une partie d'un brouillon pour que Claude la modifie sur place. Quand Claude rédige un rapport, un plan ou une note, en discussion ou dans Cowork, le brouillon s'ouvre à côté de la conversation. Vous sélectionnez un passage, vous tapez la modification voulue, et Claude ne retouche que cet endroit. Le reste ne bouge pas.
+ANTOINE: Pourquoi c'est important ?
+CAMILLE: Parce qu'avant, demander « rends le deuxième paragraphe plus court » faisait souvent réécrire tout le texte, avec des changements que vous n'aviez pas demandés ailleurs. Il fallait tout relire.
+ANTOINE: Pour quelles offres ?
+CAMILLE: Les offres individuelles, donc Pro compris, ainsi que Team et Enterprise. Disponibilité générale.
+
+## Retouche sur place, cas pratique : la lettre de motivation
+
+ANTOINE: La situation ?
+CAMILLE: Vous postulez à un poste de coordination dans un organisme communautaire. Claude vous a aidé à rédiger une lettre de motivation. Elle est presque bonne, mais l'ouverture est banale, et le paragraphe sur votre expérience est trop long.
+ANTOINE: La demande exacte ?
+CAMILLE: Vous surlignez la première phrase et vous tapez : « Plus percutant, commence par une réalisation concrète : j'ai coordonné quarante bénévoles pour la collecte de denrées de l'an dernier. » Puis vous surlignez le paragraphe d'expérience : « Réduis à trois phrases, garde les chiffres, retire les adjectifs. »
+ANTOINE: Le résultat ?
+CAMILLE: Deux retouches ciblées. La conclusion, la formule de politesse et vos coordonnées restent exactement comme vous les aviez validées.
+ANTOINE: La vérification ?
+CAMILLE: Relisez les deux passages modifiés, et surtout vérifiez les chiffres : Claude ne doit rien avoir ajouté que vous n'avez pas fait. Puis jetez un œil rapide au reste, pour confirmer que rien n'a bougé.
+ANTOINE: Le piège ?
+CAMILLE: Lui laisser enjoliver votre parcours. Une lettre de motivation doit rester vraie : un recruteur peut vous poser une question sur chaque phrase en entrevue. Si une retouche invente une responsabilité ou un résultat, retirez-la.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, chaque correction relançait une relecture complète. Après, deux retouches en deux minutes, et la relecture se limite aux passages touchés.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Demandez à Claude un brouillon court, un mot pour une réunion de copropriété par exemple. Quand il s'ouvre à côté, surlignez une seule phrase et demandez un changement de ton. Comparez avant et après. La page d'Anthropic ne mentionne pas de limite particulière.
+ANTOINE: Verdict ?
+CAMILLE: À tester. C'est le genre de petite fonction qui change la façon de travailler.
+
+## Astuce Copilot : la vision, avec la caméra du téléphone
+
+ANTOINE: Place à l'astuce Copilot. Ce n'est pas une nouveauté : c'est une fonction déjà incluse dans votre abonnement Microsoft 365.
+CAMILLE: La vision dans Copilot. Vous partagez votre écran, sur Windows ou sur le web, ou votre caméra, dans l'application mobile Copilot, et Copilot voit ce que vous voyez. Elle est incluse dans Microsoft 365 Personnel, Famille et Premium, avec un compte Microsoft personnel.
+ANTOINE: Comment on la lance ?
+CAMILLE: La vision ne fonctionne que pendant une conversation vocale avec Copilot. Vous lancez une conversation vocale, puis vous touchez l'icône de la caméra sur mobile, ou la flèche de partage d'écran sur ordinateur. Le microphone doit rester ouvert.
+ANTOINE: Disponibilité au Canada, prix ?
+CAMILLE: Copilot est offert dans plus de cent soixante-dix marchés, et Microsoft n'exclut que la Chine continentale et les pays sous embargo. Le français figure parmi les langues des conversations vocales avec un compte personnel. Microsoft 365 Personnel coûte onze dollars cinquante canadiens par mois, Famille quatorze dollars cinquante, et Premium vingt-sept dollars canadiens par mois, ou deux cent soixante-dix dollars par an. Premium annonce une utilisation étendue de l'assistance visuelle, sans publier de quota précis sur la page.
+
+## Copilot Vision, cas pratique : enfin programmer le thermostat
+
+ANTOINE: La situation ?
+CAMILLE: Votre thermostat programmable a six boutons minuscules et un mode d'emploi perdu depuis longtemps. Il chauffe à vingt et un degrés toute la nuit. Vous voudriez dix-neuf degrés la nuit, et vingt et un le matin en semaine, de six heures à huit heures.
+ANTOINE: La demande exacte ?
+CAMILLE: Caméra ouverte, téléphone pointé vers le thermostat, vous dites : « Voici mon thermostat. Lis le modèle sur l'étiquette, puis guide-moi bouton par bouton pour programmer dix-neuf degrés la nuit, et vingt et un degrés de six heures à huit heures du matin, du lundi au vendredi. Attends que je te dise que c'est fait avant de passer à l'étape suivante. »
+ANTOINE: Le résultat ?
+CAMILLE: Copilot vous guide à voix haute, une étape à la fois, en regardant l'écran du thermostat avec vous. Il peut mettre en évidence une partie de l'image, mais attention : la vision explique, elle n'agit pas. C'est vous qui appuyez sur les boutons.
+ANTOINE: La vérification ?
+CAMILLE: Faites défiler le programme sur l'écran du thermostat jour par jour, et comparez avec ce que vous vouliez. Et le lendemain matin, regardez la température à six heures quinze.
+ANTOINE: Le piège ?
+CAMILLE: Une étiquette mal lue, avec un mauvais modèle, et des instructions qui ne correspondent pas à votre appareil. Si les étapes décrites ne collent pas à ce que vous voyez, arrêtez, et cherchez le guide officiel du fabricant pour votre modèle exact. Autre réflexe : ne filmez rien de personnel en arrière-plan, comme du courrier ou des documents.
+ANTOINE: Et côté confidentialité ?
+CAMILLE: Selon Microsoft, chaque conversation avec la vision est indépendante : Copilot ne réutilise pas les images d'une conversation précédente. L'audio et la vidéo sont conservés temporairement, pour que vous puissiez donner votre avis à Microsoft, puis supprimés après quarante-huit heures. Les transcriptions écrites des conversations vocales, elles, sont conservées comme vos conversations écrites dans l'application.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, une soirée à chercher un mode d'emploi en ligne, et un thermostat qu'on finit par laisser tel quel. Après, dix minutes, et une facture de chauffage qui peut baisser. Une précision : on ne vous promet aucun montant d'économie.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Choisissez l'appareil qui vous résiste : le thermostat, la minuterie du four, la sauvegarde de votre routeur. Ouvrez l'application Copilot, lancez une conversation vocale, touchez la caméra, et demandez à être guidé étape par étape, en lui disant d'attendre votre signal entre deux étapes. Verdict : à tester, pour les abonnés Personnel, Famille et Premium.
 
 ## Conclusion
 
-CAMILLE: On récapitule ?
-
-ANTOINE: Vos applications s'ouvrent dans Claude : Notion, Confluence, Box, Canva, Adobe, Asana et d'autres, en entier, avec Claude qui travaille dedans après votre approbation. Toutes les offres, web et bureau. À tester, en validant d'abord le plan d'ensemble plutôt que chaque clic.
-
-CAMILLE: Les compétences personnalisées : votre méthode écrite une fois, que Claude réapplique toute seule. À tester, avec vos propres compétences, et jamais celles d'une source inconnue.
-
-ANTOINE: Le pas à pas pour ce soir : un, dans les réglages, activez l'exécution de code et la création de fichiers. Deux, demandez à Claude de vous aider à écrire une compétence pour une tâche que vous faites chaque semaine. Trois, importez-la dans Personnaliser, Compétences. Quatre, testez-la avec trois demandes formulées différemment.
-
-CAMILLE: Et demain, on parle de la mémoire de Claude : ce qu'il retient de vous, comment le vérifier, et comment l'utiliser à votre avantage.
-
-ANTOINE: Toutes nos sources sont dans la description de l'épisode. Merci de nous avoir écoutés. À demain dans Productiv'IA !
+ANTOINE: On récapitule les verdicts.
+CAMILLE: Claude dans Chrome, qui agit dans le navigateur : à tester, en commençant par de la consultation et avec une limite écrite. La mémoire partagée entre la discussion et Cowork : à tester, avec un ménage des rubriques. Les connecteurs interactifs : à tester si votre outil est compatible, sinon à surveiller. La retouche sur place : à tester. Et la vision de Copilot, en astuce : à tester devant votre prochain appareil récalcitrant.
+ANTOINE: Le fil rouge du jour : plus l'assistant en fait, plus votre demande doit dire où il s'arrête. Et plus il se souvient, plus il vaut la peine de vérifier ce qu'il a retenu.
+CAMILLE: Votre devoir : dix minutes ce soir dans les rubriques de la mémoire de Claude. C'est le réglage qui améliore toutes les autres demandes.
+ANTOINE: Les sources officielles sont dans la description de l'épisode. On se retrouve demain matin vers six heures.
+CAMILLE: Merci de votre écoute, et à demain sur Productiv'IA.

@@ -6,7 +6,7 @@
   python3 outils/purge.py garder   <emission> <num> -> l'auditeur garde l'épisode (plus jamais proposé)
   python3 outils/purge.py supprimer <emission> <num> -> retire le MP3 et la page de partage, marque l'épisode « supprime », régénère flux et pages
 
-<emission> : coffre-fort ou productivia. L'entrée reste dans episodes.json (numérotation et historique préservés) ;
+<emission> : coffre-fort, productivia ou dealia. L'entrée reste dans episodes.json (numérotation et historique préservés) ;
 build_feed.py ignore les entrées marquées « supprime ». Les scripts et sources texte sont conservés.
 """
 import json, os, subprocess, sys
@@ -19,6 +19,8 @@ EM = {
                         build=['python3', 'outils/build_feed.py', '.', BASE]),
     'productivia': dict(dossier=os.path.join(RACINE, 'productivia'), indent=1, nom="Productiv'IA", base=BASE + '/productivia',
                         build=['python3', 'outils/build_feed.py', '.', BASE + '/productivia']),
+    'dealia': dict(dossier=os.path.join(RACINE, 'dealia'), indent=1, nom="Deal'IA", base=BASE + '/dealia',
+                        build=['python3', 'outils/build_feed.py', '.', BASE + '/dealia']),
 }
 JOURS = 5
 

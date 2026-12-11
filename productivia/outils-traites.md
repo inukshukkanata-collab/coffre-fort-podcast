@@ -1,40 +1,61 @@
 # Outils déjà traités dans Productiv'IA
 
-Une ligne par outil : épisode, date de la nouveauté, verdict. Ne pas re-présenter un outil sauf nouveauté réelle ; les « À SURVEILLER » sont à revérifier (ouverture d'une préversion, prix publié, etc.).
+Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents effacés). Une ligne par élément : épisode, date de la nouveauté, verdict. Ne pas re-présenter un élément ni une astuce ; les « À SURVEILLER » sont à revérifier.
 
-| Épisode | Outil (éditeur) | Nouveauté | Date | Verdict | À suivre |
-|---|---|---|---|---|---|
-| 1 | Amazon Quick Docs (AWS) | Docs AI-native, agent en modifications suivies | 2026-11-30 | À SURVEILLER | Ouverture de la préversion en décembre ; offres incluses ; Sheets et Slides en janvier 2027 |
-| 1 | Gemini Notebook API et serveur MCP (Google) | 7 outils MCP pour carnets et sources | ≤ 2026-11-19 | À TESTER (profils techniques) | Disponibilité générale, prix, Workspace, confidentialité |
-| 1 | Capture OneNote / Copilot Notebooks sur Windows (Microsoft) | Capture des réunions Zoom, Webex, Meet | fin nov. 2026 | À TESTER avec licence / PAS PRIORITAIRE sinon | Contradiction sur la conservation de l'audio ; fin de la bêta Insiders |
-| 1 | Claude Whiteboards et Sheets (Anthropic) | Tableau blanc et tableur dans Claude | 2026-11-10 | À TESTER | Claude Meetings (« bientôt disponible ») |
-| 1 | Contrôle d'entraînement de l'historique de recherche (Google) | Réglage de confidentialité | 2026-11-30 | (point confidentialité) | Déploiement effectif |
-| 2 | Capacités proactives d'AWS Quick (AWS) | Relances proactives préparées dans votre style | 2026-11-30 | À SURVEILLER | Accès hors préversion, prix, offres incluses |
-| 2 | Installer comme application (Anthropic) | Artefacts installés comme apps Mac / Windows | 2026-11-24 | À TESTER | Fin de la bêta, sécurité des permissions |
-| 2 | Serveurs MCP et CLI de Google Workspace (Google) | GA, paliers d'utilisation, contrôles d'administration | 2026-11-24 | À TESTER | Keep MCP ; obligation au 1er février 2027 ; facturation au 1er avril 2027 |
-| 2 | En bref : fiches Gemini Notebook ; fichiers et compétences des connecteurs Claude ; récapitulatif mensuel Claude | Nouveautés modestes | 2026-11-24 | (en bref) | — |
-| 3 | Personal Finance dans Claude (Anthropic) | Comptes reliés via Plaid, lecture seule, questions sur son argent | 2026-11-05 | À TESTER (É.-U.) / À SURVEILLER (Canada, France) | Ouverture hors des États-Unis |
-| 3 | Cowork dans chaque conversation Claude (Anthropic) | Tâches complètes, dossiers locaux, fichiers Excel avec formules, tâches planifiées | 2026-09-16 | À TESTER | — |
-| 3 | Copilot dans Excel avec Microsoft 365 Premium (Microsoft) | Budgets, tendances ; compétence de nettoyage des données (oct., offre incertaine) | 2026-10 | À TESTER (abonnés) / PAS PRIORITAIRE (seule raison) | Liste exacte des fonctions grand public ; Copilot Code pour Premium (« plus tard cette année ») |
-| 3 | Point confidentialité : sujets sensibles dans la mémoire de Claude | Réglage | 2026-08-25 | (point confidentialité) | — |
-| 4 | Claude Docs, Slides et Design dans les conversations (Anthropic) | Documents, présentations, visuels ; exports Word, PowerPoint, PDF, Google | 2026-09-16 | À TESTER | — |
-| 4 | Claude Duet (Anthropic) | Agent proactif, briefing, validation avant action | 2026-10-21 | À SURVEILLER (Canada, France) | Ouverture au Canada ; fin de la préversion |
-| 4 | Astuce : modifier un brouillon sur place (Anthropic) | Surligner pour ne modifier qu'un passage | 2026-06-12 | (astuce) | — |
-| 5 | Applications ouvertes en entier dans Claude (Anthropic) | Notion, Confluence, Box, Canva, Adobe… à côté de la conversation, Claude travaille dedans | 2026-11-10 | À TESTER | Figma, Harvey, Shopify ; mobile |
-| 5 | Compétences personnalisées de Claude (Anthropic) | Compétences importées en zip ou enregistrées à l'écran (Mac) | 2026-10-30 | À TESTER | Enregistrement sur Windows |
-| 6 | Mémoire de Claude en sujets, recherche, mémoire par projet (Anthropic) | Sujets modifiables, révision en arrière-plan, exclusions | 2026-07-10 / 2026-08-25 | À TESTER | — |
-| 6 | Rappels de pause et heures calmes (Anthropic) | Bien-être : rappels, heures calmes, récapitulatif | 2026-07-09 | À TESTER | Fin de la bêta ; suppression des anciens récapitulatifs dès le 7 déc. |
-| 6 | Astuce : canal de mise à jour de Claude Desktop (Anthropic) | Stable / Dernière version | 2026-11-17 | (astuce) | — |
-| 7 | Tâches dans Gemini (Google) | Mode Tâche gratuit dans 6 pays dont le Canada ; appels, textos, paiements aux É.-U. | 2026-11-17 | À TESTER (Canada) / À SURVEILLER (avancé, France) | Fonctions avancées au Canada |
-| 7 | Sites interactifs dans Gemini Notebook (Google) | « make me a site » à partir des sources | 2026-11-16 | À TESTER | Mobile ; mise à jour automatique |
-| 7 | En bref : Live Dictation et Space dans ChatGPT (OpenAI) | Source secondaire | 2026-11-18 / 2026-11-20 | (en bref, à vérifier) | Lire les notes de version officielles |
-| 8 | Claude pour Apple Watch (Anthropic) | Conversations vocales, cartes d'autorisation, agenda en lecture | 2026-12-01 | À TESTER (watchOS 26) | Langues prises en charge ; création d'événements ; conservation de l'audio |
-| 8 | En bref : nouvelle apparence de Claude Mobile ; temps passé dans le récapitulatif (Anthropic) | Nouveautés modestes | 2026-11-20 / 2026-12-01 | (en bref) | Android |
-| 8 | Utilisation de l'ordinateur par Gemini pour Mac (Google) | Tâches sur fichiers locaux, applications et web | 2026-11-19 | À SURVEILLER | Ouverture au Canada, en français ; prix en CAD |
-| 9 | Researcher dans Copilot (Microsoft) | Remplace Deep Research ; rapports sourcés ; réservé à Premium | nov. 2026 (page) | À TESTER (Premium) | Quotas ; fichiers personnels ; Researcher dans Word |
-| 9 | Office dans Copilot et Code (Microsoft) | Word, Excel, PowerPoint dans l'app Copilot ; création d'apps | 2026-09-25 / 2026-11 | À SURVEILLER | Disponibilité grand public au Canada ; préversion Code pour Premium |
-| 10 | Approfondissement : tâches planifiées de Claude (Anthropic) | Six nouveaux cas : veille d'emploi, briefing, classement Drive, leçon d'espagnol, abonnements, rappels de produits | 2026-09-16 (rappel) | À TESTER (inchangé) | Exécutions manquées ; notifications ; dossiers locaux sur Pro |
-| 11 | Copilot dans Word : mode Édition, réécriture, aperçu avant approbation (Microsoft) | Volet en mode Édition par défaut ; mode Conversation seulement | 2026-07 (page) | À TESTER (Premium) | Mode Édition pour Personnel et Famille ; français |
-| 11 | Sélecteur de modèle dans Copilot pour Word (Microsoft) | Modèles OpenAI ou Claude, niveaux de raisonnement | 2026-07 (page) | À SURVEILLER | Disponibilité grand public |
-| 12 | Approfondissement : compétences personnalisées de Claude (Anthropic) | Six nouveaux cas : guide de style, tuteur de devoirs, contacts avec script, club de lecture, reçus d'impôt, rendez-vous médical | 2026-10-30 (rappel) | À TESTER (inchangé) | Compléments Microsoft 365 sur Pro ; limites de taille |
-| 13 | Approfondissement : Claude Docs et Slides (Anthropic) | Commentaires @Claude, onglets, graphiques, mode présentation ; six nouveaux cas | 2026-09-16 (rappel) | À TESTER (inchangé) | Importation de fichiers existants ; notes de l'orateur ; photos dans Slides |
+| Épisode | Élément (éditeur) | Offre | Nouveauté | Date | Verdict | À suivre |
+|---|---|---|---|---|---|---|
+| 1 | Cowork dans chaque conversation, avec tâches planifiées (Anthropic) | Claude Pro | Discussion et Cowork fusionnés ; tâches dans le nuage ; tâches planifiées | 2026-09-16 | À TESTER | Prix en CAD ; fin du déploiement progressif |
+| 1 | Copilot Cowork pour les comptes personnels (Microsoft) | Microsoft 365 Premium | Délégation : documents, OneDrive, courriels, agenda, tâches planifiées, navigateur (préversion, É.-U. et Canada) | Pages d'aide sept.-nov. 2026 (date exacte non publiée) | À TESTER (abonnés Premium) | Date de lancement ; quotas ; fin de la préversion ; migration de Copilot Tasks |
+| 1 | Lecture des pièces jointes Gmail (Anthropic) | Claude Pro | Le connecteur Gmail télécharge et lit les pièces jointes (PDF, Office) | 2026-11-12 | À TESTER | Types de fichiers et taille maximale |
+| 1 | Tâches dans Gemini, gratuites (Google) | Gratuit (Canada inclus) | Tâches en arrière-plan et routines planifiées sans abonnement | 2026-11-17 | À TESTER (utilisateurs de Gmail) | Français ; fonctions réservées aux États-Unis |
+| 2 | Claude pour Outlook, disponibilité générale (Anthropic) | Claude Pro (offres payantes) | Complément Outlook : tri, résumés cités, brouillons non envoyés, créneaux | 2026-11-17 | À TESTER (Microsoft 365) / À SURVEILLER (comptes Outlook.com) | Compatibilité des comptes personnels Outlook.com ; lecture des PDF |
+| 2 | Envoi et récupération de fichiers dans les applications connectées (Anthropic) | Claude Pro | Envoyer un fichier vers une application connectée et en enregistrer depuis elle (bêta) | 2026-11-24 | À TESTER | Liste des applications compatibles ; écrasement ; fin de la bêta |
+| 2 | Modules iCloud Mail et agenda iCloud (OpenAI) | ChatGPT, toutes offres dont gratuite | Courriels, boîte de réception, horaire, modification d'événements via mot de passe pour application | 2026-10-27 | À TESTER (utilisateurs d'iCloud) | Rappels et Contacts autonomes ; connecteur iCloud officiel chez Claude ou Copilot |
+| 3 | Installer un artefact comme application (Anthropic) | Toutes offres dont Pro | Artefact installé sur Mac ou Windows, permissions une à une (bêta) | 2026-11-24 | À TESTER | Fin de la bêta ; conservation des données des applications |
+| 3 | Claude Design intégré à Claude (Anthropic) | Toutes offres dont Pro | Design devient un type d'artefact ; export PDF, PPTX, Google Slides ; site séparé fermé le 14 déc. | 2026-12-01 | À TESTER | Historique des versions |
+| 3 | Claude pour Apple Watch (Anthropic) | Toutes offres dont Pro | Conversations vocales depuis la montre, approbations par cartes | 2026-12-01 | À TESTER (propriétaires de montre) | Langues prises en charge ; création de rappels |
+| 4 | Connecteur Microsoft 365 pour comptes personnels (Anthropic) | Free, Pro, Max, Ultra | Outlook.com/Hotmail/Live/MSN : courriel, calendrier, OneDrive, outils d'écriture avec approbation | 2026-11-02 | À TESTER | Compatibilité du complément Claude pour Outlook avec Outlook.com (toujours ouverte) ; pièces jointes en écriture |
+| 4 | Claude Sheets (Anthropic) | Pro et offres payantes (bêta) | Tableur intégré : onglets, formules, formule écrite en mots, import/export xlsx et CSV | 2026-11-10 | À TESTER | Export PDF ; données en direct ; fin de la bêta |
+| 4 | Claude Whiteboards (Anthropic) | Pro et offres payantes (bêta) | Tableau blanc partagé, dictée, organisation en étapes, conversion en document ou présentation | 2026-11-10 | À SURVEILLER | Contexte des applications connectées ; import de tableaux ; fin de la bêta |
+| 4 | Claude pour Google Docs, Sheets et Slides (Anthropic) | Pro et offres payantes (bêta) | Module complémentaire : panneau latéral, lecture du fichier ouvert, modifications sur place | 2026-10-06 | À TESTER (utilisateurs de Google) | Fin de la bêta ; fichiers Office sans conversion |
+| 5 | Claude dans Chrome, disponibilité générale et actions autonomes (Anthropic) | Offres payantes dont Pro | Agit seul dans le navigateur (approbation automatique désactivable), plusieurs onglets, classificateur et sondes anti-injection | 2026-08-26 | À TESTER | Conservation des pages lues ; sites bloqués par défaut ; arrivée sur mobile |
+| 5 | Mémoire partagée discussion et Cowork, rubriques modifiables (Anthropic) | Free, Pro, Max, Ultra | Mémoire suivie dans Cowork ; rubriques (Topics) à lire, modifier, supprimer ; sujets sensibles exclus par défaut | 2026-08-25 | À TESTER | Fin du statut expérimental de l'import/export |
+| 5 | Connecteurs interactifs : outil complet dans Claude (Anthropic) | Toutes offres (web, bureau) | Outil ouvert à côté ou en plein écran, modifications en direct, épinglage | 2026-11-10 | À TESTER (outil compatible) / À SURVEILLER | Liste des connecteurs compatibles (Figma, Shopify à venir) ; confidentialité |
+| 5 | Retoucher un brouillon sur place (Anthropic) | Offres individuelles dont Pro, Team, Enterprise | Surligner un passage d'un brouillon, Claude ne modifie que ce passage | 2026-06-12 | À TESTER | — |
+| 6 | Copilot Code, préversion (Microsoft) | Microsoft 365 Premium (et Pro), Windows Insiders, É.-U. et Canada | Décrire un outil, Copilot le construit sur le PC (dossier choisi, bac à sable, demandes avant Internet/commandes/suppressions) | 2026-12-04 | À TESTER (Premium + Insider) / À SURVEILLER | Sortie hors programme Insider ; Personnel et Famille ; quotas ; français |
+| 6 | Claude Docs, disponibilité générale (Anthropic) | Toutes offres dont Free et Pro | Documents vivants : questions, commentaires de Claude, onglets, mention @Claude, partage lien/courriel, export Word/PDF/Markdown/Google Docs | 2026-10-08 | À TESTER | Graphiques rafraîchis automatiquement ; suivi des modifications |
+| 6 | Utilisation de l'ordinateur en arrière-plan sur Mac (Anthropic) | Pro et Max (bêta) | Claude utilise les applications Mac dans des fenêtres en arrière-plan ; accord par application ; captures enregistrées | 2026-09-02 | À TESTER (tâche non sensible) | Windows ; fin de la bêta ; conservation des captures |
+| 6 | Navigateur intégré de Cowork (Anthropic) | Pro, Max, Ultra | Navigateur propre à Claude dans le panneau latéral, import de témoins site par site, connexions persistantes | 2026-08-26 | À TESTER | Effacement des connexions ; liste des sites bloqués |
+| 6 | Partage par lien d'une conversation de projet (Anthropic) | Pro et Max (bêta) | Lien en lecture seule, lecteur connecté, sans pièces jointes | 2026-11-13 | À SURVEILLER | Retrait et expiration des liens ; pièces jointes |
+| 7 | Cartes de quiz, de traduction et de lien sur mobile (Anthropic) | Free, Pro, Max, Team | Cartes du web dans les applications iPhone et Android ; carte de lien : icône seule, texte écrit par Claude, confirmation avant ouverture | 2026-11-24 | À SURVEILLER | Fin du déploiement ; langues des cartes de traduction |
+| 7 | Gemini dans Android Auto : courriel et agenda (Google) | Gratuit (pays où Android Auto et Gemini sont offerts) | Résumer, marquer d'une étoile, vérifier la boîte, reprogrammer un événement à la voix | 2026-12-01 | À TESTER (conducteurs Android) | Confirmation explicite pour le Canada ; Gemini Live sur Android Auto |
+| 8 | Mode vocal avec outils connectés et nouvelles langues dont le français (Anthropic) | Toutes offres (Free : Haiku et un outil) | Opus/Sonnet/Haiku en vocal, Gmail, Google Agenda, Google Docs, Slack, recherche web ; transcription conservée, audio supprimé | 2026-07-23 | À TESTER | Fin de la bêta des langues ; approbation avant action |
+| 8 | Reflect (bilan mensuel), rappels de pause et heures calmes (Anthropic) | Free, Pro, Max, Ultra (bêta) | Bilan d'usage (thèmes, heure de pointe, temps estimé) si mémoire activée ; rappels de pause ; heures calmes non bloquantes ; objectifs (Pro+) | 2026-07-09 | À TESTER | Effet des heures calmes sur notifications et tâches planifiées |
+| 8 | Claude Science dans Claude (Anthropic) | Pro, Max, Ultra (bêta), ordinateur | Plugins d'analyse : code exécuté, figures, tableaux, Reviewer ; plugins sciences de la vie | 2026-12-02 | À SURVEILLER | Fin de la bêta ; compatibilité avec la nouvelle version des projets |
+
+## Astuces déjà présentées (compléments quand il manque de nouveautés)
+| Épisode | Outil | Astuce / cas concret |
+|---|---|---|
+| 1 | Researcher (Copilot, Microsoft 365 Premium) | Rapport sourcé sur les démarches d'un déménagement interprovincial |
+| 2 | Analyst (Copilot, Microsoft 365 Premium) | Analyser trois mois de transactions CSV téléchargées à la main : catégories, récurrents, hausses |
+| 2 | Copilot dans Outlook (Personnel, Famille, Premium) | Résumer le fil de la copropriété et rédiger la réponse |
+| 3 | Projets (Claude Pro) | Projet dédié à une réclamation d'assurance habitation, fiche avant chaque appel |
+| 3 | Copilot dans Excel, PowerPoint et OneNote (Personnel, Famille, Premium) | Budget, présentation et itinéraire d'un voyage en famille |
+| 4 | Copilot dans Word (Personnel, Famille, Premium) | Lettre formelle pour contester des frais sur une facture |
+| 5 | Vision dans Copilot (Personnel, Famille, Premium) | Caméra du téléphone pour se faire guider dans la programmation d'un thermostat |
+| 7 | Recherche (Claude Pro) | Rapport sourcé sur les documents d'un voyage en voiture aux États-Unis avec enfants, sources officielles exigées |
+| 7 | Création d'images dans Copilot (Microsoft 365 Premium) | Illustration sans texte pour une affiche de collecte de jouets, texte ajouté dans Word |
+| 7 | Compétences (Claude, toutes offres) | Créer en discutant une compétence de bilan de budget mensuel à partir d'un CSV téléchargé à la main |
+| 8 | Discuter avec un document dans Word (Copilot, Personnel, Famille, Premium) | Questions sur une police d'assurance auto avec passages cités avant le renouvellement |
+| 8 | Images dans Claude (toutes offres dont Pro) | Photos des reçus des Fêtes mises en tableau trié par date limite de retour, « à vérifier » au lieu de deviner |
+
+## Pistes pour les prochains épisodes (non traitées, à revérifier)
+- ChatGPT : Live Dictation (18 nov. 2026, toutes offres, mondial) — vérifier s'il fait mieux que la dictée de Claude ; verrouillage de conversations (oct. 2026).
+- Claude : Claude Data (10 nov. 2026, offres payantes) si un connecteur grand public est confirmé ; Claude Motion (8 oct. 2026, Team/Enterprise seulement) ; page Plugins unique (20 nov. 2026, mineur). La connexion automatique (1er déc. 2026) exige un administrateur : offres organisation.
+- Claude Duet : États-Unis seulement (à revérifier pour le Canada). Personal Finance : banques américaines seulement.
+- Copilot Premium : nouveautés grand public de Word, Excel, PowerPoint, Outlook de moins de 6 mois ; aperçus audio OneDrive si le français arrive.
+- Perplexity : Computer inclus chaque semaine dans Pro (25 nov. 2026) — équivalent Cowork (écarté ép. 7 pour cette raison).
+- Claude : migration des styles en compétences (date non publiée) ; MCP elicitation (24 nov. 2026, Pro).
+- Gemini : utilisation de l'ordinateur sur Mac (États-Unis seulement au 19 nov. 2026).
+- Copilot dans Excel : « Record a skill » (page du 2 déc. 2026, en déploiement) — vérifier l'inclusion dans Microsoft 365 Premium avant d'en parler.
+- Claude : intégration QuickBooks (8 déc. 2026, États-Unis seulement) — revérifier pour le Canada.

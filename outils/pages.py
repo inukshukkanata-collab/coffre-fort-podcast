@@ -20,9 +20,21 @@ EMISSIONS = {
         autre=('Productiv\'IA', 'productivia/index.html')),
     'productivia': dict(
         nom="Productiv'IA", cover='cover.jpg', noindex=True,
-        resume="Chaque jour, jusqu'à cinq nouveaux outils d'IA pour la productivité personnelle, présentés "
-               "à travers des cas d'usage concrets. Sources officielles, faits vérifiés, aucun prix inventé.",
+        resume="Chaque jour, une fonctionnalité de Claude Pro et une de Copilot dans Microsoft 365 Premium, "
+               "avec des cas pratiques complets. Sources officielles, prix au Canada, aucun prix inventé.",
         couleurs='--fond:#14102a;--carte:#1d1838;--bord:#2e2752;--accent:#f6a07a;--texte:#eee;--doux:#b3abd0',
+        autre=('Coffre-Fort', '../index.html')),
+    'dealia': dict(
+        nom="Deal'IA", cover='cover.jpg', noindex=True,
+        resume="Chaque matin, des outils d'IA récents présentés à travers des cas concrets pour le capital-investissement, "
+               "les banquiers d'affaires, les administrateurs et les PDG de PME du lower mid market au Canada.",
+        couleurs='--fond:#0b1622;--carte:#132233;--bord:#1f3448;--accent:#d8b45a;--texte:#eee;--doux:#9fb2c4',
+        autre=('Coffre-Fort', '../index.html')),
+    'derriere-lecran': dict(
+        nom="Derrière l'écran", cover='cover.jpg', noindex=True,
+        resume="Comment les réseaux sociaux sont conçus pour capter l'attention des ados, et ce qu'ils leur font vraiment. "
+               "Une experte et un ado qui défend son usage, chaque affirmation sourcée.",
+        couleurs='--fond:#120a26;--carte:#1c1436;--bord:#2e2450;--accent:#ff6080;--texte:#eee;--doux:#b5aed0',
         autre=('Coffre-Fort', '../index.html')),
 }
 
@@ -75,7 +87,7 @@ def carte(e, d, base, prefixe, cochable):
 
 
 def build_pages(site, base, cle, eps, durees, racine):
-    """site : dossier de l'émission ; base : son URL publique ; cle : 'coffre-fort' ou 'productivia' ;
+    """site : dossier de l'émission ; base : son URL publique ; cle : 'coffre-fort', 'productivia', 'dealia' ou 'derriere-lecran' ;
     durees : {num: secondes} ; racine : chemin relatif du dossier vers la racine du dépôt ('' ou '../')."""
     em = EMISSIONS[cle]
     base = base.rstrip('/')

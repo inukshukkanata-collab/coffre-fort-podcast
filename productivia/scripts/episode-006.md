@@ -1,318 +1,164 @@
-# Productiv'IA — Épisode 6 : Ce que Claude retient de vous, et le temps que vous lui donnez
-
-*Podcast quotidien : chaque jour, de nouvelles fonctionnalités d'IA pour la productivité personnelle, avec des cas pratiques, analysées à partir de sources officielles.*
-*Animateurs : Antoine et Camille. Enregistré le 1er décembre 2026. Sources : voir `sources/episode-006.md`.*
-
----
+# Productiv'IA, épisode 6 : Copilot fabrique vos petits outils, Claude rédige des documents vivants et travaille en arrière-plan sur votre Mac
 
 ## Ouverture
 
-ANTOINE: Bonjour et bienvenue dans Productiv'IA. Je suis Antoine.
-
-CAMILLE: Et moi, Camille. Aujourd'hui, on parle d'une fonctionnalité que beaucoup d'entre vous utilisent sans le savoir : la mémoire de Claude.
-
-ANTOINE: Elle a beaucoup changé cette année. Elle est passée d'un simple résumé quotidien à une liste de sujets que vous pouvez lire, corriger et supprimer, avec une recherche dans vos anciennes conversations. Et bien utilisée, elle vous fait gagner du temps à chaque échange.
-
-CAMILLE: Dans la seconde partie, on parle du revers de la médaille : le temps qu'on passe avec l'IA. Claude propose maintenant des rappels de pause et des heures calmes. On vous dit à quoi ça sert, et ce que ça ne fait pas.
-
-ANTOINE: Comme toujours : sources officielles, et nos étiquettes à voix haute, fait vérifié, déclaration de l'éditeur, résultat indépendant, calcul, hypothèse, incertitude.
-
-CAMILLE: Petite précision d'honnêteté : dans l'épisode trois, on avait glissé en trente secondes le réglage des sujets sensibles, et dans l'épisode deux, le récapitulatif mensuel. Aujourd'hui, on va beaucoup plus loin, avec des cas pratiques complets, parce que c'est là que se trouve le vrai gain de productivité.
-
-## Fonctionnalité 1 : la mémoire de Claude, en sujets modifiables
-
-CAMILLE: Alors, Antoine, commençons par les dates.
-
-ANTOINE: Fait vérifié, selon les notes de version officielles. Le dix juillet deux mille vingt-six : la mémoire devient un ensemble d'entrées individuelles, classées, que Claude lit et met à jour pendant vos conversations. Ça remplace l'ancien résumé quotidien. Le vingt-cinq août : la mémoire fonctionne à la fois dans la discussion et dans Cowork en ligne, tout ce que Claude retient apparaît sous forme de « sujets » dans les réglages, et chaque sujet peut être modifié ou supprimé.
-
-CAMILLE: Et qui y a accès ?
-
-ANTOINE: Fait vérifié, selon l'aide : la mémoire est activée par défaut sur les offres gratuite, Pro, Max et Ultra, sur le web, le bureau et le téléphone. Sur Équipe et Entreprise, c'est le propriétaire de l'organisation qui décide. Et pour les organisations créées depuis le trente et un octobre, elle est activée par défaut pour les membres, sauf si elle avait été désactivée auparavant.
-
-CAMILLE: Et la recherche dans les anciennes conversations ?
-
-ANTOINE: C'est une fonction voisine. Fait vérifié : la recherche dans vos conversations passées est réservée aux offres payantes, Pro, Max, Ultra, Équipe et Entreprise. Elle couvre vos conversations hors projet, et les conversations de chaque projet.
-
-CAMILLE: Comment ça se remplit, cette mémoire ?
-
-ANTOINE: Fait vérifié : de deux façons. Soit au fil des conversations, quand Claude repère quelque chose d'utile, soit quand vous lui dites explicitement « retiens ceci ». Et sur Pro, Max et Ultra, une révision en arrière-plan relie les notes qui vont ensemble, fusionne les doublons, et déplace les lignes périmées sous une rubrique « Historique ». L'aide précise que cette révision « n'ajoute pas de nouveaux faits ».
-
-CAMILLE: Donc on peut aller voir ce qu'il sait de nous.
-
-ANTOINE: Exactement, et c'est notre premier conseil. Le chemin : Réglages, puis Votre Claude, ou Mémoire dans l'ancienne présentation. Vous y trouvez la liste des sujets, et vous pouvez corriger ou supprimer chacun.
-
-CAMILLE: Premier cas pratique ?
-
-ANTOINE: Premier cas : arrêter de se répéter. La situation : chaque fois que vous demandez un courriel à Claude, vous devez préciser que vous vouvoyez vos clients, que vous signez avec votre prénom, que vous travaillez en français du Québec et que vous détestez les formules du genre « J'espère que ce message vous trouve bien ».
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous tapez ces consignes à chaque fois, ou vous corrigez le brouillon après coup. Hypothèse : une ou deux minutes perdues par demande, plusieurs fois par jour.
-
-CAMILLE: Et après ? La demande exacte ?
-
-ANTOINE: Une seule fois, vous écrivez : « Retiens mes préférences pour tous mes courriels : vouvoiement des clients, tutoiement des collègues, français du Québec, signature avec mon prénom seulement, pas de formule d'introduction creuse, trois paragraphes maximum. »
-
-CAMILLE: Et qu'est-ce qu'on obtient ?
-
-ANTOINE: Claude enregistre ces préférences comme un sujet. Ensuite, quand vous demandez « réponds à ce courriel du fournisseur », il applique vos règles sans que vous les rappeliez.
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: Allez dans les réglages et lisez le sujet créé. Vérifiez qu'il a bien compris, par exemple qu'il n'a pas noté « tutoiement de tout le monde ». Puis testez avec un vrai courriel.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Les préférences contradictoires qui s'accumulent. Si un jour vous dites « sois plus formel » pour un cas particulier, Claude peut le retenir comme une règle générale. D'où l'intérêt de relire la mémoire de temps en temps. On y revient dans le flux de travail de la semaine.
-
-CAMILLE: Deuxième cas ?
-
-ANTOINE: Deuxième cas : retrouver une conversation perdue. La situation : il y a deux mois, vous aviez comparé avec Claude trois forfaits de téléphone cellulaire, avec un tableau et une recommandation. Votre contrat arrive à échéance, et vous ne retrouvez plus cette conversation.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous faites défiler votre historique, vous essayez des mots-clés dans la barre de recherche, et souvent, vous refaites tout le travail.
-
-CAMILLE: Et après ?
-
-ANTOINE: Avec la recherche dans les conversations activée, vous demandez simplement : « Retrouve la conversation où on avait comparé des forfaits cellulaires, rappelle-moi le tableau et la recommandation, puis mets-la à jour avec cette nouvelle offre. » Et vous collez la nouvelle offre.
-
-CAMILLE: Comment ça marche, techniquement ?
-
-ANTOINE: Fait vérifié : l'aide indique que la recherche utilise une technique de récupération dans vos conversations, ce qu'on appelle en anglais R A G. Concrètement, Claude va chercher les passages pertinents de vos anciens échanges et s'appuie dessus.
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: Que les prix et conditions de l'époque sont encore valables. Claude retrouve ce que vous aviez trouvé il y a deux mois, pas les prix d'aujourd'hui. Pour un abonnement, revérifiez toujours sur le site du fournisseur.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Il est double. Un : la recherche ne fonctionne que si le réglage est activé, dans Réglages, Votre Claude, « Rechercher et consulter les conversations ». Deux : elle ne voit pas tout. Fait vérifié : les conversations où vous avez utilisé les comptes bancaires reliés de Personal Finance, dont on parlait dans l'épisode trois, sont exclues. Et les conversations incognito ne sont ni mémorisées ni recherchables.
-
-CAMILLE: Un quatrième cas, pour ceux qui cherchent un emploi ?
-
-ANTOINE: Oui. La situation : vous postulez à plusieurs offres par semaine, et pour chaque lettre de motivation, vous devez redonner à Claude votre parcours, vos réalisations chiffrées, le type de poste visé et ce que vous ne voulez plus faire.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous collez votre curriculum vitae dans chaque nouvelle conversation, avec un paragraphe d'explications. Et à chaque fois, il faut corriger les mêmes approximations.
-
-CAMILLE: Et après ?
-
-ANTOINE: Vous créez un projet « Recherche d'emploi », vous y déposez votre curriculum vitae, et vous écrivez : « Retiens pour ce projet : je vise des postes de coordination de projets dans le secteur communautaire, en hybride, à Ottawa ou Gatineau. Mes trois réalisations principales sont celles du curriculum vitae. Je ne veux plus de poste de vente. N'invente jamais une compétence que je n'ai pas. » Ensuite, pour chaque offre, vous collez l'annonce et vous demandez : « Prépare la lettre. »
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: Que chaque réalisation citée est vraie, avec les bons chiffres et les bonnes dates. Une lettre de motivation qui gonfle un résultat, ça se découvre à l'entrevue. Et vérifiez le nom de l'organisme et du poste, parce qu'à force de recycler, on finit par envoyer une lettre avec le nom de l'employeur précédent.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Laisser la mémoire générale se remplir de détails de cette recherche, qui seront obsolètes dans trois mois. C'est justement pour ça qu'on la cantonne au projet.
-
-## Fonctionnalité 1, suite : projets, confidentialité et sujets sensibles
-
-CAMILLE: Troisième cas : la mémoire par projet.
-
-ANTOINE: Oui, c'est sans doute le cas le plus puissant. Fait vérifié : chaque projet a sa propre mémoire. Et sur la page du projet, un interrupteur « Utiliser la mémoire du compte » permet de décider si le projet profite aussi de votre mémoire générale.
-
-CAMILLE: La situation ?
-
-ANTOINE: Vous préparez un voyage de trois semaines au Portugal en famille. Il y a les vols, les hébergements, les envies de chacun, les contraintes : votre fille est végétarienne, votre père marche difficilement, et vous voulez éviter les journées de plus de deux heures de route.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, soit tout est dans une seule interminable conversation qui devient ingérable, soit vous recommencez à expliquer le contexte à chaque nouvelle conversation.
-
-CAMILLE: Et après ?
-
-ANTOINE: Vous créez un projet « Portugal juillet ». Dans la première conversation, vous écrivez : « Retiens pour ce projet : six personnes, une végétarienne, un grand-père qui marche peu, pas plus de deux heures de route par jour, budget hébergement de deux cents dollars par nuit maximum. » Ensuite, chaque nouvelle conversation dans le projet part de ce contexte : une pour les hébergements, une pour les restaurants, une pour l'itinéraire jour par jour.
-
-CAMILLE: Et l'intérêt de désactiver la mémoire du compte dans ce projet ?
-
-ANTOINE: Hypothèse d'usage : si votre mémoire générale contient surtout des éléments professionnels, vous n'avez pas besoin qu'ils polluent la planification du voyage. Et inversement, les détails familiaux restent dans le projet.
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: Les réservations elles-mêmes, évidemment : Claude peut proposer un hôtel, mais les prix et les disponibilités se vérifient sur le site de l'hôtel. Et de temps en temps, demandez : « Qu'est-ce que tu as retenu pour ce projet ? » pour vérifier qu'il n'y a pas d'erreur.
-
-CAMILLE: Parlons confidentialité. Qu'est-ce que Claude ne retient pas ?
-
-ANTOINE: C'est important. Fait vérifié : par défaut, les sujets sensibles ne sont pas mémorisés. L'aide cite la santé, l'origine ethnique, les croyances religieuses, les opinions politiques, l'identité de genre, et d'autres du même ordre. Il faut activer volontairement « Inclure les sujets sensibles dans la mémoire » pour qu'ils le soient.
-
-CAMILLE: Et il y a des choses qui ne sont jamais retenues ?
-
-ANTOINE: Oui. Fait vérifié : même si vous le demandez, Claude ne mémorise jamais les numéros de pièces d'identité gouvernementales, les antécédents judiciaires, les numéros de comptes financiers, ni le statut d'immigration.
-
-CAMILLE: C'est notre petit point finances de la semaine.
-
-ANTOINE: Exactement. Vous pouvez parler de votre budget avec Claude, mais n'essayez pas de lui faire retenir votre numéro de compte pour gagner du temps : il ne le fera pas, et c'est tant mieux. Hypothèse : si vous voulez qu'il se souvienne de votre situation financière générale, formulez-la sans identifiants. Par exemple : « Retiens que je rembourse une hypothèque et que je cotise chaque mois à un compte d'épargne libre d'impôt. »
-
-CAMILLE: Et si je veux avoir une conversation sans que rien ne soit retenu ?
-
-ANTOINE: Deux options. Fait vérifié : la première, désactiver la mémoire pour une seule conversation, avec le menu plus, puis Mémoire, avant d'envoyer le premier message. La conversation reste dans votre historique et reste recherchable, mais elle n'alimente pas la mémoire. La seconde, la conversation incognito, avec l'icône du fantôme : rien n'est mémorisé ni recherché.
-
-CAMILLE: Un exemple concret de conversation sans mémoire ?
-
-ANTOINE: Le cadeau surprise. La situation : vous partagez votre ordinateur, ou simplement votre compte Claude, avec votre conjoint, et vous préparez une fête surprise pour ses cinquante ans. Si Claude retient « prépare une fête surprise pour les cinquante ans de Marc », il risque de le mentionner dans une autre conversation au pire moment.
-
-CAMILLE: Et la parade ?
-
-ANTOINE: Avant le premier message, menu plus, Mémoire, désactivé. Vous pouvez organiser la liste d'invités, le menu et le discours, la conversation reste dans votre historique pour y revenir, mais rien n'entre dans la mémoire. Hypothèse prudente : la conversation reste visible dans l'historique, donc si vous partagez le compte, c'est l'incognito qu'il vous faut, ou un compte séparé.
-
-CAMILLE: Le même raisonnement vaut pour un sujet délicat.
-
-ANTOINE: Exactement : une question de santé pour un proche, une situation conflictuelle au travail, un projet de démission. Vous profitez de l'aide de Claude sans que le sujet colore ensuite toutes vos conversations.
-
-CAMILLE: Et quand on supprime une conversation, on supprime ce que Claude en a retenu ?
-
-ANTOINE: Non, et c'est un point à connaître. Fait vérifié : supprimer une conversation ne supprime pas les entrées de mémoire qui en ont été tirées. Il faut supprimer les sujets eux-mêmes. Les lignes retirées sont conservées jusqu'à trente jours, et peuvent être restaurées si vous contactez le support dans les quatorze jours. Et la mémoire est incluse dans l'export de vos données.
-
-CAMILLE: Et dans Cowork, la mémoire change quelque chose ?
-
-ANTOINE: Oui, et c'est un cas pratique en soi. Fait vérifié : depuis le vingt-cinq août, la mémoire est partagée entre la discussion et Cowork quand Cowork travaille en ligne. Hypothèse d'usage : si Claude sait déjà que vos factures se classent par année puis par fournisseur, une tâche Cowork qui range vos téléchargements appliquera ce classement sans que vous le répétiez.
-
-CAMILLE: Avec une réserve ?
-
-ANTOINE: Fait vérifié : les sessions Cowork locales, celles qui travaillent sur les dossiers de votre ordinateur, n'utilisent pas la mémoire. Donc pour une tâche sur vos fichiers locaux, redonnez les consignes, ou mieux, mettez-les dans une compétence, comme on l'expliquait hier.
-
-CAMILLE: Avant les critères, une clarification. Mémoire et recherche dans les conversations, ce n'est pas la même chose ?
-
-ANTOINE: Non, et c'est souvent confondu. La mémoire, ce sont des notes courtes, des sujets, que Claude garde en permanence et que vous pouvez lire dans les réglages. La recherche, c'est la capacité d'aller fouiller dans le texte complet de vos anciennes conversations quand vous le demandez, ou quand c'est utile.
-
-CAMILLE: Donc la mémoire, c'est le carnet de notes, et la recherche, c'est les archives.
-
-ANTOINE: Exactement. Et les deux se règlent séparément, dans Réglages, Votre Claude : « Générer la mémoire à partir des conversations » pour la première, « Rechercher et consulter les conversations » pour la seconde. Fait vérifié : on y trouve aussi « Mettre la mémoire en pause » et « Réinitialiser la mémoire ». Attention, la réinitialisation est définitive, et elle efface aussi les mémoires de projets.
-
-CAMILLE: Donc on y réfléchit à deux fois.
-
-ANTOINE: Plutôt que de tout réinitialiser, supprimez les sujets un par un. C'est plus long, mais vous gardez ce qui fonctionne.
-
-CAMILLE: Passons aux critères, rapidement.
-
-ANTOINE: Maturité : disponible. Plateformes : web, bureau, téléphone. Dans Cowork, la mémoire est partagée avec la discussion seulement quand Cowork travaille en ligne ; les sessions Cowork locales ne l'utilisent pas. Prix : inclus ; la recherche dans les conversations demande une offre payante. Le prix des offres : prix non vérifié au moment de l'enregistrement.
-
-CAMILLE: Et l'entraînement des modèles ?
-
-ANTOINE: Information de sécurité non trouvée dans les sources publiques consultées, pour ce qui est spécifique à la mémoire. Sur Entreprise, l'aide précise que la mémoire est chiffrée au repos, et que les propriétaires ne peuvent pas lire la mémoire de chaque membre.
-
-CAMILLE: Le verdict ?
-
-ANTOINE: À tester, ou plutôt à reprendre en main. La mémoire est probablement déjà active chez vous. Le vrai gain, c'est de la relire, de la corriger, et de l'alimenter volontairement avec vos préférences.
-
-## Fonctionnalité 2 : rappels de pause et heures calmes
-
-CAMILLE: Deuxième fonctionnalité, plus inattendue : Claude qui vous dit de faire une pause.
-
-ANTOINE: Fait vérifié : le neuf juillet deux mille vingt-six, les notes de version annoncent « Temps et concentration », avec des rappels de pause facultatifs et des heures calmes. Dans la nouvelle présentation, ça se trouve dans Réglages, puis Bien-être.
-
-CAMILLE: Qui y a accès ?
-
-ANTOINE: Fait vérifié : en bêta, sur les offres gratuite, Pro, Max et Ultra. On le règle sur le web ou dans l'application de bureau, et ça s'applique partout, y compris sur le téléphone.
-
-CAMILLE: Et ça fonctionne comment ?
-
-ANTOINE: Deux réglages. Les rappels de pause : vous choisissez combien de temps d'utilisation par jour avant un petit rappel. Le rappel peut être arrêté, repoussé ou ignoré. Les heures calmes : vous choisissez les jours, l'heure de début et l'heure de fin. Si vous ouvrez Claude pendant ces heures, un rappel s'affiche, avec un bouton « Continuer ».
-
-CAMILLE: Donc ce n'est pas un blocage.
-
-ANTOINE: Exactement. Fait vérifié : l'aide le dit en toutes lettres, ce n'est « pas un verrou ». Et c'est séparé de vos limites d'utilisation.
-
-CAMILLE: Pourquoi en parler dans un podcast de productivité ?
-
-ANTOINE: Parce que la productivité, ce n'est pas seulement aller plus vite. Hypothèse, mais beaucoup d'entre nous l'ont vécu : avec un assistant aussi disponible, on peut passer deux heures à peaufiner un document qui était déjà bon au bout de vingt minutes. Le rappel de pause est un garde-fou contre ce perfectionnisme.
-
-CAMILLE: Premier cas pratique ?
-
-ANTOINE: Premier cas : le soir et le week-end. La situation : vous êtes travailleur autonome, et vous vous surprenez à ouvrir Claude à vingt-trois heures pour « juste vérifier une chose » sur un dossier client. Et vous y êtes encore à minuit et demi.
-
-CAMILLE: La mise en place ?
-
-ANTOINE: Dans Réglages, Bien-être, vous activez les heures calmes du lundi au vendredi de vingt et une heures à sept heures, et toute la journée le dimanche. Si vous ouvrez Claude pendant ces heures, le rappel s'affiche. Vous pouvez continuer, mais vous le faites consciemment.
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: Que les heures calmes ne tombent pas sur un moment où vous avez vraiment besoin de Claude, par exemple une tâche planifiée que vous consultez le dimanche matin. Ajustez après une semaine.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Cliquer « Continuer » par réflexe. Hypothèse : au bout de quelques jours, le rappel devient invisible. Si c'est votre cas, changez les horaires : un rappel qui surprend fonctionne mieux qu'un rappel attendu.
-
-CAMILLE: Deuxième cas ?
-
-ANTOINE: Deuxième cas : la journée de rédaction. La situation : vous avez un rapport à rendre, et vous travaillez avec Claude toute la journée. Le soir, vous avez mal aux yeux et l'impression d'avoir tourné en rond.
-
-CAMILLE: La mise en place ?
-
-ANTOINE: Un rappel de pause après, par exemple, une heure et demie d'utilisation dans la journée. Quand il apparaît, vous en profitez pour vous lever, et vous revenez avec une seule question : « Qu'est-ce qui manque vraiment à ce rapport ? »
-
-CAMILLE: Et l'avertissement ?
-
-ANTOINE: Fait vérifié : les rappels peuvent compter le temps où Claude est affiché à l'écran, même dans une autre fenêtre. Donc si vous laissez Claude ouvert en permanence, le rappel arrivera plus tôt que prévu. Ce n'est pas un défaut, c'est à savoir.
-
-CAMILLE: Et le récapitulatif mensuel, qui est au même endroit ?
-
-ANTOINE: Oui, on l'avait mentionné dans l'épisode deux, quand il est sorti de bêta. Fait vérifié : dans Réglages, Bien-être, puis Réfléchir. Il montre vos sujets du mois, votre jour le plus actif, votre heure de pointe et quelques observations. Il demande que la mémoire soit activée, et il n'est pas offert sur Équipe et Entreprise.
-
-CAMILLE: Et l'usage pratique ?
-
-ANTOINE: Une fois par mois, regardez votre heure de pointe. Hypothèse : si elle tombe à vingt-deux heures, vos heures calmes sont peut-être mal réglées. Et un point de conservation : fait vérifié, à partir du sept décembre deux mille vingt-six, Anthropic indique pouvoir supprimer les récapitulatifs des mois précédents. Si vous tenez à ceux de cette année, faites des captures d'écran avant cette date.
-
-CAMILLE: Les critères ?
-
-ANTOINE: Maturité : bêta. Plateformes : réglage sur web et bureau, effet partout. Prix : inclus, sans supplément mentionné. Sécurité et confidentialité : information de sécurité non trouvée dans les sources publiques consultées, l'article ne dit rien sur la collecte du temps d'utilisation. Limites : pas un verrou, et pas sur Équipe ni Entreprise.
-
-CAMILLE: Le verdict ?
-
-ANTOINE: À tester, surtout si vous utilisez Claude plusieurs heures par jour. C'est gratuit, ça prend deux minutes à régler, et ça se désactive aussi vite.
-
-## L'astuce du jour : choisir son canal de mise à jour
-
-CAMILLE: L'astuce du jour, pour ceux qui utilisent l'application de bureau.
-
-ANTOINE: Fait vérifié : le dix-sept novembre, Anthropic a ajouté un choix de canal de mise à jour pour Claude sur Mac et Windows. « Stable », par défaut, avec moins de mises à jour et plus de tests. Ou « Dernière version », avec environ une mise à jour par jour.
-
-CAMILLE: Où ça se trouve ?
-
-ANTOINE: Réglages, Application de bureau, Canal de mise à jour. Toutes les offres. Mais pas sur Linux, pas pour les installations du Microsoft Store, et pas sur les ordinateurs gérés par un service informatique.
-
-CAMILLE: Lequel choisir ?
-
-ANTOINE: Pour la plupart des gens, Stable. Fait vérifié, et c'est le piège : si vous passez à « Dernière version » puis revenez à Stable, l'application ne revient pas en arrière. Vous ne recevez plus de mises à jour stables, y compris les correctifs de sécurité urgents, tant qu'une version stable plus récente n'est pas sortie.
-
-## Le flux de travail de la semaine : l'audit de mémoire en quinze minutes
-
-CAMILLE: Le flux de travail de la semaine.
-
-ANTOINE: L'audit de mémoire en quinze minutes, à faire une fois par mois. Étape un : ouvrez Réglages, Votre Claude, et lisez la liste des sujets. Supprimez ce qui est faux ou périmé, comme un ancien emploi ou un projet terminé.
-
-CAMILLE: Étape deux ?
-
-ANTOINE: Étape deux : dans une conversation, demandez : « D'après ce que tu sais de moi, quelles sont mes préférences de rédaction, mes projets en cours et mes contraintes ? Signale tout ce qui te paraît contradictoire. » Corrigez ce qui ne va pas.
-
-CAMILLE: Étape trois ?
-
-ANTOINE: Étape trois : ajoutez volontairement ce qui vous ferait gagner du temps. Votre façon de structurer un compte rendu, vos outils, vos horaires. Avec la formule : « Retiens que… ».
-
-CAMILLE: Étape quatre ?
-
-ANTOINE: Étape quatre : regardez votre récapitulatif mensuel et ajustez vos heures calmes si nécessaire.
-
-CAMILLE: Et le gain ?
-
-ANTOINE: Calcul, sur une hypothèse : si une mémoire bien tenue vous évite une minute de consignes sur dix demandes par jour ouvrable, ça fait environ dix minutes par jour, soit plus de trois heures par mois pour vingt jours ouvrables. Ce n'est pas mesuré, mais l'ordre de grandeur montre que quinze minutes d'audit mensuel sont rentables.
+ANTOINE: Bonjour et bienvenue dans Productiv'IA, l'émission qui vous fait découvrir des outils d'intelligence artificielle pour votre productivité personnelle, avec des cas pratiques à essayer le soir même.
+CAMILLE: Épisode six. Le fil conducteur du jour : l'assistant qui fabrique, et l'assistant qui travaille pendant que vous faites autre chose. Il fabrique un petit logiciel sur mesure, il fabrique un document que vous partagez, et il travaille dans vos applications ou dans son propre navigateur pendant que vous gardez la main sur votre ordinateur.
+ANTOINE: La méthode, en deux phrases : on lit les pages officielles des éditeurs avant l'enregistrement, avec la date de lancement. Et ce qu'on n'a pas trouvé, on vous le dit.
+CAMILLE: Au programme, cinq nouveautés. On commence par Microsoft, avec Copilot Code, arrivé en préversion il y a trois jours à peine. Puis quatre nouveautés de Claude : Claude Docs, les documents vivants. L'utilisation de l'ordinateur en arrière-plan sur Mac. Le navigateur intégré de Cowork. Et le partage d'une conversation de projet par un simple lien.
+ANTOINE: Cinq vraies nouveautés aujourd'hui, donc pas d'astuce de rattrapage. Et une bonne nouvelle pour les abonnés de Microsoft 365 Premium au Canada : la première vous concerne directement.
+
+## Copilot Code : décrire un outil, et Copilot le fabrique sur votre PC
+
+ANTOINE: Camille, Copilot Code. De quoi parle-t-on ?
+CAMILLE: D'un nouvel onglet dans l'application Copilot pour Windows. Le quatre décembre deux mille vingt-six, l'équipe Copilot de Microsoft a annoncé sur le blogue Windows Insider que Copilot Code est disponible en préversion. Le principe : vous décrivez en français courant l'outil dont vous rêvez, et Copilot le construit sur votre ordinateur.
+ANTOINE: Un outil, c'est-à-dire quoi, concrètement ?
+CAMILLE: Microsoft donne ses propres exemples : un carnet de suivi de lectures, un tableau de bord des dépenses de la semaine, un petit site web pour une fête de quartier avec un formulaire d'inscription, ou un script qui range votre dossier Téléchargements dans des dossiers par mois. Vous pouvez aussi partir d'un tableur, d'un P D F ou d'un dossier existant que vous lui donnez.
+ANTOINE: Et je dois savoir programmer ?
+CAMILLE: Non, c'est tout l'intérêt. Copilot vous pose des questions pour préciser votre besoin, puis vous montre un aperçu en direct quand c'est possible. Le code reste consultable en un clic, si vous êtes curieux. Il y a trois modes : interactif, le mode par défaut, un mode plan, et un mode automatique. Et vous pouvez choisir le modèle : un modèle d'Anthropic, un modèle d'OpenAI, ou le choix automatique.
+ANTOINE: Qui y a droit ?
+CAMILLE: C'est là qu'il faut être précis. Il faut faire partie du programme Windows Insider, être aux États-Unis ou au Canada, et se connecter avec un compte Microsoft personnel abonné à Microsoft 365 Premium. La page mentionne aussi une formule appelée Pro. Les formules Personnel et Famille ne sont pas mentionnées. Côté entreprise, ça passe par un programme séparé.
+ANTOINE: Et le prix ?
+CAMILLE: Pas de supplément annoncé : c'est inclus dans Premium et consomme votre allocation d'usage de l'intelligence artificielle. Microsoft ne donne pas de chiffre précis sur cette limite. Au Canada, Premium coûte vingt-sept dollars canadiens par mois, ou deux cent soixante-dix dollars canadiens par an, selon la page canadienne de Microsoft.
+ANTOINE: Et la sécurité ? Un assistant qui écrit et lance du code sur mon PC…
+CAMILLE: Microsoft décrit plusieurs garde-fous. Copilot travaille dans le dossier de projet que vous choisissez. Par défaut, il vous demande avant d'aller ailleurs sur le disque, avant d'utiliser Internet, avant de lancer une commande et avant de supprimer un fichier. Un bac à sable, c'est-à-dire un espace isolé, est activé par défaut pour les projets locaux. Les projets et les conversations sont enregistrés sur votre ordinateur et peuvent être exportés. Et Microsoft écrit lui-même que Copilot peut se tromper : testez ce qu'il construit.
+
+## Copilot Code, cas pratique : le suivi des garanties de la maison
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Prenons Martine, un exemple fictif. Elle a un dossier rempli de factures en P D F : le lave-vaisselle, la laveuse, le portable des enfants, la souffleuse à neige. Chaque fois qu'un appareil tombe en panne, elle se demande s'il est encore sous garantie, et elle passe une demi-heure à fouiller.
+ANTOINE: La demande exacte ?
+CAMILLE: Elle ouvre Copilot, onglet Code, et écrit : « Crée une petite application sur mon ordinateur pour suivre les garanties de mes appareils. Pars des factures du dossier Factures maison que je t'indique. Pour chaque appareil, relève le nom, le magasin, la date d'achat, le prix et la durée de garantie si elle figure sur la facture. Calcule la date de fin de garantie. Affiche un tableau trié par date de fin, avec en rouge celles qui finissent dans les trois prochains mois. Ne supprime et ne déplace aucun fichier. Pas d'accès à Internet. Pose-moi tes questions avant de commencer. »
+ANTOINE: Et ensuite ?
+CAMILLE: Copilot lui demande par exemple quoi faire quand la durée de garantie n'est pas sur la facture. Elle répond : « Laisse la case vide et marque à vérifier ». Puis il construit l'outil, et elle voit l'aperçu : un tableau avec ses appareils et une colonne de dates de fin.
+ANTOINE: La vérification ?
+CAMILLE: Elle prend trois factures au hasard et compare : la date d'achat, le prix, la durée. Elle vérifie le calcul d'une date de fin à la main. Et pour les cases marquées à vérifier, elle va voir la garantie du fabricant, parce qu'une facture ne dit pas toujours tout.
+ANTOINE: Le piège ?
+CAMILLE: Il y en a deux. D'abord, croire que l'outil sait tout : une garantie prolongée achetée à part, ou une garantie légale, n'est pas forcément sur la facture. Ensuite, la tentation de cliquer sur « autoriser » à chaque question sans lire. Si Copilot demande à accéder à Internet ou à supprimer un fichier alors que vous ne l'avez pas demandé, refusez et demandez pourquoi.
+ANTOINE: Avant, après ?
+CAMILLE: Avant, une demi-heure de fouille à chaque panne. Après, un tableau qui s'ouvre en quelques secondes, et une soirée pour le construire. Et tout reste sur l'ordinateur de Martine.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Si vous êtes abonné à Premium et inscrit au programme Insider, mettez à jour l'application Copilot depuis le Microsoft Store, version cent cinquante-sept ou plus récente. Connectez-vous avec votre compte personnel, choisissez Code dans la barre de gauche. Le premier lancement télécharge environ trois cents mégaoctets, une seule fois. Puis décrivez un petit outil, avec un dossier précis et vos interdits écrits noir sur blanc. Verdict : à tester, si vous êtes abonné Premium et inscrit au programme Insider. Pour tous les autres, à surveiller, en attendant une sortie plus large.
+
+## Claude Docs : les documents vivants
+
+ANTOINE: On passe à Claude. Camille, Claude Docs.
+CAMILLE: Claude Docs est sorti de la phase bêta le huit octobre deux mille vingt-six, et Anthropic l'a rendu disponible sur toutes les offres, y compris l'offre gratuite. Donc évidemment dans Pro. Anthropic parle de documents vivants : Claude rédige un document avec vous et avec les personnes que vous invitez.
+ANTOINE: Quelle différence avec une réponse dans la conversation que je copie dans Word ?
+CAMILLE: Le document vit à part, dans l'onglet Artefacts de votre compte. Claude vous pose d'abord des questions de clarification, puis rédige, et laisse des commentaires dans la marge pour expliquer ses choix. Ensuite vous avez trois façons de modifier. Vous cliquez et vous tapez directement, comme dans un traitement de texte, avec enregistrement automatique. Vous demandez une modification dans la conversation. Ou vous sélectionnez un passage, vous ajoutez un commentaire en mentionnant Claude, et il répond dans le fil du commentaire et fait la modification.
+ANTOINE: Et on peut organiser un long document ?
+CAMILLE: Oui, avec des onglets, comme les sections d'un cahier. Claude peut aussi ajouter des graphiques, des schémas ou des chronologies. Attention : ils ne se mettent pas à jour tout seuls, il faut lui demander de les rafraîchir.
+ANTOINE: Le partage ?
+CAMILLE: Sur Pro, vous partagez par lien, et vous pouvez aussi inviter par courriel. Il y a trois niveaux : lecture, commentaire, ou modification. Les personnes qui modifient peuvent aussi exporter. Point important : pour ouvrir un document partagé, il faut un compte Claude. Les personnes qui arrivent par lien ne peuvent que lire.
+ANTOINE: Et l'export ?
+CAMILLE: En Word, en P D F, en Markdown, ou vers Google Docs. Et Claude Slides peut transformer un document en présentation.
+ANTOINE: Le Canada et le prix ?
+CAMILLE: Le Canada fait partie des régions prises en charge par Anthropic. Claude Docs est inclus, sans supplément mentionné, mais il compte dans les limites d'usage de votre offre. Le prix de Pro en dollars canadiens n'a pas été vérifié au moment de l'enregistrement.
+
+## Claude Docs, cas pratique : le guide de la maison pour les vacances des Fêtes
+
+ANTOINE: Le cas pratique, de saison j'imagine.
+CAMILLE: Exactement. Exemple fictif : Karim part dix jours dans sa famille pendant les Fêtes. Sa voisine Sophie va passer tous les deux jours : nourrir le chat, arroser les plantes, ramasser le courrier, vérifier le chauffage. Chaque année, Karim lui laisse trois post-it et un long texto, et chaque année Sophie l'appelle pour demander où est la litière.
+ANTOINE: La demande exacte ?
+CAMILLE: Dans Claude, il tape barre oblique docs, puis : « Rédige un guide de la maison pour ma voisine qui garde la maison du vingt-trois décembre au deux janvier. Public : quelqu'un qui ne connaît pas la maison. Fais trois onglets. Un : les tâches à chaque visite, dans l'ordre, avec le chat, les plantes, le courrier, le thermostat. Deux : quoi faire si, par exemple panne de courant, alarme, chat malade, tuyau gelé. Trois : les contacts, à compléter par moi. N'invente aucun numéro de téléphone ni aucun code. Pose-moi tes questions avant d'écrire. »
+ANTOINE: Il pose des questions, donc.
+CAMILLE: Oui : la nourriture du chat et les quantités, l'emplacement du robinet d'arrêt d'eau, la température voulue au thermostat. Karim répond, Claude rédige, et laisse par exemple un commentaire : « J'ai mis la vérification du thermostat en premier, à cause du risque de gel. »
+ANTOINE: Et le partage avec Sophie ?
+CAMILLE: Karim l'invite par courriel avec le droit de commenter. Sophie lit, et ajoute un commentaire : « Je ne sais pas où est le robinet d'arrêt. » Karim mentionne Claude sous ce commentaire en demandant de préciser l'emplacement à partir de sa description, et Claude corrige le passage.
+ANTOINE: La vérification ?
+CAMILLE: Karim relit chaque étape en faisant le tour de la maison, le document sur son téléphone. Il remplit lui-même l'onglet des contacts. Et il exporte un P D F, imprimé et posé sur le frigo, au cas où.
+ANTOINE: Le piège ?
+CAMILLE: Mettre dans le document le code de l'alarme ou de la porte. Un document partagé, même bien protégé, n'est pas l'endroit pour ça. Donnez les codes de vive voix. Deuxième piège : Sophie doit avoir un compte Claude pour ouvrir le document. Si elle n'en veut pas, envoyez-lui le P D F.
+ANTOINE: Avant, après ?
+CAMILLE: Avant, trois post-it, un texto et deux appels pendant les vacances. Après, vingt minutes pour un guide propre, commenté, et réutilisable l'été prochain.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Choisissez un document que vous refaites chaque année : le guide de la maison, la liste de cadeaux, la répartition des repas des Fêtes. Tapez barre oblique docs, dites le but, le public et les onglets voulus, et demandez des questions d'abord. Puis invitez une personne avec le droit de commenter. Verdict : à tester.
+
+## L'utilisation de l'ordinateur en arrière-plan sur Mac
+
+ANTOINE: Troisième nouveauté. Camille, Claude qui utilise votre Mac… en arrière-plan ?
+CAMILLE: Oui. Le deux septembre deux mille vingt-six, Anthropic a lancé en bêta, sur les offres Pro et Max, le mode arrière-plan de l'utilisation de l'ordinateur. C'est dans l'application de bureau de Claude, sur Mac, pour Cowork et Claude Code. Claude peut cliquer, taper et ouvrir des applications pendant que vous continuez à travailler dans une autre fenêtre.
+ANTOINE: Avant, c'était comment ?
+CAMILLE: Avant, Claude prenait le contrôle de votre écran, de votre souris et de votre clavier. Ce mode existe toujours, il s'appelle maintenant contrôle total. En mode arrière-plan, Claude travaille dans des fenêtres en arrière-plan, ne touche pas à votre pointeur, et attend généralement pendant que vous tapez. Anthropic le présente pour les tâches qui n'ont pas de connecteur.
+ANTOINE: Il faut quoi ?
+CAMILLE: macOS quinze ou plus récent. Dans les réglages de l'application, vous activez l'utilisation de l'ordinateur. Les personnes qui l'utilisaient déjà ont été basculées automatiquement en arrière-plan.
+ANTOINE: Et les garde-fous ?
+CAMILLE: Le centre d'aide d'Anthropic est assez détaillé. Claude demande votre accord pour chaque application. L'accord expire après deux heures sans utilisation, et au plus tard après vingt-quatre heures. Dans les navigateurs et dans beaucoup d'applications de placement, de courtage ou de cryptomonnaies, Claude peut regarder mais ne peut ni cliquer ni taper. Les applications de musique, de vidéo en continu et de livres numériques sont interdites par défaut. Claude est entraîné à ne pas saisir de mot de passe ni de numéro de carte, et il vérifie avec vous avant une action que votre demande ne couvre pas clairement, comme envoyer un message ou soumettre un formulaire. Et vous pouvez bloquer vous-même des applications.
+ANTOINE: Et la confidentialité ?
+CAMILLE: Point à connaître : Claude prend des captures d'écran pour se repérer, et elles sont enregistrées avec la conversation ou la tâche. Elles peuvent donc contenir des informations personnelles. Anthropic recommande de ne pas donner accès aux applications sensibles, comme la banque, la santé ou les services gouvernementaux, de fermer les fichiers sensibles avant, et de surveiller le travail.
+ANTOINE: Canada et prix ?
+CAMILLE: Inclus dans Pro, sans supplément mentionné. Les pages consultées ne mentionnent pas de restriction régionale, et le Canada fait partie des régions d'Anthropic. Prix de Pro en dollars canadiens non vérifié.
+
+## Arrière-plan, cas pratique : la liste des cartes de vœux
+
+ANTOINE: Le cas pratique.
+CAMILLE: Exemple fictif : Hélène envoie des cartes de vœux chaque année. Les adresses sont dans l'application Contacts de son Mac, dans un groupe nommé Cartes. Chaque décembre, elle recopie à la main une trentaine d'adresses dans un tableau Numbers pour imprimer les étiquettes. Une heure de copier-coller.
+ANTOINE: La demande exacte ?
+CAMILLE: Dans Claude, sur son Mac, elle écrit : « Ouvre l'application Contacts, groupe Cartes. Pour chaque contact, recopie le nom et l'adresse postale complète dans un nouveau tableau Numbers, avec une colonne par champ : nom, rue, ville, province, code postal. Si une adresse manque ou paraît incomplète, écris à vérifier. Ne modifie aucun contact, n'envoie rien, n'ouvre aucune autre application. Enregistre le tableau dans Documents sous le nom Cartes deux mille vingt-six. »
+ANTOINE: Et pendant ce temps ?
+CAMILLE: Claude demande l'accord pour Contacts, puis pour Numbers. Hélène accepte, et continue à écrire ses vœux dans un autre document. Claude travaille dans des fenêtres en arrière-plan.
+ANTOINE: La vérification ?
+CAMILLE: Elle compte les lignes : trente contacts dans le groupe, trente lignes dans le tableau. Elle regarde les lignes marquées à vérifier, et contrôle cinq codes postaux au hasard dans la fiche d'origine.
+ANTOINE: Le piège ?
+CAMILLE: Donner une demande vague, du genre « occupe-toi des cartes ». Claude pourrait vouloir ouvrir d'autres applications ou rédiger des messages. Et gardez en tête que les captures d'écran prises pendant la tâche contiennent les adresses de vos proches : elles restent dans l'historique de la conversation.
+ANTOINE: Avant, après ?
+CAMILLE: Avant, une heure de copier-coller. Après, une demande de deux minutes, une vérification de dix minutes, et l'heure gagnée passée à écrire les cartes.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Sur un Mac à jour, ouvrez les réglages de Claude, activez l'utilisation de l'ordinateur, vérifiez que le mode est bien arrière-plan. Choisissez une tâche sans risque entre deux applications sans connecteur, par exemple Contacts vers Numbers, ou Notes vers Pages. Écrivez ce qu'il doit faire, et ce qu'il ne doit pas faire. Verdict : à tester, sur une tâche sans données sensibles.
+
+## Le navigateur intégré de Cowork
+
+ANTOINE: Quatrième nouveauté, encore un navigateur ? On a parlé de Claude dans Chrome dans l'épisode d'hier.
+CAMILLE: Justement, c'est différent. Le vingt-six août deux mille vingt-six, Anthropic a annoncé que Claude a son propre navigateur dans Cowork. Il est dans l'application de bureau, sur Mac et Windows, et en bêta sur Linux, pour les offres Pro, Max et Ultra. Quand une tâche a besoin d'un site web, un navigateur s'ouvre dans le panneau latéral, et vous regardez Claude naviguer, lire, cliquer et remplir des formulaires.
+ANTOINE: Donc la différence avec Claude dans Chrome ?
+CAMILLE: Claude dans Chrome travaille dans votre propre navigateur Chrome, avec l'extension. Le navigateur intégré, lui, est séparé du vôtre. Vos connexions habituelles ne sont pas visibles par Claude, sauf si vous les importez. Dans les réglages de Cowork, vous choisissez votre navigateur préféré : l'intégré, ou Chrome.
+ANTOINE: Importer mes connexions ?
+CAMILLE: Au premier usage, vous pouvez importer des témoins de connexion depuis Chrome, Edge, Brave, Chromium ou Firefox, site par site. Pas depuis Safari. Ou vous vous connectez directement dans le navigateur intégré. Ensuite, les connexions restent valables d'une session Cowork à l'autre sur cet ordinateur.
+ANTOINE: Et la sécurité ?
+CAMILLE: Claude demande la permission avant d'agir sur un site pour la première fois, et chaque action passe par des vérifications qui la comparent à votre demande. Les sites à haut risque sont bloqués, sans liste publiée. Claude est conçu pour ne pas voir les mots de passe, les numéros de carte, les codes à usage unique ou les numéros d'identité, mais Anthropic précise que cette détection n'est pas parfaite. L'injection de consignes cachées dans une page reste un risque. Et Anthropic déconseille fortement de l'utiliser pour des comptes financiers, des informations médicales ou les données personnelles d'autres personnes.
+ANTOINE: Une contrainte pratique ?
+CAMILLE: L'application de bureau doit rester ouverte et connectée, même si la tâche Cowork tourne dans le nuage. Inclus dans Pro, sans supplément mentionné, et prix de Pro en dollars canadiens non vérifié.
+
+## Navigateur intégré, cas pratique : changer d'adresse sur ses sites marchands
+
+ANTOINE: Le cas pratique.
+CAMILLE: Exemple fictif : Julien vient de déménager. Son adresse de livraison doit changer sur trois sites où il commande souvent : une librairie, une pharmacie en ligne et un site de fournitures pour animaux. Il repousse depuis des semaines, et un colis est déjà parti à l'ancienne adresse.
+ANTOINE: La demande exacte ?
+CAMILLE: Il importe les connexions de ces trois sites seulement, puis écrit dans Cowork : « Dans le navigateur intégré, sur ces trois sites, va dans mon compte, section adresses. Ajoute ma nouvelle adresse, que voici, et définis-la comme adresse de livraison par défaut. Ne supprime pas l'ancienne. Ne touche ni aux moyens de paiement, ni aux commandes, ni aux abonnements. Arrête-toi avant chaque enregistrement et montre-moi l'écran. Fais-moi ensuite un récapitulatif. »
+ANTOINE: Et il regarde ?
+CAMILLE: Il regarde dans le panneau latéral. Sur chaque site, Claude s'arrête avant d'enregistrer, Julien vérifie l'adresse, et dit « vas-y ».
+ANTOINE: La vérification ?
+CAMILLE: À la fin, il ouvre lui-même chaque compte dans son navigateur habituel et vérifie que la nouvelle adresse est bien l'adresse par défaut. Et il regarde s'il y a une commande en cours expédiée à l'ancienne adresse.
+ANTOINE: Le piège ?
+CAMILLE: Importer toutes ses connexions d'un coup par facilité. N'importez que les sites dont la tâche a besoin, puisque ces connexions restent disponibles pour Claude dans les sessions suivantes. Et pas de banque, conformément à la recommandation d'Anthropic.
+ANTOINE: Avant, après ?
+CAMILLE: Avant, des semaines de procrastination et un colis perdu. Après, quinze minutes en regardant le panneau, et les trois sites à jour.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Dans l'application de bureau, réglages de Cowork, choisissez le navigateur intégré. Prenez une tâche répétitive sur un ou deux sites sans paiement : une adresse, une préférence de courriel, un abonnement à une infolettre. Importez seulement ces sites, et exigez un arrêt avant chaque enregistrement. Verdict : à tester.
+
+## Partager une conversation de projet par lien
+
+ANTOINE: Dernière nouveauté, plus petite.
+CAMILLE: Le treize novembre deux mille vingt-six, Anthropic a ajouté la possibilité de partager par lien une conversation issue d'un projet personnel. C'est en bêta, sur les offres Pro et Max.
+ANTOINE: Qu'est-ce que voit la personne qui reçoit le lien ?
+CAMILLE: Seulement le texte de la conversation. Elle doit être connectée à un compte Claude, elle peut seulement lire, et elle ne voit pas les pièces jointes. La conversation reste privée tant que vous ne la partagez pas. La page ne dit pas comment retirer un lien ni s'il expire.
+
+## Partage par lien, cas pratique : la rénovation de la salle de bain
+
+ANTOINE: Un cas pratique quand même ?
+CAMILLE: Exemple fictif : Nadia a un projet Claude pour la rénovation de sa salle de bain, avec les soumissions des entrepreneurs en pièces jointes. Dans une conversation, elle a comparé trois soumissions poste par poste. Son conjoint veut voir l'analyse.
+ANTOINE: La demande ?
+CAMILLE: D'abord, dans la conversation, elle demande : « Résume ta comparaison en un tableau en texte, poste par poste, avec les écarts de prix en dollars canadiens et les questions à poser à chaque entrepreneur. » Puis elle partage la conversation par lien.
+ANTOINE: La vérification et le piège ?
+CAMILLE: La vérification : elle recoupe chaque montant du tableau avec la soumission d'origine. Le piège : son conjoint ne verra pas les soumissions jointes, seulement le texte. D'où le tableau résumé. Et comme on ne sait pas encore comment retirer un lien, elle ne partage rien de confidentiel.
+ANTOINE: Avant, après ?
+CAMILLE: Avant, des captures d'écran envoyées par texto. Après, un lien et une conversation lisible. Verdict : à surveiller, le temps que la bêta précise le retrait des liens et l'accès aux pièces jointes.
 
 ## Conclusion
 
-CAMILLE: On récapitule ?
-
-ANTOINE: La mémoire de Claude, en sujets modifiables, avec la recherche dans les anciennes conversations sur les offres payantes et une mémoire séparée pour chaque projet : à reprendre en main. Relisez-la, corrigez-la, alimentez-la avec vos préférences.
-
-CAMILLE: Les rappels de pause et les heures calmes : à tester si vous passez beaucoup de temps avec Claude. Ce n'est pas un verrou, c'est un garde-fou.
-
-ANTOINE: Et l'astuce : sur l'application de bureau, restez sur le canal Stable, sauf si vous aimez essuyer les plâtres.
-
-CAMILLE: Le pas à pas pour ce soir : un, ouvrez Réglages, Votre Claude, et lisez vos sujets. Deux, écrivez vos préférences de rédaction dans une conversation avec « Retiens que… ». Trois, créez un projet pour votre chantier personnel du moment. Quatre, réglez vos heures calmes.
-
-ANTOINE: Demain, on sort de l'univers Claude : Google a rendu gratuites, notamment au Canada, les tâches dans Gemini, et son carnet de notes sait maintenant fabriquer des petits sites interactifs.
-
-CAMILLE: Toutes nos sources sont dans la description de l'épisode. Merci de nous avoir écoutés. À demain dans Productiv'IA !
+ANTOINE: On récapitule les verdicts.
+CAMILLE: Copilot Code, qui fabrique vos petits outils sur votre PC : à tester si vous êtes abonné à Premium et inscrit au programme Insider, sinon à surveiller. Claude Docs, les documents vivants : à tester. L'utilisation de l'ordinateur en arrière-plan sur Mac : à tester, sur une tâche sans données sensibles. Le navigateur intégré de Cowork : à tester, avec une importation site par site. Et le partage d'une conversation de projet par lien : à surveiller.
+ANTOINE: Le fil rouge du jour : plus l'assistant travaille sans vous regarder, plus votre demande doit contenir trois choses. Ce qu'il fait, ce qu'il ne touche pas, et où il s'arrête pour vous montrer.
+CAMILLE: Votre devoir : rédiger ce soir le guide de la maison pour les Fêtes avec Claude Docs. Vingt minutes, et un appel de moins pendant vos vacances.
+ANTOINE: Les sources officielles sont dans la description de l'épisode. On se retrouve demain matin vers six heures.
+CAMILLE: Merci de votre écoute, et à demain sur Productiv'IA.

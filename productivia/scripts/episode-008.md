@@ -1,310 +1,178 @@
-# Productiv'IA — Épisode 8 : Claude au poignet, l'Apple Watch devient un assistant vocal
-
-*Podcast quotidien : chaque jour, de nouvelles fonctionnalités d'IA pour la productivité personnelle, avec des cas pratiques, analysées à partir de sources officielles.*
-*Animateurs : Antoine et Camille. Enregistré le 2 décembre 2026. Sources : voir `sources/episode-008.md`.*
-
----
+# Productiv'IA, épisode 8 : parler à Claude, mesurer son temps, et faire parler ses données
 
 ## Ouverture
 
-ANTOINE: Bonjour et bienvenue dans Productiv'IA. Je suis Antoine.
-
-CAMILLE: Et moi, Camille. Aujourd'hui, c'est une journée un peu spéciale : vous allez recevoir six épisodes dans la même journée. Chacun a son propre sujet, et aucun cas pratique ne se répète d'un épisode à l'autre.
-
-ANTOINE: Petit rappel de notre méthode, en trois phrases. On part toujours des sources officielles des éditeurs : annonces, notes de version, centres d'aide. On dit à voix haute ce qui est vérifié et ce qui ne l'est pas. Et on passe l'essentiel du temps sur des cas pratiques que vous pouvez reproduire.
-
-CAMILLE: Au programme de ce premier épisode, une nouveauté publiée hier, le premier décembre : Claude arrive sur l'Apple Watch, avec des conversations vocales. C'est notre sujet principal. Ensuite, en bref, deux petites nouveautés de Claude sur mobile. Et pour finir, une nouveauté de Google, l'utilisation de l'ordinateur par Gemini sur Mac, qu'on classera à surveiller, parce qu'elle n'est pas encore disponible chez nous.
-
-ANTOINE: Nos étiquettes, comme toujours : fait vérifié, déclaration de l'éditeur, résultat indépendant, calcul, hypothèse, incertitude.
-
-CAMILLE: Et une précision : un seul vrai sujet aujourd'hui, plus des brèves. On aurait pu gonfler la liste, mais on préfère prendre le temps des cas pratiques.
-
-## Fonctionnalité 1 : Claude pour Apple Watch
-
-CAMILLE: Alors, Antoine, qu'est-ce qui a été annoncé exactement ?
-
-ANTOINE: Fait vérifié : dans les notes de version officielles de Claude, à la date du premier décembre deux mille vingt-six, Anthropic écrit, je traduis : « Vous pouvez maintenant avoir des conversations vocales avec Claude depuis votre Apple Watch. »
-
-CAMILLE: Et pour quelles offres ?
-
-ANTOINE: Fait vérifié : toutes les offres. Gratuite, Pro, Max, Ultra, Team et Enterprise. Sur l'offre Enterprise, c'est désactivé par défaut, et un propriétaire de l'organisation doit l'activer. Donc pour un abonné Pro comme notre auditeur, c'est inclus, sans supplément.
-
-CAMILLE: Qu'est-ce qu'il faut comme matériel ?
-
-ANTOINE: Fait vérifié, d'après l'article d'aide officiel : une Apple Watch avec watchOS vingt-six ou plus récent, et un iPhone jumelé qui a la dernière version de l'application Claude pour iOS. Rien pour Android, évidemment, puisque c'est une montre Apple.
-
-CAMILLE: Et l'installation ?
-
-ANTOINE: Fait vérifié : vous mettez à jour Claude sur l'iPhone, vous vous connectez, puis vous installez l'application depuis l'application Watch si elle n'apparaît pas toute seule. Ensuite vous ouvrez Claude sur la montre, avec l'iPhone à proximité, et la montre se connecte d'elle-même.
-
-CAMILLE: Pas de mot de passe à taper sur un écran minuscule, donc.
-
-ANTOINE: Exactement. Mais un détail à retenir. Fait vérifié : environ tous les quatorze jours, la montre a besoin que l'iPhone soit à proximité pour se reconnecter. Si vous partez en randonnée deux semaines sans téléphone, ça ne marchera pas jusqu'au bout.
-
-CAMILLE: Comment on démarre une conversation ?
-
-ANTOINE: Fait vérifié : vous touchez « Nouvelle session », ou vous choisissez une conversation récente, puis « Commencer à parler ». L'écran indique si Claude écoute, réfléchit ou parle. Pendant la conversation, vous pouvez couper le micro, régler le volume, terminer, ou ouvrir les réglages pour changer la voix, la langue, la vitesse ou le modèle.
-
-CAMILLE: Et si on reçoit un appel au milieu ?
-
-ANTOINE: Fait vérifié : si de la musique ou un appel interrompt la conversation, vous touchez « Reprendre ».
-
-CAMILLE: Est-ce qu'il faut absolument l'iPhone dans la poche ?
-
-ANTOINE: Non. Fait vérifié : la montre fonctionne sans l'iPhone à proximité quand elle est connectée en Wi-Fi ou en réseau cellulaire. Donc une montre cellulaire peut vous suivre au jogging sans le téléphone, sous réserve de la reconnexion tous les quatorze jours.
-
-CAMILLE: Maintenant, ce que je trouve le plus intéressant : est-ce que Claude peut agir depuis la montre, ou seulement répondre ?
-
-ANTOINE: Il peut utiliser certains outils, avec votre permission. Fait vérifié : quand Claude a besoin d'une autorisation, par exemple pour envoyer un message, la montre affiche une carte avec trois choix : autoriser une fois, toujours autoriser, ou refuser. Pour la localisation, l'agenda et les rappels, seuls « autoriser une fois » et « refuser » sont proposés. Et en anglais, Claude peut vous poser la question à voix haute, et vous répondez oui ou non.
-
-CAMILLE: Et l'agenda, justement ?
-
-ANTOINE: Fait vérifié : l'accès à la localisation, à l'agenda et aux rappels se règle sur l'iPhone, dans Réglages, puis Connecteurs, avec trois positions : toujours, demander, ou jamais. Pour l'agenda, il faut sélectionner tous les calendriers. Et point important : Claude ne peut pas créer ni modifier un événement ou un rappel depuis la montre.
-
-CAMILLE: Donc il lit, mais il n'écrit pas dans l'agenda depuis le poignet.
-
-ANTOINE: C'est ça. Et la localisation n'est pas offerte sur les offres Team et Enterprise. Pour un abonné Pro, elle l'est.
-
-CAMILLE: Disponibilité au Canada et en France ?
-
-ANTOINE: Incertitude. L'article ne mentionne aucune restriction géographique ; il exclut seulement certaines organisations, par exemple celles qui ont activé la conformité santé américaine ou leurs propres clés de chiffrement. Notre hypothèse : disponible partout où l'application Claude pour iPhone l'est, donc au Canada et en France. Mais ce n'est pas écrit noir sur blanc.
-
-CAMILLE: Et la langue ? Est-ce qu'on peut parler français à sa montre ?
-
-ANTOINE: Fait vérifié : la langue fait partie des réglages modifiables pendant une conversation. Incertitude : la liste des langues prises en charge n'est pas donnée, et la confirmation orale par oui ou non n'est mentionnée qu'en anglais. En français, attendez-vous à toucher l'écran pour approuver une action.
-
-## Cas pratiques : la montre
-
-CAMILLE: Passons aux cas pratiques. Premier cas ?
-
-ANTOINE: Premier cas : l'idée qui arrive en marchant. La situation : vous promenez le chien, et vous pensez soudain à tout ce qu'il faut régler avant la réunion de l'association de parents d'élèves jeudi soir. Le téléphone est au fond de la poche, il fait moins dix, vous avez des mitaines.
-
-CAMILLE: Le scénario canadien par excellence. Avant ?
-
-ANTOINE: Avant, soit vous oubliez, soit vous sortez le téléphone, vous enlevez une mitaine, et vous tapez trois mots incompréhensibles dans une note. Le soir, vous ne savez plus ce que voulait dire « salle, budget, Marc ».
-
-CAMILLE: Et après ? La demande exacte ?
-
-ANTOINE: Vous levez le poignet, nouvelle session, et vous dites : « Aide-moi à préparer la réunion des parents de jeudi. Je vais te dicter les sujets en vrac. Ensuite, range-les par ordre de priorité, propose une durée pour chacun, et termine par la liste des questions que je dois poser à Marc avant jeudi. » Puis vous parlez librement pendant deux minutes.
-
-CAMILLE: Le résultat attendu ?
-
-ANTOINE: Un ordre du jour structuré, que vous retrouvez ensuite dans la conversation sur votre iPhone ou votre ordinateur, puisque c'est la même conversation Claude. Hypothèse raisonnable, parce que la montre propose de reprendre les conversations récentes : la session apparaît dans votre historique habituel.
-
-CAMILLE: La vérification ?
-
-ANTOINE: En rentrant, vous ouvrez la conversation sur un grand écran et vous relisez. La dictée vocale dans le froid, avec le vent, peut déformer un nom propre ou un chiffre. Vérifiez surtout les montants, les dates et les noms.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Demander à Claude d'envoyer directement l'ordre du jour aux autres parents depuis la montre. Il vous demandera la permission, et la tentation est de toucher « toujours autoriser » pour aller vite. Ne le faites pas pour l'envoi de messages. Gardez « autoriser une fois », et relisez avant.
-
-CAMILLE: Deuxième cas ?
-
-ANTOINE: Deuxième cas : l'agenda avant de partir. La situation : vous êtes dans l'entrée, manteau sur le dos, et vous vous demandez si vous avez le temps de passer à la pharmacie avant votre rendez-vous de l'après-midi.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous sortez le téléphone, vous ouvrez le calendrier, vous faites défiler, vous calculez dans votre tête. Ce n'est pas long, mais c'est le genre de micro-interruption qui vous fait oublier vos clés.
-
-CAMILLE: La préparation ?
-
-ANTOINE: Une seule fois, sur l'iPhone : Réglages, Connecteurs, et vous mettez l'agenda sur « demander ». Vous sélectionnez tous vos calendriers, comme l'exige l'article d'aide.
-
-CAMILLE: La demande exacte ?
-
-ANTOINE: Au poignet : « Qu'est-ce que j'ai à mon agenda cet après-midi, et combien de temps libre j'ai avant mon premier rendez-vous ? » La montre affiche la carte d'autorisation : autoriser une fois. Et Claude vous lit votre après-midi.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Il y en a deux. D'abord, enchaîner avec « Déplace mon rendez-vous de quinze heures à seize heures » : Claude ne peut pas modifier l'agenda depuis la montre, c'est écrit. Il faudra le faire sur le téléphone. Ensuite, le calcul du temps de trajet : Claude connaît vos rendez-vous, pas forcément l'état de la circulation. Considérez sa réponse comme une estimation.
-
-CAMILLE: Et la vérification ?
-
-ANTOINE: Un coup d'œil à la complication calendrier de votre montre, si vous en avez une. Si les deux disent la même chose, vous partez tranquille.
-
-CAMILLE: Troisième cas ? On avait dit au moins deux, mais j'ai l'impression que tu en as un troisième.
-
-ANTOINE: J'en ai un troisième, plus court : l'apprentissage en cuisine. La situation : vous avez les mains dans la pâte à tourtière, et votre recette, écrite pour huit personnes, doit être réduite pour cinq.
-
-CAMILLE: Le calcul de proportions, mains pleines de farine.
-
-ANTOINE: Exactement. La demande exacte : « Ma recette est pour huit personnes. Je veux en faire pour cinq. Je vais te lire les quantités une par une, et tu me donnes la quantité ajustée, arrondie à une mesure de cuisine pratique. » Calcul : cinq huitièmes, c'est soixante-deux virgule cinq pour cent. Deux tasses de farine deviennent une tasse et quart.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Les arrondis sur les ingrédients sensibles, comme le sel, la levure ou le bicarbonate. Demandez à Claude de vous signaler quand un arrondi change le résultat. Et pour un gâteau, où la chimie compte, vérifiez avec une recette déjà adaptée.
-
-CAMILLE: Et la mention habituelle : la montre ne remplace pas votre jugement.
-
-ANTOINE: Jamais.
-
-CAMILLE: Un quatrième, pour finir, côté apprentissage ?
-
-ANTOINE: Oui, et c'est peut-être celui que je préfère : la répétition orale avant une entrevue ou une présentation. La situation : vous avez une entrevue d'embauche vendredi, ou vous devez présenter un projet devant le conseil de quartier. Vous savez ce que vous voulez dire, mais vous n'avez jamais répété à voix haute.
-
-CAMILLE: Et on a tous ce réflexe de relire ses notes en silence, ce qui ne prépare pas du tout à parler.
-
-ANTOINE: Exactement. Avant, vous répétez devant le miroir, sans personne pour vous relancer. Après, pendant votre marche de trente minutes, vous dites à la montre : « Joue le rôle d'un recruteur pour un poste de coordonnatrice de projets dans une organisation communautaire. Pose-moi une question à la fois, attends ma réponse, puis donne-moi une seule amélioration concrète avant de passer à la question suivante. Fais six questions, dont deux difficiles. »
-
-CAMILLE: Le résultat attendu ?
-
-ANTOINE: Une vraie séance d'entraînement, en marchant, avec des relances. Et comme c'est une conversation Claude normale, vous la retrouvez le soir sur l'ordinateur pour relire les conseils.
-
-CAMILLE: La vérification ?
-
-ANTOINE: Relisez les questions que Claude vous a posées et comparez-les avec l'offre d'emploi réelle. Si l'offre insiste sur la gestion de budget et que Claude ne vous en a pas parlé, refaites une séance en le lui demandant.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Croire que les conseils de Claude reflètent ce que pense votre vrai recruteur. Ce sont des conseils génériques, utiles pour la fluidité, pas une garantie. Et attention au choix du modèle : dans les réglages de la conversation sur la montre, vous pouvez changer de modèle. Un modèle plus rapide rend l'échange plus naturel à l'oral ; un modèle plus puissant donne des retours plus fins, mais avec plus d'attente. Essayez les deux.
-
-## Questions pratiques
-
-CAMILLE: Avant le verdict, trois questions qu'on se pose tous. Un : est-ce que la montre remplace l'application Claude sur l'iPhone ?
-
-ANTOINE: Non. La montre sert à parler. Pour lire une longue réponse, joindre un fichier, travailler dans un document ou utiliser Cowork, il faut l'iPhone ou l'ordinateur. L'article d'aide ne décrit que des conversations vocales et des cartes d'autorisation.
-
-CAMILLE: Deux : est-ce que ça consomme mon quota de messages de l'offre Pro ?
-
-ANTOINE: Incertitude. L'article ne parle pas de limites d'utilisation propres à la montre. Notre hypothèse : les conversations comptent dans les mêmes limites que vos autres conversations, puisque ce sont les mêmes conversations. On n'a pas de source pour l'affirmer.
-
-CAMILLE: Trois : et la batterie de la montre ?
-
-ANTOINE: Information non trouvée dans les sources consultées. Le bon sens dit qu'une conversation vocale qui utilise le micro, le haut-parleur et le réseau consomme plus qu'un simple coup d'œil à l'heure. Faites le test sur une journée normale avant de compter dessus en voyage.
-
-## Analyse et verdict : Claude pour Apple Watch
-
-CAMILLE: Faisons le tour des critères, plus rapidement. Le problème résolu ?
-
-ANTOINE: Capturer une idée, poser une question ou consulter son agenda quand le téléphone n'est pas accessible : mains occupées, froid, sport, conduite à pied.
-
-CAMILLE: La maturité ?
-
-ANTOINE: Fait vérifié : c'est une sortie officielle, pas une bêta annoncée comme telle dans les notes de version. Mais c'est une première version : pas de création d'événements, pas de détail sur les langues.
-
-CAMILLE: Le prix ?
-
-ANTOINE: Fait vérifié : inclus dans toutes les offres, y compris gratuite. Le prix de l'offre Pro au Canada n'a pas été revérifié aujourd'hui, donc : prix non vérifié au moment de l'enregistrement. Et il faut évidemment une Apple Watch récente.
-
-CAMILLE: La sécurité et la confidentialité ?
-
-ANTOINE: Information de sécurité non trouvée dans les sources publiques consultées, pour ce qui concerne la conservation de l'audio. Ce qui est vérifié, c'est le système d'autorisation par carte, et le fait que la déconnexion se fait depuis l'iPhone, avec une rubrique de dépannage pour les montres perdues. L'entraînement sur vos données suit vos réglages de confidentialité habituels de Claude ; c'est une hypothèse, l'article ne le dit pas.
-
-CAMILLE: Les limites ?
-
-ANTOINE: Techniques : watchOS vingt-six minimum, iPhone avec la dernière version, reconnexion tous les quatorze jours. Opérationnelles : pas de création ni de modification d'agenda, approbations vocales seulement en anglais, et un écran minuscule pour relire une réponse longue.
-
-CAMILLE: L'apprentissage ?
-
-ANTOINE: Quasi nul. Si vous savez parler à Claude en mode vocal sur votre téléphone, vous savez le faire sur la montre. Le seul vrai apprentissage, c'est de régler correctement les connecteurs sur l'iPhone.
-
-CAMILLE: Ton verdict ?
-
-ANTOINE: À tester, si vous avez une Apple Watch sous watchOS vingt-six. C'est gratuit dans votre abonnement, l'installation prend deux minutes, et les cas d'usage sont réels. Pas prioritaire si vous n'avez pas de montre : ce n'est pas une raison d'en acheter une.
-
-## Pas à pas pour l'essayer ce soir
-
-CAMILLE: Le pas à pas pour ce soir ?
-
-ANTOINE: Un : vérifiez que votre montre est sous watchOS vingt-six ou plus récent, dans l'application Watch de l'iPhone, rubrique Général, puis Mise à jour logicielle. Deux : mettez à jour Claude sur l'iPhone. Trois : ouvrez Claude sur la montre, iPhone à côté. Quatre : sur l'iPhone, Réglages de Claude, Connecteurs, mettez l'agenda et les rappels sur « demander ». Cinq : faites un premier test simple, par exemple « Résume-moi mon agenda de demain ». Six : dans les réglages de la conversation sur la montre, essayez de passer la langue en français et notez si la reconnaissance tient le coup.
-
-CAMILLE: Et sept : dites-nous ce que ça donne.
-
-## En bref : deux nouveautés de Claude sur mobile
-
-CAMILLE: Deux brèves maintenant, côté Claude. La première ?
-
-ANTOINE: Fait vérifié : le vingt novembre, Anthropic a annoncé une nouvelle apparence pour Claude sur mobile, déployée progressivement, en commençant par l'iPhone. Les conversations, les projets et votre offre ne changent pas, et il n'y a rien à activer. Il faut iOS vingt-six ou plus récent pour la nouvelle apparence. Android n'est pas mentionné.
-
-CAMILLE: Rien de fonctionnel, donc.
-
-ANTOINE: Rien de fonctionnel d'annoncé. On la mentionne parce que si votre application change d'allure cette semaine, vous saurez pourquoi, et que ce n'est pas un bogue.
-
-CAMILLE: La deuxième ?
-
-ANTOINE: Fait vérifié : depuis le premier décembre, le récapitulatif mensuel de la page Réflexion, dans les réglages, affiche une estimation du temps passé avec Claude, pour les jours à partir du vingt-deux novembre.
-
-CAMILLE: On avait parlé de ce récapitulatif dans les épisodes deux et six.
-
-ANTOINE: Oui, et c'est pour ça qu'on reste bref. Petit cas d'usage quand même : à la fin du mois, comparez ce temps estimé avec ce que Claude vous a réellement fait gagner. Si vous passez dix heures par mois à discuter avec lui pour des tâches qui vous en prenaient cinq, c'est un signal.
-
-CAMILLE: Une hygiène numérique qu'on recommande.
-
-## En bref : Gemini utilise votre Mac, mais pas encore au Canada
-
-CAMILLE: Dernière brève, côté Google. On en parle parce que c'est important, mais on ne pourra pas l'essayer.
-
-ANTOINE: Fait vérifié : le dix-neuf novembre, sur son blogue officiel, Google a annoncé l'utilisation de l'ordinateur dans l'application Gemini pour Mac. L'article est signé Michael Friedman, chef de produit de l'application Gemini. Gemini peut accomplir des tâches en plusieurs étapes à travers vos fichiers locaux, vos applications de bureau et le web, en gérant les clics, la saisie, les menus et les formulaires.
-
-CAMILLE: Comment ça marche, techniquement ?
-
-ANTOINE: Déclaration de l'éditeur : Gemini travaille dans une fenêtre isolée en arrière-plan, avec un aperçu en direct dans la conversation. Votre écran principal et votre curseur restent libres. Vous choisissez les applications auxquelles il a accès, vous regardez chaque étape, vous pouvez mettre en pause à tout moment, et vous approuvez les actions importantes avant qu'elles se produisent.
-
-CAMILLE: Les exemples donnés par Google ?
-
-ANTOINE: Retoucher les couleurs d'une série de photos dans un logiciel de graphisme ; extraire les poids, dimensions et adresses de fichiers P D F locaux pour demander des devis d'expédition ; reporter les chiffres de tableaux de bord dans une présentation Google Slides ; ou analyser des photos de vêtements dans un dossier, rechercher des prix, et préparer des annonces de revente.
-
-CAMILLE: Et la mauvaise nouvelle ?
-
-ANTOINE: Fait vérifié : le déploiement se fait en anglais, aux États-Unis, dans l'application Gemini pour Mac. Il faut un Mac à puce Apple sous macOS Sequoia quinze ou plus récent, un compte Google personnel, avoir dix-huit ans ou plus, et un abonnement Google AI Plus, Pro ou Ultra. L'article ne mentionne ni le Canada, ni la France, ni de prix.
-
-CAMILLE: Donc on ne peut pas faire de vrai cas pratique.
-
-ANTOINE: Pas un cas vérifié chez nous. Mais un cas pour se préparer, et c'est une hypothèse : le jour où ça arrive au Canada, l'exemple des P D F est le plus utile. Imaginez un dossier de vingt factures de rénovation en P D F, et la demande : « Ouvre chaque facture de ce dossier, relève la date, le fournisseur et le montant avant taxes, et remplis un tableau Numbers. » C'est exactement ce que fait déjà Cowork dans Claude, qu'on a présenté à l'épisode trois, avec un dossier local.
-
-CAMILLE: Donc, un abonné Claude Pro au Canada a déjà une solution pour ce cas-là.
-
-ANTOINE: Oui, et c'est pour ça que notre verdict sur Gemini pour Mac est : à surveiller. Ouverture au Canada, en français, et prix des offres en dollars canadiens.
-
-## Flux de travail de la journée
-
-CAMILLE: On termine souvent par un flux de travail qui enchaîne les fonctions. Aujourd'hui, une journée type avec la montre.
-
-ANTOINE: Sept heures, en promenant le chien : vous dictez à Claude, au poignet, les trois choses qui vous trottent dans la tête, et vous lui demandez de les transformer en liste de tâches pour la journée.
-
-CAMILLE: Midi, à la cafétéria : vous demandez « Qu'est-ce que j'ai cet après-midi ? », autorisation une fois, et il vous lit votre agenda.
-
-ANTOINE: Dix-sept heures, dans l'autobus : sur l'iPhone, vous rouvrez la conversation du matin, vous cochez ce qui est fait, et vous demandez à Claude de préparer un brouillon de courriel pour ce qui reste.
-
-CAMILLE: Et le soir, à l'ordinateur : vous relisez le brouillon dans un vrai éditeur, vous corrigez, vous envoyez.
-
-ANTOINE: Ce que montre ce flux, c'est que la montre est un point d'entrée, pas un poste de travail. On capture au poignet, on vérifie sur grand écran.
-
-CAMILLE: Et pour que ça marche, une astuce d'organisation ?
-
-ANTOINE: Oui : une conversation par jour, pas une par idée. Le matin, vous ouvrez une nouvelle session et vous la nommez mentalement « la journée ». Ensuite, à chaque fois que vous levez le poignet, vous reprenez cette conversation récente au lieu d'en créer une nouvelle. Le soir, tout est au même endroit, dans l'ordre, et vous pouvez demander à Claude : « Fais-moi la liste de tout ce que je t'ai dicté aujourd'hui, regroupé par projet, avec ce qui reste à faire. »
-
-CAMILLE: C'est le principe de la boîte de réception unique, appliqué à la voix.
-
-ANTOINE: Exactement. Et si vous utilisez déjà la mémoire de Claude, qu'on a présentée à l'épisode six, faites attention à ce que vous dictez : une idée personnelle lancée au poignet peut finir dans la mémoire, selon vos réglages. Allez vérifier la liste des sujets mémorisés une fois par semaine, surtout les premières semaines.
-
-## Point confidentialité
-
-CAMILLE: Un mot sur la confidentialité, comme d'habitude.
-
-ANTOINE: Trois conseils. Un : réglez la localisation sur « demander » ou « jamais » plutôt que « toujours », sauf si vous en avez un vrai besoin. Deux : n'utilisez jamais « toujours autoriser » pour l'envoi de messages depuis la montre. Trois : si vous perdez votre montre, déconnectez Claude depuis l'iPhone ; l'article d'aide a une rubrique pour ça.
-
-CAMILLE: Et parler à voix haute dans un lieu public, c'est aussi une question de confidentialité.
-
-ANTOINE: Tout à fait. Dicter votre numéro d'assurance sociale au poignet dans le métro, ce n'est pas une bonne idée. Ce n'est pas un problème de Claude, c'est un problème d'oreilles autour de vous.
-
-## Conclusion
-
-CAMILLE: Récapitulons. Claude pour Apple Watch ?
-
-ANTOINE: À tester, si vous avez une montre sous watchOS vingt-six. Inclus dans l'offre Pro, conversations vocales, lecture de l'agenda avec autorisation, mais pas de modification d'événements depuis la montre.
-
-CAMILLE: La nouvelle apparence de l'application mobile et le temps passé dans le récapitulatif ?
-
-ANTOINE: En bref, rien à faire, juste à savoir.
-
-CAMILLE: Et Gemini qui utilise votre Mac ?
-
-ANTOINE: À surveiller : réservé aux États-Unis, en anglais, pour l'instant.
-
-CAMILLE: Dans le prochain épisode, qui arrive aujourd'hui même, on passe chez Microsoft : l'agent Researcher, inclus dans Microsoft 365 Premium, qui remplace la recherche approfondie de Copilot. Avec des cas pratiques bien concrets.
-
-ANTOINE: Merci de nous avoir écoutés. À tout à l'heure dans Productiv'IA.
-
-CAMILLE: À tout à l'heure !
+ANTOINE: Bonjour et bienvenue dans Productiv'IA, l'émission qui vous fait découvrir des outils d'intelligence artificielle pour votre productivité personnelle, avec des cas pratiques à essayer le soir même.
+CAMILLE: Épisode huit. Le fil conducteur du jour : votre temps. Le temps qu'on gagne en parlant à son assistant au lieu de taper, le temps qu'on passe vraiment avec lui, et le temps qu'on perd à décortiquer un contrat ou une pile de reçus.
+ANTOINE: La méthode, en deux phrases : on lit les pages officielles des éditeurs avant l'enregistrement, avec la date de lancement. Et ce qu'on n'a pas trouvé, on vous le dit.
+CAMILLE: Au programme, trois nouveautés de Claude et deux astuces. Les nouveautés : le mode vocal de Claude, qui parle maintenant français et peut consulter vos outils connectés ; le bilan mensuel Reflect, avec les rappels de pause et les heures calmes ; et Claude Science, qui arrive dans Claude pour analyser vos propres données.
+ANTOINE: Et comme cette semaine on n'a pas trouvé de nouveauté grand public de Copilot dont l'inclusion dans Microsoft 365 Premium soit confirmée par une page officielle, on complète avec deux astuces, on insiste, ce sont des astuces et non des nouveautés : discuter avec un long contrat dans Word grâce à Copilot, et transformer les photos de vos reçus des Fêtes en tableau avec Claude.
+CAMILLE: Un rappel pratique avant de commencer, pour les utilisateurs de Copilot avec un compte personnel. On l'avait signalé au premier épisode, et l'échéance approche : selon le centre d'aide de Microsoft, il faut se connecter à la nouvelle application Copilot avant le trente et un décembre deux mille vingt-six pour conserver vos conversations admissibles. Après cette date, ce qui n'a pas été migré ne pourra plus l'être.
+ANTOINE: Petit détail qui compte : si vous vous étiez inscrit avec un compte Google ou Apple, reconnectez-vous de la même façon. Voilà qui est dit. On commence par la voix.
+
+## Le mode vocal de Claude : en français, avec vos outils
+
+ANTOINE: Camille, le mode vocal de Claude existait déjà. Qu'est-ce qui a changé ?
+CAMILLE: Le vingt-trois juillet deux mille vingt-six, Anthropic a annoncé dans ses notes de version trois changements, en bêta. Un : le mode vocal fonctionne avec les modèles Opus, Sonnet et Haiku, et on peut changer de modèle en pleine conversation. Deux : il peut utiliser vos outils connectés. Trois : il parle beaucoup plus de langues, et le français est nommément dans la liste.
+ANTOINE: Quels outils, exactement ?
+CAMILLE: Le centre d'aide d'Anthropic cite Gmail, Google Agenda, Google Docs et Slack, plus la recherche sur le web. Il précise aussi qu'utiliser plusieurs outils à la fois peut ajouter un court délai.
+ANTOINE: Et pour qui ?
+CAMILLE: Toutes les offres, de la gratuite jusqu'à Enterprise. Mais il y a une différence importante : avec l'offre gratuite, on a seulement le modèle Haiku et un seul outil connecté. Avec une offre payante comme Claude Pro, on a les autres modèles et tous ses outils connectés. Côté prix, Claude Pro au Canada : on n'a toujours pas trouvé de prix officiel en dollars canadiens sur les pages consultées. Et le mode vocal compte dans les limites d'utilisation habituelles de votre offre.
+ANTOINE: Une précision sur les langues ?
+CAMILLE: Oui, Anthropic indique que les langues autres que l'anglais sont encore en bêta. On choisit la langue parlée dans les réglages, section Capacités, puis Voix. Et un dernier détail : le modèle Claude Fable n'est pas disponible en mode vocal.
+
+## Mode vocal, cas pratique : le point de la semaine en préparant le souper
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Prenons Julie, un exemple fictif. Dimanche soir, dix-huit heures. Elle prépare le souper, les mains dans la sauce, et elle aimerait savoir ce qui l'attend cette semaine : les rendez-vous, les courriels de l'école, ce qu'elle a oublié de répondre. Son Gmail et son Google Agenda sont connectés à Claude, et elle a Claude Pro.
+ANTOINE: La demande exacte ?
+CAMILLE: Elle pose son téléphone sur le comptoir, touche l'icône de l'onde sonore, à côté du micro, et dit : « Regarde mon agenda de lundi à vendredi et mes courriels non lus de la semaine dernière. Dis-moi les trois choses les plus urgentes, et les courriels qui attendent une réponse de ma part. Ne réponds à rien, ne modifie rien. »
+ANTOINE: Pourquoi préciser « ne modifie rien » ?
+CAMILLE: Parce que la page d'aide sur le mode vocal ne décrit pas d'étape d'approbation avant une action. Alors, par prudence, on le dit soi-même. Pour une consultation, c'est le bon réflexe.
+ANTOINE: Le résultat ?
+CAMILLE: Claude lui répond à voix haute : le rendez-vous chez le dentiste mardi, la sortie scolaire jeudi avec un formulaire à signer, et un courriel de son frère sur le souper de Noël resté sans réponse. Julie peut enchaîner : « Rédige un brouillon de réponse à mon frère pour lui dire que je m'occupe du dessert. » Et elle le relira plus tard.
+ANTOINE: La vérification ?
+CAMILLE: Après le souper, Julie ouvre la conversation à l'écran. C'est un point fort : selon Anthropic, la parole est convertie en texte, l'enregistrement est supprimé, et la transcription est conservée dans l'historique. Elle relit donc la liste à tête reposée, et elle vérifie chaque date dans son agenda. Une heure mal comprise à l'oral, ça arrive.
+ANTOINE: Le piège ?
+CAMILLE: Deux pièges. Le premier : le bruit. Le mode mains libres, celui par défaut, écoute en continu et répond aux pauses naturelles ; Anthropic dit qu'il fonctionne mieux dans un endroit calme. Avec la hotte de cuisine et les enfants, mieux vaut le mode appuyer pour parler. Le deuxième : oublier que la transcription reste dans l'historique. Si vous parlez de quelque chose de sensible, supprimez la conversation ensuite.
+ANTOINE: L'avant, l'après ?
+CAMILLE: Avant : le téléphone dans une main, trois applications à ouvrir, et la sauce qui colle. Après : deux minutes de conversation, une liste écrite qui vous attend, et un brouillon prêt à relire.
+
+## Mode vocal : pas à pas, limites et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un, dans les réglages de Claude, section Capacités, puis Voix, choisissez le français comme langue parlée, et choisissez une voix. Deux, vérifiez que votre agenda et votre courriel sont bien connectés. Trois, sur votre téléphone, touchez l'icône de l'onde sonore à côté du micro. Quatre, demandez un simple bilan de votre semaine, en précisant de ne rien modifier. Cinq, relisez la transcription à l'écran.
+ANTOINE: Côté confidentialité ?
+CAMILLE: L'audio n'est pas conservé par défaut. Sur les offres gratuite, Pro, Max et Ultra, vous pouvez choisir de partager vos enregistrements pour aider Anthropic à améliorer le mode vocal et la dictée. C'est un choix, pas une obligation.
+ANTOINE: Le verdict ?
+CAMILLE: À tester. Surtout si vous êtes souvent en mouvement. Testez-le en français, et gardez le réflexe de relire à l'écran.
+
+## Reflect : le bilan mensuel de votre temps avec Claude
+
+ANTOINE: Deuxième nouveauté, toujours chez Claude, et on reste dans la gestion du temps.
+CAMILLE: Le neuf juillet deux mille vingt-six, Anthropic a lancé en bêta un bilan mensuel de votre utilisation de Claude. Ça s'appelle Reflect. En même temps sont arrivés deux réglages facultatifs : les rappels de pause et les heures calmes.
+ANTOINE: Qu'est-ce qu'il y a dans ce bilan ?
+CAMILLE: Selon le centre d'aide : un résumé d'ouverture qui nomme vos vrais thèmes, votre jour le plus actif, votre heure de pointe, le nombre total de conversations, un graphique d'activité par jour, et une estimation du temps passé. Puis une répartition des sujets en pourcentage, et des notes sur ce qui fonctionne bien, avec des pistes pour la suite.
+ANTOINE: Et qui y a droit ?
+CAMILLE: Les offres gratuite, Pro, Max et Ultra, sur le web, sur l'application de bureau, et dans les applications iPhone et Android. Pas les offres Team ni Enterprise. C'est inclus, sans supplément. Et sur Pro, Max et Ultra, on peut en plus se fixer des objectifs, avec des suivis planifiés.
+ANTOINE: Il y a une condition, je crois.
+CAMILLE: Oui, et elle est importante : le bilan n'apparaît que si la mémoire est activée. Si vous avez désactivé la mémoire de Claude, vous ne le verrez pas.
+ANTOINE: Et les rappels de pause ?
+CAMILLE: Dans les réglages, section Bien-être, vous choisissez au bout de combien de temps passé avec Claude dans la journée vous voulez un rappel. Quand vous atteignez ce temps, Claude affiche un rappel, que vous pouvez arrêter, repousser ou ignorer. Pour les heures calmes, vous choisissez des jours et une plage horaire. Si vous ouvrez Claude pendant cette plage, il vous rappelle que vous aviez réservé ce temps. Vous pouvez continuer quand même.
+ANTOINE: Donc ce n'est pas un verrou.
+CAMILLE: Anthropic le dit en toutes lettres : ni l'un ni l'autre n'est un blocage. C'est une petite friction que vous choisissez vous-même.
+
+## Reflect, cas pratique : la soirée qui s'étire
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Prenons Martin, un exemple fictif. Travailleur autonome, il utilise Claude pour ses soumissions, ses courriels de clients et sa comptabilité. Il a l'impression de travailler tard, sans savoir vraiment combien.
+ANTOINE: La demande exacte ?
+CAMILLE: Ici, pas de demande à taper. Martin va dans les réglages, section Bien-être, et sélectionne « Voir » sous Reflect. Sur mobile : le menu, sa photo, puis Bien-être et Reflect. Le bilan est généré au moment où il ouvre la page. Ensuite, il peut poser une question dans une conversation : « D'après mes habitudes, propose-moi des heures calmes réalistes pour les soirs de semaine. »
+ANTOINE: Le résultat ?
+CAMILLE: Dans notre exemple, le bilan montre que son heure de pointe est vingt-deux heures, et que le tiers de ses sujets touche à la facturation. Martin décide de fixer des heures calmes de vingt et une heures à sept heures du lundi au jeudi, et un rappel de pause après un certain temps d'utilisation dans la journée.
+ANTOINE: La vérification ?
+CAMILLE: Martin garde en tête que le temps passé est une estimation. Le centre d'aide précise que le graphique laisse en général de côté l'utilisation de l'ordinateur par Claude, et que le rappel peut compter le temps où Claude est ouvert dans une autre fenêtre. Il compare donc avec son propre ressenti, ou avec son agenda, avant de tirer des conclusions.
+ANTOINE: Le piège ?
+CAMILLE: Le premier : activer la mémoire uniquement pour voir le bilan, sans savoir ce qu'elle implique. On en a parlé à l'épisode cinq : la mémoire retient des éléments de vos conversations. Le deuxième : les bilans sont conservés jusqu'à ce que vous les supprimiez. Il y a un bouton pour effacer les réflexions enregistrées. C'est irréversible, mais vos conversations, elles, ne sont pas supprimées. Et une information de dernière minute : le centre d'aide indique que les bilans des mois précédents peuvent être supprimés à partir du sept décembre. Si vous teniez à les garder, exportez vos données.
+ANTOINE: L'avant, l'après ?
+CAMILLE: Avant : une impression vague de trop travailler le soir. Après : des chiffres, des thèmes, et une limite choisie, que Claude vous rappelle gentiment.
+
+## Reflect : pas à pas, limites et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un, vérifiez que la mémoire est activée, si vous êtes à l'aise avec elle. Deux, ouvrez les réglages, section Bien-être, et regardez votre bilan. Trois, notez votre heure de pointe et votre sujet principal. Quatre, réglez des heures calmes pour un ou deux soirs de la semaine. Cinq, dans un mois, comparez.
+ANTOINE: Et les limites ?
+CAMILLE: C'est en bêta et en déploiement progressif : il se peut que vous ne l'ayez pas encore. Les conversations incognito, de santé ou liées à Personal Finance ne sont pas comptées, ni les sessions qui tournent seulement sur votre ordinateur. Et on n'a pas trouvé ce qui arrive aux notifications ou aux tâches planifiées pendant les heures calmes.
+ANTOINE: Le verdict ?
+CAMILLE: À tester. C'est simple, gratuit, et c'est une des rares fonctions qui vous aide à utiliser l'IA un peu moins plutôt qu'un peu plus.
+
+## Claude Science dans Claude : analyser vos propres données
+
+ANTOINE: Troisième nouveauté, et la plus récente : Claude Science.
+CAMILLE: Le deux décembre deux mille vingt-six, Anthropic a annoncé que Claude Science, qui était une application séparée, arrive à l'intérieur de Claude, sur le web et dans l'application de bureau. C'est en bêta, et le déploiement commence par les offres Pro, Max et Ultra. Team et Enterprise suivront.
+ANTOINE: Claude Science, ça sert à quoi ?
+CAMILLE: La documentation d'Anthropic le présente comme des outils pour la recherche scientifique. Vous décrivez une question ou une analyse en langage courant. Claude écrit et exécute le code, puis vous envoie les fichiers produits, comme des figures et des tableaux, dans la conversation. Vous pouvez ensuite modifier une figure en le demandant simplement.
+ANTOINE: Pour un chercheur, je comprends. Mais pour nous ?
+CAMILLE: C'est la bonne question. Le plugin principal, appelé Research and analysis, sert à n'importe quel domaine. Dès que vous avez un fichier de données, un C S V par exemple, et une question, ça peut servir.
+ANTOINE: Prix et disponibilité ?
+CAMILLE: Inclus dans Claude Pro, aucun supplément mentionné. Pas d'offre gratuite. Prix en dollars canadiens non vérifié. Et attention : on l'ajoute seulement depuis un ordinateur. La documentation précise qu'on ne peut pas l'ajouter depuis un téléphone ou une tablette.
+
+## Claude Science, cas pratique : deux hivers d'électricité
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Prenons Sandrine, un exemple fictif. L'an dernier, en novembre, elle a fait isoler son entretoit. Elle veut savoir si sa consommation d'électricité de l'hiver a vraiment baissé. Elle se connecte à l'espace client de son fournisseur d'électricité et télécharge à la main l'historique de sa consommation quotidienne en C S V, sur deux hivers. Aucune connexion de Claude à son compte : un simple fichier.
+ANTOINE: La demande exacte ?
+CAMILLE: Elle ouvre une nouvelle conversation, pas en mode incognito, joint le fichier et écrit : « Utilise Claude Science. Ce fichier contient ma consommation quotidienne d'électricité sur deux hivers. Compare l'hiver avant l'isolation et l'hiver après. Fais une figure, dis-moi quel test tu as utilisé et pourquoi, et dis-moi ce qui pourrait fausser la comparaison. »
+ANTOINE: Le résultat ?
+CAMILLE: Claude peut demander d'approuver le code avant de l'exécuter. Puis il renvoie une figure des deux hivers, un tableau des moyennes, le nom du test choisi et son explication. Et, si la demande est bien faite, une liste de facteurs confondants : un hiver plus froid que l'autre, des jours d'absence, un nouvel appareil.
+ANTOINE: La vérification ?
+CAMILLE: Trois gestes. Un : vérifier deux ou trois chiffres du tableau directement dans le fichier d'origine. Deux : demander à Claude de montrer comment un chiffre a été calculé ; la documentation dit qu'on peut le faire. Trois : lancer le Reviewer, depuis le panneau d'activité de la conversation, pour que Claude vérifie son propre travail.
+ANTOINE: Le piège ?
+CAMILLE: Confondre une baisse avec une cause. Si l'hiver suivant était plus doux, la baisse ne prouve rien sur l'isolation. Sandrine peut demander à Claude d'en tenir compte si elle ajoute les températures moyennes de chaque jour, d'une source officielle, dans son fichier. Et rappelons ce qu'Anthropic écrit : c'est un outil de recherche, qui n'est pas destiné à un usage clinique ou diagnostique. Pas question de lui confier l'analyse de vos résultats de prise de sang.
+ANTOINE: L'avant, l'après ?
+CAMILLE: Avant : un tableur, une soirée de formules, et une conclusion approximative. Après : une figure claire et une explication honnête des limites, en quelques minutes, à vérifier.
+
+## Claude Science : pas à pas, limites et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un, sur un ordinateur, allez sur la page de Claude Science dans Claude et choisissez de l'activer. Deux, ajoutez l'ensemble Research and analysis. Trois, vérifiez que la création et la modification de fichiers est activée : sans elle, pas d'analyse. Quatre, joignez un petit fichier C S V que vous connaissez bien, vos pas quotidiens ou votre consommation d'électricité, et posez une question simple en nommant Claude Science.
+ANTOINE: Les limites ?
+CAMILLE: C'est une bêta. Ça ne fonctionne pas encore dans la nouvelle version des projets ; il faut l'utiliser dans une conversation hors projet. L'installation active aussi des réglages qui permettent à Claude d'aller sur certains sites et d'installer des outils. Et si la conversation reste inactive, les données chargées en mémoire peuvent être effacées ; Claude les recharge au besoin.
+ANTOINE: Le verdict ?
+CAMILLE: À surveiller. C'est puissant, mais pensé d'abord pour les chercheurs, et tout récent. Les curieux de données peuvent l'essayer dès ce soir ; les autres peuvent attendre la fin de la bêta.
+
+## Astuce Microsoft 365 Premium : discuter avec votre police d'assurance dans Word
+
+ANTOINE: Place aux astuces. Et on rappelle que ce ne sont pas des nouveautés, mais des usages concrets d'outils déjà disponibles.
+CAMILLE: Première astuce, côté Microsoft. Dans Word, Copilot ne sert pas seulement à écrire : il peut répondre à vos questions sur le document ouvert. Microsoft appelle ça discuter avec Copilot à propos de votre document Word.
+ANTOINE: Et c'est inclus dans Microsoft 365 Premium ?
+CAMILLE: La foire aux questions de Microsoft indique que les abonnements Personnel, Famille, Premium et Pro comprennent des crédits d'intelligence artificielle utilisables notamment dans Word. Sur Famille et Premium, ces fonctions sont réservées au titulaire de l'abonnement. Premium coûte vingt-sept dollars canadiens par mois ou deux cent soixante-dix dollars canadiens par an, selon la page canadienne de Microsoft consultée lors de nos épisodes précédents.
+ANTOINE: La situation ?
+CAMILLE: Prenons Paul, un exemple fictif. Son assurance auto se renouvelle en janvier. L'assureur lui a envoyé le contrat complet en document Word : une trentaine de pages. Paul veut savoir s'il est couvert pour une voiture de location aux États-Unis pendant le voyage de la relâche, et ce qui se passe s'il prête sa voiture à son fils.
+ANTOINE: La demande exacte ?
+CAMILLE: Il ouvre le document dans Word, sélectionne le bouton Copilot, et écrit dans le panneau de droite : « Dans ce contrat, que prévoit-on pour la conduite d'une voiture de location à l'extérieur du Canada ? Et pour un conducteur occasionnel de moins de vingt-cinq ans ? Cite les passages exacts, et dis-moi si le document ne répond pas à la question. »
+ANTOINE: Le résultat ?
+CAMILLE: Copilot répond, et Microsoft indique qu'on peut afficher des références, avec des citations qui montrent d'où vient l'information dans le document. Paul clique sur chaque référence pour lire le passage lui-même.
+ANTOINE: La vérification ?
+CAMILLE: C'est justement le passage cité qui fait foi, pas le résumé. Et Microsoft signale, sur sa page consacrée aux résumés, que Copilot considère tout le document mais ne cite pas toujours le contenu de la fin. Or les exclusions sont souvent… à la fin. Paul pose donc une deuxième question : « Liste toutes les exclusions de la dernière partie du contrat. »
+ANTOINE: Le piège ?
+CAMILLE: Prendre la réponse pour un avis de l'assureur. Si la question est importante, et une location à l'étranger l'est, Paul appelle son courtier et demande une confirmation écrite.
+ANTOINE: L'avant, l'après ?
+CAMILLE: Avant : trente pages lues en diagonale, et une incertitude au moment de louer la voiture. Après : deux questions précises, les passages exacts, et une seule question à poser au courtier.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un, ouvrez dans Word un long document qui vous concerne : un bail, une police d'assurance, les conditions de votre forfait cellulaire. Deux, sélectionnez le bouton Copilot. Trois, posez une question précise en exigeant les passages exacts. Quatre, cliquez sur chaque référence et lisez le passage vous-même.
+ANTOINE: Le verdict ?
+CAMILLE: À tester. Ça fonctionne dans Word pour Windows, pour Mac, sur le web et sur iPad.
+
+## Astuce Claude Pro : vos reçus des Fêtes en tableau
+
+ANTOINE: Dernière astuce, de saison.
+CAMILLE: Décembre, c'est la saison des cadeaux, donc des reçus. Et en janvier, celle des retours et des échanges. L'astuce : photographier ses reçus et demander à Claude de les mettre en tableau. Ce n'est pas une nouveauté : Claude lit les images depuis longtemps. Mais le centre d'aide donne des limites utiles à connaître.
+ANTOINE: Lesquelles ?
+CAMILLE: Jusqu'à vingt fichiers par conversation. Des images en J P E G, P N G, G I F ou WebP, jusqu'à huit mille pixels de côté, et Anthropic recommande au moins mille pixels de côté pour de bons résultats.
+ANTOINE: La situation ?
+CAMILLE: Prenons Léa, un exemple fictif. Elle a acheté une quinzaine de cadeaux dans six magasins différents. Les reçus s'accumulent dans son sac, et elle sait que certains articles risquent d'être échangés.
+ANTOINE: La demande exacte ?
+CAMILLE: Elle photographie chaque reçu, bien à plat, sous une bonne lumière, puis elle les joint à une conversation et écrit : « Voici quinze reçus. Fais-moi un tableau avec le magasin, la date d'achat, l'article, le montant avant taxes, le montant total, et la date limite de retour si elle est imprimée sur le reçu. Si une information est illisible ou absente, écris "à vérifier" au lieu de deviner. Trie par date limite de retour. »
+ANTOINE: Le résultat ?
+CAMILLE: Un tableau trié, avec en haut les articles dont la date limite approche. Léa peut ensuite demander : « Donne-moi ce tableau en C S V », pour le garder dans son tableur habituel.
+ANTOINE: La vérification ?
+CAMILLE: Elle compare le total de chaque ligne avec le reçu correspondant. Les reçus thermiques pâlissent, et un huit se lit facilement comme un trois. Les lignes « à vérifier » sont regardées à la main.
+ANTOINE: Le piège ?
+CAMILLE: Le plus gros : croire que la date limite de retour est toujours sur le reçu. Souvent, elle n'y est pas, et beaucoup de magasins prolongent leur politique pendant les Fêtes. La politique officielle du magasin fait foi : vérifiez-la sur son site. Deuxième piège : les reçus portent parfois votre nom et les derniers chiffres de votre carte. Masquez-les avant la photo si vous préférez.
+ANTOINE: L'avant, l'après ?
+CAMILLE: Avant : une boîte à chaussures et un échange raté en février. Après : un tableau trié par échéance, et des reçus classés.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un, rassemblez vos reçus de décembre. Deux, photographiez-les bien à plat. Trois, joignez-les à une conversation, vingt au maximum, avec la demande qu'on vient de donner, y compris le « à vérifier ». Quatre, vérifiez les totaux, puis notez les échéances dans votre agenda.
+ANTOINE: Le verdict ?
+CAMILLE: À tester.
+
+## Conclusion : le récapitulatif
+
+ANTOINE: On récapitule. Le mode vocal de Claude avec vos outils connectés et en français, lancé le vingt-trois juillet : à tester, en relisant la transcription à l'écran.
+CAMILLE: Reflect, le bilan mensuel, avec les rappels de pause et les heures calmes, lancé le neuf juillet : à tester, si vous êtes à l'aise avec la mémoire de Claude.
+ANTOINE: Claude Science dans Claude, annoncé le deux décembre : à surveiller, c'est une bêta pensée d'abord pour la recherche.
+CAMILLE: Côté astuces : discuter avec un long contrat dans Word grâce à Copilot de Microsoft 365 Premium, à tester en lisant les passages cités. Et vos reçus des Fêtes en tableau avec Claude, à tester, en vérifiant les politiques de retour sur le site des magasins.
+ANTOINE: Et n'oubliez pas : si vous avez un compte personnel Copilot, connectez-vous à la nouvelle application avant le trente et un décembre.
+CAMILLE: Les sources officielles de chaque élément sont dans la description de l'épisode. Merci de nous avoir écoutés.
+ANTOINE: À demain dans Productiv'IA. Bonne journée !

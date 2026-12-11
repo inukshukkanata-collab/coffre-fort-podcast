@@ -29,10 +29,11 @@
   },
   {
     "num": 5,
-    "titre": "Épisode 5 : Catégoriser et dédoublonner, sans nuage",
-    "description": "Transformer une liste de transactions en information, entièrement sur le Mac : catégories à deux niveaux, nettoyage des libellés, règles créées à partir de vos corrections, apprentissage sur l'appareil avec seuil de confiance et assistant local qui ne fait que suggérer. Et la chasse au double comptage : transferts, paiements de carte, placements et remboursements.",
+    "titre": "Épisode 5 (nouvelle version) : Catégoriser et dédoublonner, sans nuage",
+    "description": "Transformer une liste de transactions en information, entièrement sur le Mac : catégories à deux niveaux, nettoyage des libellés, règles nées de vos corrections, apprentissage sur l'appareil avec seuil de confiance, modèle de langage local qui ne fait que suggérer, boîte de tri et détection des abonnements. Et la chasse au double comptage et aux doublons subtils : transferts, paiements de carte, placements, remboursements et transactions en attente.",
     "date": "2026-11-30T23:55:00-05:00",
-    "fichier": "coffre-fort-005.mp3"
+    "fichier": "coffre-fort-005b.mp3",
+    "guid": "coffre-fort-005b"
   },
   {
     "num": 6,
@@ -68,5 +69,61 @@
     "description": "Les trois dates d'un dividende, rendement courant et rendement sur coût, la baisse du prix à la date ex-dividende, les pièges à rendement, le réinvestissement et le coût de base, la fiscalité canadienne et le remboursement de capital, et un tableau des revenus inspiré de getquin.",
     "date": "2026-12-01T16:10:00-05:00",
     "fichier": "coffre-fort-010.mp3"
+  },
+  {
+    "num": 11,
+    "titre": "Épisode 11 : Le budget, enveloppes et flux de trésorerie",
+    "description": "Deux façons de faire un budget, le suivi par catégories inspiré de Sure et les enveloppes inspirées de Banktivity, sur les mêmes données locales. Provisions pour les dépenses irrégulières, flux de trésorerie sans double comptage, taux d'épargne, prévision du solde, revue mensuelle et une IA locale qui constate sans juger.",
+    "date": "2026-12-02T17:00:00-05:00",
+    "fichier": "coffre-fort-011.mp3"
+  },
+  {
+    "num": 12,
+    "titre": "Épisode 12 : Analyser son portefeuille, allocation, géographie, secteurs et FNB",
+    "description": "Allocation par classe d'actifs, allocation cible et rééquilibrage avec des bandes de tolérance, exposition géographique et sectorielle avec des références mondiales. Puis on ouvre les FNB grâce aux fichiers de positions téléchargés soi-même, pour révéler chevauchements et concentration réelle, sans qu'aucune donnée ne quitte le Mac.",
+    "date": "2026-12-03T05:25:00-05:00",
+    "fichier": "coffre-fort-012.mp3"
+  },
+  {
+    "num": 13,
+    "titre": "Épisode 13 : Le détecteur de frais, RFG, courtage et coût réel sur vingt ans",
+    "description": "Le ratio des frais de gestion prélevé chaque jour sans facture, puis le courtage, l'écart caché sur la conversion de devises, les frais de compte et de conseil, et ce que deux pour cent coûtent vraiment sur vingt ans. On construit un détecteur de frais qui trouve tous ses chiffres sans aucune connexion, avec un moteur de règles qui rend visible sans juger.",
+    "date": "2026-12-04T05:23:00-05:00",
+    "fichier": "coffre-fort-013.mp3"
+  },
+  {
+    "num": 14,
+    "titre": "Épisode 14 : Les diagnostics automatiques, passer son portefeuille aux rayons X",
+    "description": "Inspirés du X-ray de Ghostfolio, on construit des diagnostics qui repèrent les concentrations cachées une fois les F N B ouverts, les grappes de risque par devise, institution et classe d'actifs, le fonds d'urgence et la fraîcheur des données. Des règles lisibles, réglables, sans rouge ni conseil, que l'IA locale explique sans jamais inventer un chiffre.",
+    "date": "2026-12-05T05:24:00-05:00",
+    "fichier": "coffre-fort-014.mp3"
+  },
+  {
+    "num": 15,
+    "titre": "Épisode 15 : Les cours de marché sans fuite de données",
+    "description": "Demander chaque jour le cours de ses cinq titres, c'est déjà livrer l'empreinte de son portefeuille. On construit des prix toujours datés et sourcés, tirés des relevés et des fichiers O F X, et un module optionnel isolé qui ne télécharge que des fichiers communs à tous, comme les taux de la Banque du Canada.",
+    "date": "2026-12-06T05:24:00-05:00",
+    "fichier": "coffre-fort-015.mp3"
+  },
+  {
+    "num": 16,
+    "titre": "Épisode 16 : La fiscalité canadienne, comptes enregistrés et prix de base rajusté",
+    "description": "CELI, REER, CELIAPP et REEE vus comme des enveloppes à règles, avec un registre des droits de cotisation ancré sur l'avis de cotisation officiel. Puis le prix de base rajusté au coût moyen, les distributions fantômes, l'imposition des gains en capital et le piège de la perte apparente entre comptes.",
+    "date": "2026-12-07T05:24:00-05:00",
+    "fichier": "coffre-fort-016.mp3"
+  },
+  {
+    "num": 17,
+    "titre": "Épisode 17 : La fiscalité française pour les expatriés et les comptes transfrontaliers",
+    "description": "La résidence fiscale datée, la convention France-Canada, puis le PEA et l'assurance-vie vus par deux fiscs : ce que le Canada ne reconnaît pas, ce que la France réserve à ses résidents. Déclarer des deux côtés, le formulaire T1135 et le 3916, un exemple complet de Lyon à Montréal, et les pièges du départ.",
+    "date": "2026-12-08T05:23:00-05:00",
+    "fichier": "coffre-fort-017.mp3"
+  },
+  {
+    "num": 18,
+    "titre": "Épisode 18 : Les rapports fiscaux et les exports pour le comptable",
+    "description": "Ce que le comptable veut vraiment, et ce que Sharesight a compris : des totaux, du détail et des sources. Le rapport des revenus rapproché des feuillets T5 et T3, les gains en capital face au T5008, le T1135, un dossier fiscal annuel en trois couches, et le seul moment où des données quittent le Mac, par votre seul geste.",
+    "date": "2026-12-09T05:23:00-05:00",
+    "fichier": "coffre-fort-018.mp3"
   }
 ]

@@ -1,288 +1,196 @@
-# Productiv'IA — Épisode 4 : Documents, présentations et un agent qui vous écrit le premier
-
-*Podcast quotidien : chaque jour, de nouvelles fonctionnalités d'IA pour la productivité personnelle, avec des cas pratiques, analysées à partir de sources officielles.*
-*Animateurs : Antoine et Camille. Enregistré le 1er décembre 2026. Sources : voir `sources/episode-004.md`.*
-
----
+# Productiv'IA, épisode 4 : votre Outlook personnel dans Claude, des tableurs et des tableaux blancs
 
 ## Ouverture
 
-ANTOINE: Bonjour et bienvenue dans Productiv'IA. Je suis Antoine.
-
-CAMILLE: Et moi, Camille. Encore un petit ajustement aujourd'hui, à la demande de notre auditeur. L'émission dure désormais environ vingt minutes, et on met encore plus l'accent sur les cas pratiques.
-
-ANTOINE: Concrètement, pour chaque fonctionnalité, on vous donne au moins deux situations réelles, la demande exacte à formuler, ce que vous devriez obtenir, et ce qu'il faut vérifier. Et on termine par un pas à pas pour l'essayer le soir même.
-
-CAMILLE: Les finances personnelles restent dans un coin de notre tête, mais elles ne sont plus le fil rouge. On revient à la productivité personnelle au sens large : vos documents, vos présentations, votre boîte de réception, votre agenda.
-
-ANTOINE: Ce qui ne change pas : les sources officielles, nos étiquettes, fait vérifié, déclaration de l'éditeur, résultat indépendant, calcul, hypothèse, incertitude. Et on ne remplit jamais artificiellement.
-
-CAMILLE: Justement. Aujourd'hui, deux fonctionnalités de Claude, analysées en profondeur, plus une astuce. Et un mot sur Microsoft 365 Premium, parce qu'on a cherché, et on doit vous dire ce qu'on a trouvé, et surtout ce qu'on n'a pas trouvé.
-
-## Fonctionnalité 1 : Claude Docs, Slides et Design dans toutes les conversations
-
-CAMILLE: Première fonctionnalité : la création de documents, de présentations et de visuels directement dans une conversation Claude.
-
-ANTOINE: Fait vérifié : le seize septembre deux mille vingt-six, Anthropic a annoncé, en même temps que la fusion avec Cowork dont on a parlé dans l'épisode trois, l'arrivée de Claude Docs et de Claude Slides, à côté de Claude Design, dans n'importe quelle conversation. À l'époque, c'était en bêta sur les offres payantes. Aujourd'hui, la page officielle indique que les trois sont inclus dans toutes les offres, y compris l'offre gratuite.
-
-CAMILLE: On les présente rapidement ?
-
-ANTOINE: Fait vérifié, selon la page officielle. Docs, ce sont des documents vivants, que vous écrivez avec Claude et éventuellement avec d'autres personnes, en temps réel. Slides, ce sont des présentations construites à partir de vos notes, de vos rapports ou de ce qui est déjà dans la conversation. Et Design, ce sont des visuels, des maquettes, des fiches d'une page ou des pages d'accueil.
-
-CAMILLE: Et le point qui compte pour la productivité : on peut en sortir.
-
-ANTOINE: Exactement. Fait vérifié : un document s'exporte en Word, en P D F, en Markdown, ou directement vers Google Docs. Une présentation s'exporte en PowerPoint ou en P D F, ou directement vers Google Slides. Et un visuel s'exporte en P D F, en PowerPoint, en H T M L autonome, ou en archive compressée. Donc vous n'êtes pas enfermé dans Claude.
-
-CAMILLE: Passons aux cas pratiques. Le premier ?
-
-ANTOINE: Le compte rendu qui devient une présentation. La situation : vous êtes bénévole dans une association, disons le comité de parents de l'école, et vous devez présenter le bilan de l'année à l'assemblée générale. Vous avez des notes éparses, un tableau des dépenses, et quelques chiffres de participation.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous ouvrez PowerPoint un dimanche soir, vous choisissez un modèle, vous recopiez vos notes, vous essayez de faire tenir tout ça sur dix diapositives, et vous y passez trois heures.
-
-CAMILLE: Et après ? Quelle est la demande exacte ?
-
-ANTOINE: Vous collez vos notes et votre tableau dans la conversation, et vous écrivez quelque chose comme : « Fais-moi une présentation de huit diapositives pour l'assemblée générale du comité de parents. Ton chaleureux, une diapositive par grand projet de l'année, une diapositive sur le budget avec un graphique simple, et une dernière sur les projets de l'an prochain. Mets peu de texte par diapositive et ajoute des notes pour l'orateur. »
-
-CAMILLE: Et qu'est-ce qu'on obtient ?
-
-ANTOINE: Une présentation que vous pouvez modifier diapositive par diapositive, et même présenter sans quitter Claude. Puis vous l'exportez en PowerPoint pour la projeter sur l'ordinateur de l'école.
-
-CAMILLE: Et ce qu'il faut vérifier ?
-
-ANTOINE: Trois choses. Les chiffres, d'abord : comparez chaque chiffre du graphique avec votre tableau. Ensuite, les noms propres : une IA peut mal orthographier le nom d'une bénévole, et c'est le genre d'erreur qu'on vous reprochera. Enfin, le rendu après l'export : ouvrez le fichier PowerPoint et vérifiez la mise en page, parce qu'un export peut décaler des éléments. Hypothèse : le gain réel, c'est de passer de trois heures à environ une heure, dont une bonne partie de relecture. Nous ne l'avons pas mesuré.
-
-CAMILLE: Le piège à éviter ?
-
-ANTOINE: Demander « une présentation sur notre année » sans donner vos notes. Claude va alors inventer un contenu plausible mais faux. La règle : vous fournissez la matière, Claude fournit la forme.
-
-CAMILLE: Deuxième cas pratique ?
-
-ANTOINE: Le document vivant partagé. La situation : vous organisez un voyage entre amis, à six. Il y a les dates, le budget, qui réserve quoi, la liste des choses à apporter. D'habitude, c'est un fil de discussion de deux cents messages où personne ne retrouve rien.
-
-CAMILLE: Et avec Claude Docs ?
-
-ANTOINE: Vous demandez : « Crée un document de planification pour un voyage de quatre jours à six personnes, avec les sections : dates et transport, hébergement, budget par personne, répartition des tâches, liste de matériel. » Puis vous le partagez. Fait vérifié : on peut partager un document en lecture, en commentaire ou en modification. Sur les offres gratuite, Pro, Max et Ultra, le partage se fait par lien, et sur les offres payantes, aussi par invitation courriel. Et les personnes peuvent écrire un commentaire en mentionnant Claude pour qu'il modifie le document.
-
-CAMILLE: Il y a une condition, non ?
-
-ANTOINE: Oui. Fait vérifié : pour ouvrir un document partagé, il faut un compte Claude. Donc vos amis doivent en créer un, même gratuit. C'est un vrai frein pour un groupe d'amis. Hypothèse : pour un usage familial, l'export vers Google Docs sera souvent plus pratique pour la collaboration.
-
-CAMILLE: Un troisième cas, plus personnel ?
-
-ANTOINE: Avec Design, la fiche d'une page. Par exemple, vous vendez des meubles avant un déménagement, ou vous proposez des cours particuliers. Vous demandez une affiche d'une page avec vos informations, vous l'exportez en P D F, et vous l'imprimez. C'est simple, mais c'est typiquement le genre de petite tâche qui prenait une heure dans un logiciel de mise en page.
-
-CAMILLE: Et un quatrième, pour ceux qui cherchent un emploi ?
-
-ANTOINE: Le curriculum vitæ adapté à une offre. La situation : vous postulez à trois offres différentes, et chacune demande de mettre en avant des expériences différentes. Avant : trois copies de votre C V dans Word, que vous retouchez à la main, avec le risque d'envoyer la mauvaise version.
-
-CAMILLE: Et la demande exacte ?
-
-ANTOINE: Vous donnez votre C V complet et le texte de l'offre, et vous écrivez : « Crée un document C V d'une page adapté à cette offre. Garde uniquement des faits présents dans mon C V d'origine, mets en avant les trois expériences les plus pertinentes, et liste à part ce que tu as retiré. » Puis vous exportez en Word.
-
-CAMILLE: Pourquoi « uniquement des faits présents » ?
-
-ANTOINE: Parce que c'est le piège classique : une IA qui veut bien faire peut embellir, ajouter une compétence ou arrondir une durée. Et ça, dans un C V, c'est grave. En lui demandant de lister ce qu'elle a retiré, vous gardez le contrôle. Et relisez chaque date.
-
-CAMILLE: Maintenant, les critères plus classiques. Plateformes ?
-
-ANTOINE: Fait vérifié : web, application de bureau, iOS et Android, pour créer, voir et modifier. Une limite : on ne peut pas changer les réglages de partage depuis les applications mobiles.
-
-CAMILLE: Intégrations ?
-
-ANTOINE: Fait vérifié : Claude peut aller chercher des données dans vos applications connectées pour en faire des graphiques. La page cite par exemple Google Drive, QuickBooks, Canva ou Salesforce, ce dernier en bêta.
-
-CAMILLE: Le prix ?
-
-ANTOINE: Fait vérifié : pas de supplément, mais l'utilisation compte dans les limites de votre offre, et les demandes plus grosses en consomment davantage. Le prix des offres Claude : prix non vérifié au moment de l'enregistrement. Et puisque c'est inclus dans l'offre gratuite, vous pouvez essayer sans payer, dans les limites de cette offre.
-
-CAMILLE: Confidentialité ?
-
-ANTOINE: Fait vérifié : les créations sont privées par défaut, jusqu'à ce que vous les partagiez. Attention à un détail : certaines créations peuvent utiliser un stockage partagé, et Anthropic conseille de vérifier ce point avant d'y saisir quoi que ce soit de sensible. Sur l'entraînement des modèles à partir de ces contenus : information non trouvée dans les sources publiques consultées, en dehors de vos réglages de confidentialité habituels.
-
-CAMILLE: Les limites techniques ?
-
-ANTOINE: Fait vérifié : dans Docs, les graphiques et les schémas ne se mettent pas à jour automatiquement. Si vos données changent, il faut redemander. Et la page officielle de Claude Design autonome, l'ancienne adresse dédiée, reste ouverte jusqu'au quatorze décembre deux mille vingt-six : si vous l'utilisiez, c'est le moment de basculer vers les conversations.
-
-CAMILLE: Disponibilité géographique ?
-
-ANTOINE: Pas de restriction mentionnée dans les sources consultées.
-
-CAMILLE: Un conseil pour les exports ?
-
-ANTOINE: Choisissez le format selon la suite. Si le document doit encore être modifié par quelqu'un qui n'a pas Claude, exportez en Word ou vers Google Docs. S'il est final, exportez en P D F, qui préserve la mise en page. Et pour une présentation que vous projetterez sur un autre ordinateur, préférez PowerPoint, puis vérifiez les polices : un ordinateur qui n'a pas la même police peut décaler tout le texte.
-
-CAMILLE: Effort d'apprentissage ?
-
-ANTOINE: Très faible pour démarrer. La vraie compétence, c'est de bien formuler la demande : le public, le nombre de diapositives, le ton, et la matière de départ.
-
-CAMILLE: Le pas à pas pour ce soir ?
-
-ANTOINE: Prenez un document que vous devez produire cette semaine, même modeste : un courriel long, un bilan, une présentation. Collez vos notes brutes dans Claude, demandez une présentation de cinq diapositives avec des notes pour l'orateur, exportez-la en PowerPoint, et comparez avec ce que vous auriez fait seul. Dix minutes suffisent pour savoir si ça vous convient.
-
-CAMILLE: Verdict ?
-
-ANTOINE: À tester. C'est l'une des fonctions les plus immédiatement utiles de Claude, accessible même sans abonnement, avec des exports qui vous laissent libre.
-
-## Fonctionnalité 2 : Claude Duet, l'agent qui vous écrit le premier
-
-CAMILLE: Deuxième fonctionnalité, plus futuriste : Claude Duet.
-
-ANTOINE: Fait vérifié : Anthropic l'a lancé le vingt et un octobre deux mille vingt-six, en préversion de recherche, avec une liste d'attente, sur les offres Pro, Max et Ultra. C'est une application séparée, sur iOS, Android et le site de Claude.
-
-CAMILLE: Et ce qui le distingue ?
-
-ANTOINE: C'est l'inversion du rôle. D'habitude, vous posez une question, l'IA répond. Avec Duet, fait vérifié : Claude travaille comme un agent proactif. Il vous envoie un briefing le matin, surveille vos applications connectées pendant la journée, et vous demande votre accord avant d'agir.
-
-CAMILLE: Première question qui fâche : est-ce disponible au Canada ?
-
-ANTOINE: Non, pas d'après les sources consultées. Fait vérifié : la page d'aide officielle cite les États-Unis, l'Inde, l'Indonésie, le Brésil et le Japon. Incertitude : l'annonce du vingt et un octobre parlait des États-Unis seulement ; la page d'aide, plus récente, a élargi la liste. Ni le Canada ni la France n'y figurent.
-
-CAMILLE: Alors pourquoi en parler ?
-
-ANTOINE: Parce que c'est une direction claire de l'outil que vous payez, et parce que comprendre les cas d'usage dès maintenant vous permettra d'en tirer parti dès son arrivée. Et ces cas d'usage, on peut aussi les reproduire en partie avec Cowork et les tâches planifiées, qui sont disponibles chez nous.
-
-CAMILLE: Allons-y pour les cas pratiques. Le premier ?
-
-ANTOINE: Le tri de la boîte de réception. L'exemple officiel d'Anthropic, c'est la demande : « Fais le ménage dans tout ce que je n'ai pas besoin de lire dans ma boîte de réception. » La situation : vous revenez d'une semaine de vacances avec quatre cents courriels.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous passez votre matinée de retour à faire défiler, archiver, et vous ratez le seul courriel important, enfoui entre deux infolettres.
-
-CAMILLE: Et après ?
-
-ANTOINE: Après, Duet passe en revue les messages, et vous propose une liste : ce qu'il compte archiver, ce qui demande une réponse, et ce qui est urgent. Fait vérifié : avant d'envoyer un message, de payer, de signer un document ou de supprimer quoi que ce soit, il vous montre exactement ce qu'il va faire et attend votre accord.
-
-CAMILLE: Ce qu'il faut vérifier ?
-
-ANTOINE: La liste de ce qu'il archive. Fait vérifié, Anthropic le reconnaît : Duet peut mal lire un fil de discussion ou mal juger l'urgence. Donc pour les premières semaines, parcourez rapidement ce qu'il propose de ranger.
-
-CAMILLE: Deuxième cas pratique ?
-
-ANTOINE: La préparation d'un rendez-vous. Autre exemple officiel : « Prépare-moi une fiche sur cette entreprise avant ma réunion de quatorze heures. » La situation : vous avez un entretien, un client potentiel, ou même un rendez-vous avec un entrepreneur pour des travaux chez vous.
-
-CAMILLE: Avant ?
-
-ANTOINE: Avant, vous cherchez sur le web dans le taxi, vous relisez vos échanges de courriels, et vous arrivez à moitié préparé.
-
-CAMILLE: Et après ?
-
-ANTOINE: Après, Duet voit le rendez-vous dans votre agenda, rassemble les informations publiques et vos échanges passés, et vous envoie une fiche d'une page avant la réunion. Fait vérifié : il produit des fichiers que vous pouvez relire et modifier, comme une fiche de recherche, une présentation ou un tableau de bord.
-
-CAMILLE: Le piège ?
-
-ANTOINE: Faire confiance aux informations publiques sans vérifier la source. Demandez-lui toujours de citer d'où vient chaque information.
-
-CAMILLE: Un autre cas, côté agenda ?
-
-ANTOINE: La planification d'une réunion à plusieurs. La situation : vous devez trouver un créneau avec quatre personnes, dans des fuseaux horaires différents. Avant : une dizaine de courriels d'aller-retour. Après, d'après les exemples de l'éditeur, Duet peut proposer des créneaux à partir de votre agenda et préparer les messages d'invitation, que vous validez avant envoi. Hypothèse : c'est probablement l'un des usages les plus rentables au quotidien, parce que c'est une tâche fréquente et sans valeur ajoutée.
-
-CAMILLE: Et un cas pour les travailleurs autonomes ?
-
-ANTOINE: Les factures impayées. L'exemple officiel : « Vérifie dans Stripe les factures impayées et rédige des rappels que je validerai. » C'est le seul clin d'œil financier du jour : pour un consultant ou un artisan, les relances de paiement, c'est une tâche pénible qu'on repousse toujours.
-
-CAMILLE: Les intégrations ?
-
-ANTOINE: Fait vérifié : plus de six mille connecteurs et modules dans la place de marché de Claude. La page d'aide cite Gmail, Google Agenda, Google Drive, Slack, QuickBooks, HubSpot, Docusign et Calendly. Selon un média spécialisé, Microsoft 365 n'est pas pris en charge ; nous ne l'avons pas vu confirmé dans les pages officielles.
-
-CAMILLE: Et ce qu'il refuse de faire ?
-
-ANTOINE: Fait vérifié : même avec votre accord, Duet ne fait pas de transactions sur des titres, ne déplace pas d'argent entre comptes, et n'accède pas au compte de quelqu'un d'autre. Il ne voit jamais directement vos mots de passe. Un filtre rejette les informations les plus sensibles, comme les numéros de carte de crédit ou les pièces d'identité. Et la fonction Personal Finance, dont on a parlé dans l'épisode trois, n'est pas disponible dans Duet.
-
-CAMILLE: Le prix ?
-
-ANTOINE: Fait vérifié : inclus sans supplément dans les offres Pro, Max et Ultra pendant la préversion. Il utilise les mêmes limites d'utilisation que la discussion, et les vérifications en arrière-plan comptent dedans. Anthropic accorde des réinitialisations de limites pendant la préversion : trois pour l'offre Pro, une pour Max et Ultra, valables jusqu'au quinze décembre deux mille vingt-six. Le prix de l'offre Pro elle-même : prix non vérifié au moment de l'enregistrement.
-
-CAMILLE: Confidentialité et conservation ?
-
-ANTOINE: Fait vérifié : Duet garde l'historique et la mémoire jusqu'à ce que vous les supprimiez ou les réinitialisiez, et supprimer votre compte efface tout. Attention : déconnecter une application arrête les nouveaux accès, mais ce que Duet a déjà appris reste en mémoire jusqu'à réinitialisation. Sur l'entraînement des modèles : information non trouvée dans les sources publiques consultées pour Duet.
-
-CAMILLE: Les limites ?
-
-ANTOINE: Fait vérifié : il vérifie vos comptes à intervalles réguliers, donc une urgence peut arriver entre deux vérifications. Il ne passe pas d'appels et n'envoie pas de textos. On ne peut pas choisir le modèle. Et Anthropic reconnaît que les courses personnelles, comme réserver des billets, ne sont pas encore son point fort.
-
-CAMILLE: Les risques ?
-
-ANTOINE: Le principal, c'est l'étendue de l'accès : pour être proactif, Duet doit lire votre courriel, votre agenda, vos documents. Le deuxième, c'est la fatigue de validation : si vous approuvez tout machinalement, la barrière de sécurité ne sert plus à rien.
-
-CAMILLE: Effort d'apprentissage ?
-
-ANTOINE: Faible pour l'utiliser, mais il faut quelques semaines pour calibrer ce que vous voulez qu'il surveille.
-
-CAMILLE: Et le pas à pas, pour nous qui n'y avons pas accès ?
-
-ANTOINE: Reproduisez le briefing du matin avec ce que vous avez. Dans Claude, avec Cowork, créez une tâche planifiée chaque jour à sept heures : « Résume mes courriels non lus importants, mes rendez-vous du jour, et propose-moi trois priorités. » Avec vos connecteurs Gmail et Google Agenda, ou Microsoft 365. Ce n'est pas aussi proactif que Duet, mais vous aurez un avant-goût, et vous saurez si ce type d'assistant vous convient.
-
-CAMILLE: Verdict ?
-
-ANTOINE: Pour nos auditeurs au Canada et en France : à surveiller. Pour un abonné Pro dans un pays couvert : à tester, en commençant par le briefing du matin, avec des validations attentives.
-
-## L'astuce du jour : modifier un brouillon sur place
-
-CAMILLE: Et maintenant, une petite astuce, très pratique, qui date du douze juin deux mille vingt-six.
-
-ANTOINE: Fait vérifié, dans les notes de version d'Anthropic : on peut surligner un passage dans un brouillon rédigé par Claude, dans une conversation ou dans Cowork, et demander à Claude de modifier seulement cet endroit.
-
-CAMILLE: Le cas pratique ?
-
-ANTOINE: Une lettre de réclamation à votre fournisseur d'internet. Claude vous propose un brouillon. Tout vous va, sauf le deuxième paragraphe, trop agressif. Avant, vous écriviez « réécris le deuxième paragraphe, plus poli », et Claude réécrivait souvent toute la lettre, en changeant aussi ce qui vous plaisait.
-
-CAMILLE: Et maintenant ?
-
-ANTOINE: Vous surlignez le paragraphe, vous demandez « plus courtois, mais ferme sur le remboursement », et seul ce passage change. C'est un détail, mais sur un document long, ça évite beaucoup de relectures.
-
-CAMILLE: Un deuxième usage ?
-
-ANTOINE: La traduction partielle. Vous avez rédigé un courriel en français pour un collègue, mais un paragraphe doit être compris par un partenaire anglophone en copie. Vous surlignez ce paragraphe et demandez d'ajouter juste en dessous sa version anglaise. Le reste du message ne bouge pas.
-
-CAMILLE: Et le piège ?
-
-ANTOINE: Oublier de relire la transition. Quand on modifie un seul paragraphe, la phrase d'avant ou d'après peut ne plus s'enchaîner parfaitement. Une lecture à voix haute du passage suffit à le repérer.
-
-## Le flux de travail de la semaine : préparer une réunion importante
-
-CAMILLE: Et si on assemblait tout ça en un flux de travail, avec uniquement ce qui est disponible au Canada ?
-
-ANTOINE: Prenons une réunion importante jeudi : un rendez-vous avec un client, ou une rencontre avec votre gestionnaire. Étape un, lundi : dans Claude, demandez une fiche de préparation. « Voici mes derniers échanges de courriels avec cette personne et mes notes de la dernière rencontre. Fais-moi une fiche d'une page : le contexte, les points en suspens, ce que l'autre partie attend probablement, et trois questions à poser. » Si vous avez relié Gmail ou Microsoft 365, Claude peut aller chercher les courriels lui-même.
-
-CAMILLE: Étape deux ?
-
-ANTOINE: Mardi, transformez la fiche en ordre du jour dans un document Claude Docs, que vous partagez avec l'autre personne si c'est approprié, ou que vous exportez en Word. Étape trois, mercredi : demandez une présentation de quatre diapositives pour appuyer votre point principal, avec des notes pour l'orateur, et exportez-la en PowerPoint.
-
-CAMILLE: Et l'étape quatre ?
-
-ANTOINE: Après la réunion, collez vos notes en vrac et demandez un courriel de suivi avec les décisions et les prochaines étapes. Et si un paragraphe ne vous plaît pas, surlignez-le pour ne modifier que lui, l'astuce du jour.
-
-CAMILLE: Combien de temps on gagne ?
-
-ANTOINE: Hypothèse : sur une préparation qui prenait deux à trois heures étalées sur la semaine, on peut raisonnablement descendre à une heure, relecture comprise. Calcul : si vous avez une réunion de ce type par semaine, et que vous gagnez une heure et demie à chaque fois, ça fait environ six heures par mois. Mais c'est une estimation, pas une mesure.
-
-CAMILLE: Et la vérification ?
-
-ANTOINE: Toujours la même règle : chaque fait, chaque date, chaque engagement mentionné dans un document qui part chez quelqu'un d'autre, vous le relisez.
-
-## Et Microsoft 365 Premium ?
-
-CAMILLE: On avait promis de privilégier aussi Copilot avec Microsoft 365 Premium. Pourquoi rien aujourd'hui ?
-
-ANTOINE: Parce qu'on applique notre règle. On a épluché les nouveautés de Copilot des six derniers mois. Fait vérifié : la grande majorité des nouveautés publiées par Microsoft concernent les licences professionnelles de Microsoft 365 Copilot, ou ne précisent pas à quelle offre elles s'appliquent. Selon un média spécialisé, une fonction appelée Code, qui crée des applications et des tableaux de suivi à partir d'une simple description, doit arriver en préversion pour les abonnés Premium « plus tard cette année ». Mais nous ne l'avons pas vue disponible.
-
-CAMILLE: Donc plutôt que de vous présenter une fonction que vous n'avez peut-être pas…
-
-ANTOINE: On préfère attendre une confirmation officielle. Dès que Microsoft publie clairement une nouveauté pour Premium, elle sera dans l'émission.
+ANTOINE: Bonjour et bienvenue dans Productiv'IA, l'émission qui vous fait découvrir des outils d'intelligence artificielle pour votre productivité personnelle, avec des cas pratiques à essayer le soir même.
+CAMILLE: Épisode quatre, et premier épisode du rythme quotidien. Le fil conducteur du jour : brancher l'assistant sur les outils où vit déjà votre vie de tous les jours. Votre boîte Outlook personnelle, vos tableurs, vos documents Google, et même vos idées en vrac.
+ANTOINE: La méthode ne change pas : les pages officielles des éditeurs d'abord, lues avant l'enregistrement, avec la date de lancement. Et ce qu'on n'a pas trouvé, on le dit.
+CAMILLE: Au programme, cinq éléments. Quatre nouveautés de Claude, toutes sorties cet automne : le branchement d'un compte Microsoft personnel, Claude Sheets pour les tableurs, Claude Whiteboards pour les tableaux blancs, et Claude dans Google Docs, Sheets et Slides.
+ANTOINE: Puis une astuce Copilot dans Microsoft 365, avec Word, pour écrire une lettre formelle qui obtient une réponse.
+CAMILLE: Pourquoi une astuce et pas une nouveauté Copilot ?
+ANTOINE: Parce que les nouveautés de Copilot publiées en novembre sur les pages officielles de Microsoft visent surtout les comptes professionnels. Pour le grand public, on n'a rien trouvé de neuf qu'on ne vous ait pas déjà présenté. Plutôt qu'inventer, on vous montre un usage concret de ce qui est déjà inclus dans votre abonnement.
+
+## Claude : brancher un compte Microsoft personnel
+
+ANTOINE: Camille, première nouveauté. De quoi parle-t-on ?
+CAMILLE: Le deux novembre deux mille vingt-six, Anthropic annonce qu'on peut connecter un compte Microsoft personnel à Claude. Un compte Outlook point com, Hotmail, Live ou M S N.
+ANTOINE: Et concrètement, Claude a accès à quoi ?
+CAMILLE: À trois choses : vos courriels Outlook, votre calendrier Outlook et vos fichiers OneDrive. Il peut chercher et lire. Et, c'est la différence importante, les outils d'écriture sont inclus : rédiger, envoyer et classer des courriels, créer, modifier ou supprimer des événements et envoyer des invitations, et créer, renommer, déplacer ou supprimer des fichiers dans OneDrive. Les fichiers supprimés vont dans la corbeille.
+ANTOINE: Pour quelles offres ?
+CAMILLE: Gratuite, Pro, Max et Ultra. Pas d'administrateur à solliciter. Les offres Team et Enterprise ne voient pas cette option. Aucune restriction régionale sur la page, et le Canada fait partie des régions prises en charge par Anthropic. Le prix de Pro en dollars canadiens n'a pas été vérifié au moment de l'enregistrement.
+ANTOINE: Et comment on le branche ?
+CAMILLE: Sur le web, dans Personnaliser, puis Connecteurs. Vous trouvez Microsoft 365, vous cliquez sur Connecter, vous choisissez « Compte personnel », et vous vous connectez à Microsoft. Ensuite, ça marche aussi sur iPhone et Android.
+ANTOINE: Ce qui manque ?
+CAMILLE: Un compte personnel n'a pas SharePoint ni Teams, pas les règles de boîte de réception, pas les réponses automatiques, pas les boîtes ou calendriers partagés, et Claude ne peut pas chercher les disponibilités d'autres personnes. Autre limite : il ne peut pas joindre de fichier à un courriel qu'il rédige ou envoie. Et un seul compte Microsoft à la fois.
+
+## Compte Microsoft personnel, cas pratique : le calendrier de l'école enfin à jour
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Vous avez des enfants à l'école. Les courriels arrivent dans votre Outlook point com : une sortie au musée, une journée pédagogique, une rencontre de parents, la photo scolaire. Et rien n'est dans votre calendrier. Vous découvrez la sortie la veille, en cherchant l'autorisation signée.
+ANTOINE: La demande exacte ?
+CAMILLE: « Cherche dans mon Outlook les courriels reçus de l'école depuis le début du mois. Dresse la liste de toutes les dates annoncées, avec l'événement, l'heure si elle est donnée, et ce qu'il faut préparer ou signer. Montre-moi la liste d'abord. Ensuite seulement, crée un événement dans mon calendrier pour chacune, sans inviter personne, avec un rappel la veille. »
+ANTOINE: Le résultat ?
+CAMILLE: Une liste claire, puis Claude vous demande votre accord avant de créer chaque événement. Par défaut, il demande avant toute action ; la lecture, elle, se fait sans demander.
+ANTOINE: La vérification ?
+CAMILLE: Ouvrez deux ou trois courriels d'origine et comparez avec les événements créés. Surtout l'année et le jour de la semaine : un courriel qui dit « jeudi le douze » peut être mal interprété si la date est ambiguë. Et vérifiez qu'aucune invitation n'est partie.
+ANTOINE: Le piège ?
+CAMILLE: Le mode d'approbation automatique. Dans ce mode, ces actions peuvent s'exécuter sans vous demander, sauf si une vérification automatique les juge risquées, et Anthropic précise que cette vérification peut rater des actions risquées. Pour un calendrier familial, restez en mode manuel. Vous pouvez aussi couper un outil précis, par exemple l'envoi de courriels, dans les permissions des outils du connecteur.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, vingt minutes de copier-coller chaque dimanche, et des oublis. Après, cinq minutes : une demande, une relecture, des approbations.
+
+## Compte Microsoft personnel : pas à pas et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un, sur le web, Personnaliser, Connecteurs, Microsoft 365, Compte personnel. Deux, avant tout, ouvrez les permissions des outils et coupez ce dont vous n'avez pas besoin. Si vous voulez seulement chercher, coupez l'envoi de courriels et la suppression de fichiers. Trois, première demande en lecture seule : « Quels courriels non lus des sept derniers jours demandent une action de ma part ? » Quatre, si ça vous convient, une seule action, comme créer un événement, que vous approuvez vous-même.
+ANTOINE: Côté confidentialité ?
+CAMILLE: Un point à connaître. Quand vous déconnectez le connecteur dans Claude, Claude ne lit plus rien, mais l'autorisation que vous avez donnée reste active dans votre compte Microsoft tant que vous ne la retirez pas là-bas, dans la page de confidentialité de votre compte Microsoft, rubrique des applications autorisées. Faites les deux le jour où vous arrêtez.
+ANTOINE: Et Claude pour Outlook, qu'on avait mis à surveiller à l'épisode deux ?
+CAMILLE: Ce n'est pas la même chose : ici, c'est un connecteur utilisé depuis Claude, et lui accepte officiellement les comptes personnels.
+ANTOINE: Le verdict ?
+CAMILLE: À tester, pour tous ceux qui vivent dans Outlook point com ou Hotmail. Commencez en lecture seule.
+
+## Claude Sheets : le tableur intégré à Claude
+
+ANTOINE: Deuxième nouveauté. Claude Sheets.
+CAMILLE: Lancé en bêta le dix novembre deux mille vingt-six. C'est un tableur intégré à Claude. Vous demandez un suivi, un budget, un modèle, et Claude construit une vraie feuille de calcul : des onglets, des formules qui fonctionnent d'un onglet à l'autre, de la mise en forme, de la mise en forme conditionnelle, des listes déroulantes, des cases à cocher et des graphiques.
+ANTOINE: La différence avec un simple tableau dans la conversation ?
+CAMILLE: Les formules restent dans les cellules : vous voyez comment chaque nombre est calculé. Plus de deux cent cinquante fonctions. Et quand Claude modifie la feuille, chaque changement est encadré au moment où il arrive, pour que vous voyiez ce qui a bougé.
+ANTOINE: Pour qui ?
+CAMILLE: En bêta sur les offres payantes : Pro, Max, Ultra, Team et Enterprise. Pas l'offre gratuite. Sur le web, l'application de bureau, iPhone et Android. Aucun supplément mentionné, mais ça compte dans les limites d'utilisation de votre offre.
+ANTOINE: Et si on a déjà ses chiffres dans Excel ?
+CAMILLE: On peut importer un fichier C S V, un fichier Excel ou une feuille Google, ou simplement coller. Et on exporte en point x l s x ou en C S V. Pas encore d'export P D F.
+ANTOINE: Deux fonctions que tu as aimées dans la page d'aide ?
+CAMILLE: La première : dans une cellule, vous tapez le signe égal, puis vous décrivez en mots ce que vous voulez, et vous choisissez « Écrire cette formule ». Claude propose, vous gardez ou vous rejetez. La deuxième : sur une cellule en erreur, un bouton « Corriger avec Claude ».
+
+## Claude Sheets, cas pratique : le budget de la rénovation de la salle de bain
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Vous rénovez la salle de bain. Vous avez trois soumissions d'entrepreneurs, en P D F, qui ne sont pas présentées de la même façon. Puis viendront les achats.
+ANTOINE: Un rappel avant d'aller plus loin ?
+CAMILLE: Oui : on parle d'organisation, pas de conseil financier personnalisé. Claude vous aide à structurer vos propres chiffres, la décision vous appartient.
+ANTOINE: La demande exacte ?
+CAMILLE: Vous joignez les trois soumissions, et vous écrivez : « Crée une feuille Claude Sheets pour suivre la rénovation de ma salle de bain, budget total de quinze mille dollars canadiens. Premier onglet, Soumissions : compare les trois entrepreneurs poste par poste, et marque les postes qu'une soumission ne mentionne pas. Deuxième onglet, Dépenses : date, fournisseur, poste, montant, payé ou non, avec une case à cocher. Troisième onglet, Tableau de bord : budget, dépensé, reste, et un graphique par poste. Mets en rouge tout poste qui dépasse son budget. »
+ANTOINE: Le résultat ?
+CAMILLE: Trois onglets reliés. Le plus utile : la colonne « non mentionné », car la soumission la moins chère n'inclut peut-être pas l'évacuation des débris.
+ANTOINE: La vérification ?
+CAMILLE: Reprenez deux montants de chaque soumission dans le P D F et comparez avec la feuille. Puis cliquez sur le total du tableau de bord pour lire la formule : elle doit additionner toute la colonne des dépenses, pas seulement les premières lignes.
+ANTOINE: Le piège ?
+CAMILLE: Les taxes. Selon la soumission, les montants sont avant ou après taxes. Demandez explicitement une colonne avant taxes et une colonne après taxes, sinon votre comparaison est faussée. Deuxième piège : la feuille ne se met pas à jour toute seule depuis vos applications connectées. Les données en direct ne sont pas prises en charge pour l'instant, vous saisissez les dépenses vous-même.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, un tableur commencé un soir et abandonné au premier achat. Après, une feuille prête en quelques minutes, que vous complétez en dix secondes par dépense.
+
+## Claude Sheets : pas à pas et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un, ouvrez l'onglet Artefacts de Claude et choisissez la tuile Sheets, ou demandez simplement une feuille dans une conversation. Deux, un vrai besoin de la semaine, avec vos propres chiffres. Trois, essayez une formule écrite en mots. Quatre, exportez en point x l s x pour garder une copie chez vous.
+ANTOINE: Partage et confidentialité ?
+CAMILLE: Une feuille est privée au départ. Si vous la partagez par lien, elle ne s'ouvre qu'aux personnes connectées à Claude, et en lecture seule. Pour le reste, la page renvoie aux règles générales de votre compte.
+ANTOINE: Les limites ?
+CAMILLE: C'est une bêta. Pas de macros, pas de V B A, pas de Power Query, pas de mise en page pour l'impression, pas de listes déroulantes à choix multiples. Pour un classeur complexe, restez dans Excel.
+ANTOINE: Le verdict ?
+CAMILLE: À tester, pour les budgets et les suivis du quotidien.
+
+## Claude Whiteboards : le tableau blanc où l'on pense à voix haute
+
+ANTOINE: Troisième nouveauté, le même jour.
+CAMILLE: Claude Whiteboards, en bêta depuis le dix novembre deux mille vingt-six. Un tableau blanc partagé avec Claude. Vous parlez, vous tapez ou vous dessinez, et Claude organise vos idées en schémas, en étapes et en groupes, avec des formes, des flèches et des sections.
+ANTOINE: Pour qui ?
+CAMILLE: Comme Sheets : Pro, Max, Ultra, Team et Enterprise, sur le web, l'application de bureau et le mobile. Pas l'offre gratuite. Ça compte aussi dans vos limites d'utilisation.
+ANTOINE: Tu as parlé de voix.
+CAMILLE: C'est l'intérêt principal. Vous cliquez sur le micro à côté du bouton d'envoi, et vous videz votre tête : un plan, une liste d'options, un processus désordonné. Claude regroupe les idées qui vont ensemble, met les étapes dans l'ordre et relie celles qui dépendent l'une de l'autre. La dictée suit la langue de votre navigateur, et le français fait partie de la liste.
+ANTOINE: Et ensuite ?
+CAMILLE: Vous pouvez demander ce qui manque entre deux étapes, ou encadrer une zone pour interroger Claude sur cette partie seulement. Et quand la réflexion est mûre, Claude transforme le tableau en document ou en présentation. Exemple tiré de la page d'aide : « Transforme ce tableau en plan de projet. »
+
+## Claude Whiteboards, cas pratique : les soixante-dix ans de maman
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Vous organisez une fête pour les soixante-dix ans de votre mère, dans deux mois. La salle, le traiteur, les invités, le diaporama, le cadeau commun, la surprise. Tout est dans votre tête.
+ANTOINE: La demande exacte ?
+CAMILLE: Vous ouvrez un tableau blanc, vous activez le micro et vous parlez trois minutes, en vrac. Puis vous écrivez : « Organise tout ça en ligne du temps jusqu'au quatorze février, avec trois colonnes : à réserver, à préparer, à communiquer. Relie les tâches qui dépendent l'une de l'autre. Ensuite, dis-moi ce qui manque. »
+ANTOINE: Le résultat ?
+CAMILLE: Un tableau où l'on voit, par exemple, que le nombre d'invités doit être confirmé avant de réserver le traiteur, et que la salle conditionne tout le reste. Et « ce qui manque » fait ressortir l'oubli classique : le plan B en cas de tempête de neige.
+ANTOINE: La vérification ?
+CAMILLE: Les suggestions de Claude s'ajoutent au tableau pour que vous les vérifiiez : c'est à vous de les garder ou non. Contrôlez surtout les dates : une ligne du temps à rebours peut placer une réservation trop tard. Les délais réels, c'est la salle et le traiteur qui vous les donnent.
+ANTOINE: Le piège ?
+CAMILLE: Croire que Claude connaît vos contacts ou votre agenda. Pendant la bêta, il travaille seulement à partir de ce qui est sur le tableau : il n'utilise pas le contexte de vos applications connectées.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, une liste de quarante lignes sans ordre. Après, une vue d'ensemble avec les dépendances, puis un plan en document à envoyer à vos frères et sœurs.
+
+## Claude Whiteboards : pas à pas, limites et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un, onglet Artefacts, tuile Whiteboard. Deux, micro, et trois minutes de vrac sur un projet qui vous encombre. Trois, « Organise en ligne du temps et dis-moi ce qui manque ». Quatre, encadrez la partie la plus floue et posez une question dessus. Cinq, « Transforme ce tableau en plan de projet ».
+ANTOINE: Les limites ?
+CAMILLE: On peut exporter le tableau en image P N G, ou l'envoyer vers Lucid, Miro ou Vani de Zoho. Mais on ne peut pas importer un tableau depuis un fichier. Pas de lien avec vos applications connectées pendant la bêta. Et rien de particulier sur la confidentialité dans la page d'aide, au-delà des règles générales de votre compte.
+ANTOINE: Le verdict ?
+CAMILLE: À surveiller. L'idée est excellente pour ceux qui pensent à voix haute, mais c'est une bêta pensée d'abord pour le travail d'équipe.
+
+## Claude pour Google Docs, Sheets et Slides
+
+ANTOINE: Quatrième nouveauté, pour ceux qui vivent dans Google.
+CAMILLE: Le six octobre deux mille vingt-six, Anthropic lance en bêta publique Claude pour Google Workspace. C'est un module complémentaire qui ouvre Claude dans un panneau latéral, à côté de votre document Google Docs, de votre feuille Google Sheets ou de votre présentation Google Slides. Claude lit le fichier ouvert, voit ce que vous avez sélectionné, et fait les modifications directement dedans.
+ANTOINE: Pour qui ?
+CAMILLE: Pro, Max, Ultra, Team et Enterprise, en bêta. Il faut aussi un compte Google autorisé à installer des applications de la Google Workspace Marketplace. Avec un compte Gmail personnel, vous l'installez vous-même depuis la Marketplace. Une seule installation couvre les trois applications. Ensuite : menu Extensions, Claude, Ouvrir Claude.
+ANTOINE: Et le contrôle ?
+CAMILLE: Deux modes. Par défaut, « Demander avant de modifier » : Claude explique en clair ce qu'il va faire et attend votre feu vert. L'autre mode, « Accepter toutes les modifications », fait les changements ordinaires sans s'arrêter. Mais quel que soit le mode, Claude demande toujours avant d'insérer une image venue d'une adresse web, d'ajouter un lien ou de retirer l'accès de quelqu'un. Et il ne peut ni partager le fichier, ni donner accès à quelqu'un, ni en changer le propriétaire.
+ANTOINE: Et les modifications ?
+CAMILLE: Faites en votre nom, elles apparaissent dans l'historique des versions de Google.
+
+## Claude dans Google Docs, cas pratique : le compte rendu du club de soccer
+
+ANTOINE: Le cas pratique. La situation ?
+CAMILLE: Vous êtes bénévole au club de soccer de vos enfants. Après chaque réunion, un Google Doc partagé, tapé à la va-vite. Personne ne sait qui fait quoi, et la section « prochaines étapes » est une liste de phrases.
+ANTOINE: La demande exacte ?
+CAMILLE: Vous sélectionnez la section, et vous écrivez dans le panneau : « Transforme les notes de la section Prochaines étapes en tableau avec trois colonnes : responsable, action, date limite. Quand une information manque, écris À confirmer au lieu de deviner. Puis rédige en haut du document un résumé de cinq lignes pour les parents. »
+ANTOINE: Le résultat ?
+CAMILLE: Claude affiche ce qu'il compte faire et attend votre accord. Puis le tableau apparaît dans le document, avec des « à confirmer » là où personne n'avait été nommé.
+ANTOINE: La vérification ?
+CAMILLE: Relisez chaque ligne du tableau en face des notes d'origine, que vous retrouvez dans l'historique des versions. Vérifiez les noms et les dates : une phrase comme « Marc s'en occupe la semaine prochaine » ne donne pas de date précise.
+ANTOINE: Le piège ?
+CAMILLE: Deux. D'abord, un fichier Word ouvert dans Google Docs ne fonctionne pas : il faut le convertir en document Google d'abord, avec Fichier, Enregistrer au format Google Docs. Ensuite, un document reçu de l'extérieur peut contenir des instructions cachées, en texte blanc ou minuscule. Anthropic dit que Claude traite le contenu comme des données, signale le texte caché qu'il trouve, et est conçu pour ne pas suivre ces instructions. Mais relisez quand même ce que Claude propose avant d'approuver.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, trente minutes à remettre le compte rendu au propre, ou personne ne le fait. Après, cinq minutes, et un tableau que tout le monde comprend.
+
+## Claude pour Google Workspace : pas à pas, confidentialité et verdict
+
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Un, installez Claude depuis la Google Workspace Marketplace avec votre compte Google. Deux, Extensions, Claude, Ouvrir Claude, et connectez-vous. Trois, première question sans modification : « Résume ce document en cinq points. » Quatre, une seule modification, en restant dans le mode qui demande avant de modifier.
+ANTOINE: Et la confidentialité ?
+CAMILLE: La page d'aide dit trois choses. Claude ne demande pas l'accès à Gmail, à l'agenda, à vos contacts ni aux autres types de fichiers de votre Drive. Pour les offres Pro, Max et Ultra, vos données relèvent des conditions grand public et de la politique de confidentialité d'Anthropic, et Anthropic déclare ne pas utiliser ce contenu pour entraîner ses modèles. Et l'historique des conversations est gardé dans votre navigateur, fichier par fichier, sans synchronisation entre appareils.
+ANTOINE: Une exception à connaître ?
+CAMILLE: Oui. Si vous accordez la permission Sheets qui sert aux graphiques natifs de Google, Claude peut alors lire, modifier et supprimer n'importe quelle feuille de calcul que vous pouvez ouvrir. Accordez-la seulement si vous en avez besoin. Autre limite technique : Google limite une opération à six minutes, alors découpez les grosses demandes.
+ANTOINE: Le verdict ?
+CAMILLE: À tester, pour les utilisateurs de Google Docs et Sheets qui ont Claude Pro.
+
+## Astuce Copilot : une lettre formelle avec Copilot dans Word
+
+ANTOINE: Pour finir, une astuce et non une nouveauté : Copilot dans Word.
+CAMILLE: Microsoft le dit simplement sur sa page consacrée à Copilot dans Microsoft 365 Personnel, Famille et Premium : demandez à Copilot dans Word de vous aider à rédiger une lettre formelle, et de vous suggérer un ton.
+ANTOINE: Inclus dans quelles offres, et à quel prix au Canada ?
+CAMILLE: La page canadienne de Microsoft inclut les applications de productivité avec Copilot dans les trois offres. Microsoft 365 Personnel : onze dollars cinquante canadiens par mois, ou cent quinze dollars canadiens par an. Famille : quatorze dollars cinquante par mois, ou cent quarante-cinq par an. Premium : vingt-sept dollars canadiens par mois, ou deux cent soixante-dix par an. L'utilisation de l'IA est plus élevée avec Premium. Et attention : en Famille et en Premium, les fonctions d'IA sont réservées au titulaire de l'abonnement.
+
+## Copilot dans Word, cas pratique : contester des frais sur une facture
+
+ANTOINE: La situation ?
+CAMILLE: Votre fournisseur internet vous a facturé des frais d'installation alors que le représentant vous les avait annoncés comme offerts. Vous avez le courriel de confirmation de la commande, et deux appels au service à la clientèle sans résultat. Il faut une lettre écrite, claire et ferme.
+ANTOINE: La demande exacte ?
+CAMILLE: Dans un document Word vierge : « Rédige une lettre formelle à mon fournisseur internet pour contester des frais d'installation de quatre-vingt-dix-neuf dollars canadiens sur ma facture de novembre. Faits : commande passée le trois octobre, frais annoncés comme offerts dans le courriel de confirmation, deux appels sans résultat, le dix et le dix-huit novembre. Demande : crédit des frais sous quinze jours. Ton : courtois mais ferme. Une page au maximum. N'invente aucune loi ni aucun article de loi. » Puis, sur le premier jet : « Propose une version plus ferme du dernier paragraphe. »
+ANTOINE: Le résultat ?
+CAMILLE: Un premier jet structuré en quelques secondes : l'objet, les faits datés, la demande et le délai. Et des suggestions de ton que vous acceptez ou non.
+ANTOINE: La vérification ?
+CAMILLE: Chaque date, chaque montant et votre numéro de compte, comparés à la facture et au courriel de confirmation. Et si la lettre cite un règlement ou une loi, retirez-le, sauf si vous l'avez vérifié vous-même sur le site officiel de l'organisme concerné.
+ANTOINE: Le piège ?
+CAMILLE: Le ton qui dérape. Une lettre trop agressive obtient rarement un crédit. Et relisez en vous demandant si vous pourriez prouver chaque phrase.
+ANTOINE: L'avant-après ?
+CAMILLE: Avant, une heure devant une page blanche, et une lettre jamais envoyée. Après, quinze minutes, vérification comprise, et une lettre partie le soir même.
+ANTOINE: Le pas à pas pour ce soir ?
+CAMILLE: Prenez le litige qui traîne : un remboursement, des frais, une garantie. Rassemblez les faits datés, ouvrez Word, et faites la demande avec la consigne « n'invente aucune loi ». Microsoft ne précise pas les langues prises en charge sur cette page, alors testez directement en français. Verdict : à tester, pour les abonnés Personnel, Famille et Premium.
 
 ## Conclusion
 
-CAMILLE: On récapitule ?
-
-ANTOINE: Claude Docs, Slides et Design, dans toutes les conversations et toutes les offres, avec des exports en Word, PowerPoint et P D F : à tester. Le cas pratique à retenir : vos notes brutes deviennent une présentation, mais c'est vous qui fournissez la matière.
-
-CAMILLE: Claude Duet, l'agent qui vous écrit le premier : à surveiller au Canada et en France, où il n'est pas disponible. En attendant, reproduisez le briefing du matin avec une tâche planifiée.
-
-ANTOINE: Et l'astuce : surlignez un passage pour ne modifier que lui.
-
-CAMILLE: Toutes nos sources sont dans la description de l'épisode.
-
-ANTOINE: Merci de nous avoir écoutés. À demain dans Productiv'IA !
+ANTOINE: On récapitule les verdicts.
+CAMILLE: Le compte Microsoft personnel dans Claude : à tester, en commençant en lecture seule. Claude Sheets : à tester, pour les budgets et les suivis. Claude Whiteboards : à surveiller. Claude pour Google Docs, Sheets et Slides : à tester, pour les utilisateurs de Google. Et Copilot dans Word, en astuce : à tester pour vos lettres formelles.
+ANTOINE: Le fil rouge du jour : plus l'assistant peut agir, plus vous gardez la main sur les approbations. Lire, oui. Envoyer, supprimer ou modifier, toujours avec votre accord.
+CAMILLE: Votre devoir : branchez un seul outil ce soir, et faites-lui faire une seule tâche que vous vérifiez de bout en bout.
+ANTOINE: Les sources officielles sont dans la description de l'épisode. On se retrouve demain matin vers six heures.
+CAMILLE: Merci de votre écoute, et à demain sur Productiv'IA.

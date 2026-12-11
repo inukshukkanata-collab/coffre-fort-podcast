@@ -1,0 +1,91 @@
+[
+ {
+  "num": 1,
+  "titre": "Épisode 1 : Instagram, l'appli qui ne veut pas que tu partes",
+  "description": "Théo, seize ans, défend Instagram ; Inès, médecin, lui répond preuves à l'appui. Comment l'appli est conçue pour retenir (récompenses imprévisibles, j'aime, fil infini), ce que les patrons de la tech font avec leurs enfants, ce que Meta savait, le verdict de mars 2026 et l'entente d'août 2026, le vrai débat scientifique, les risques (sommeil, image du corps, contenus, sextorsion), et un plan pour garder seulement les messages entre amis. Défi de la semaine : sept jours à trente minutes, sans Reels.",
+  "date": "2026-12-05T07:50:00-05:00",
+  "fichier": "derriere-lecran-001.mp3",
+  "sources": [
+   {
+    "titre": "Avis du Surgeon General des États-Unis sur les réseaux sociaux et la santé mentale des jeunes (2023)",
+    "url": "https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf"
+   },
+   {
+    "titre": "Sherman et coll., Psychological Science (2016) : le cerveau ado et les j'aime",
+    "url": "https://newsroom.ucla.edu/releases/the-teenage-brain-on-social-media"
+   },
+   {
+    "titre": "Maza et coll., JAMA Pediatrics (2023) : vérification fréquente et développement du cerveau",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36595277/"
+   },
+   {
+    "titre": "Tristan Harris, How Technology is Hijacking Your Mind (2016)",
+    "url": "https://courses.cs.washington.edu/courses/cse481p/23sp/readings/W3S1/how-technology-hijacks-peoples-minds-TristanHarris.pdf"
+   },
+   {
+    "titre": "Sean Parker sur Facebook (CBS, novembre 2017)",
+    "url": "https://www.cbsnews.com/amp/sanfrancisco/news/sean-parker-facebook-exploiting-human-psychology"
+   },
+   {
+    "titre": "Chamath Palihapitiya à Stanford (CNBC, décembre 2017)",
+    "url": "https://www.cnbc.com/2017/12/11/former-facebook-exec-chamath-palihapitiya-on-social-media.html"
+   },
+   {
+    "titre": "Steve Jobs Was a Low-Tech Parent (New York Times, repris par l'Irish Times, 2014)",
+    "url": "https://www.irishtimes.com/business/sectors/technology/screen-time-steve-jobs-was-a-low-tech-parent-1.1929304"
+   },
+   {
+    "titre": "Facebook Files : documents internes sur Instagram et les adolescentes (2021)",
+    "url": "https://www.aljazeera.com/economy/2021/9/14/facebook-knows-instagram-is-harmful-to-teen-girls-wsj"
+   },
+   {
+    "titre": "Réponse de Meta sur ses recherches (2021)",
+    "url": "https://about.fb.com/news/2021/09/research-teen-well-being-and-instagram/amp"
+   },
+   {
+    "titre": "Projet Mercure : documents déposés en justice (Reuters, novembre 2025)",
+    "url": "https://www.rnz.co.nz/news/world/579751/meta-buried-causal-evidence-of-social-media-harm-us-court-filings-allege"
+   },
+   {
+    "titre": "Verdict de Los Angeles contre Meta et YouTube (25 mars 2026)",
+    "url": "https://abc7news.com/post/los-angeles-social-media-addiction-trial-jury-finds-instagram-youtube-liable-landmark-court-case/18771272/"
+   },
+   {
+    "titre": "Entente de Meta avec les procureurs généraux américains (26 août 2026)",
+    "url": "https://www.pearlcohen.com/meta-settles-with-attorneys-general-for-up-to-17-billion-agrees-to-design-changes/"
+   },
+   {
+    "titre": "Orben et Przybylski, Nature Human Behaviour (2019)",
+    "url": "https://www.oii.ox.ac.uk/technology-use-explains-at-most-0-4-of-adolescent-wellbeing/"
+   },
+   {
+    "titre": "Pew Research Center, expériences des ados sur TikTok, Instagram et Snapchat (avril 2026)",
+    "url": "https://www.pewresearch.org/internet/2026/04/15/teens-experiences-on-tiktok-instagram-and-snapchat/"
+   },
+   {
+    "titre": "Hunt et coll. (2018) : limiter les réseaux sociaux réduit dépression et solitude",
+    "url": "https://penntoday.upenn.edu/news/social-media-use-increases-depression-and-loneliness"
+   },
+   {
+    "titre": "Braghieri, Levy et Makarin, American Economic Review (2022)",
+    "url": "https://www.aeaweb.org/research/charts/social-media-mental-health-college"
+   },
+   {
+    "titre": "Test indépendant des comptes ados d'Instagram (septembre 2025)",
+    "url": "https://mollyrosefoundation.org/instagram-teen-accounts-fail-to-protect-children-first-of-its-kind-testing-of-safety-tools-reveals/"
+   },
+   {
+    "titre": "Cyberaide.ca : sextorsion",
+    "url": "https://www.cybertip.ca/en/online-harms/sextortion"
+   },
+   {
+    "titre": "Commission spéciale du Québec sur les impacts des écrans (2025)",
+    "url": "https://www.quebec.ca/nouvelles/actualites/details/impacts-des-ecrans-chez-les-jeunes-la-commission-speciale-depose-son-rapport-final-63234"
+   },
+   {
+    "titre": "Fiche complète des sources de l'épisode",
+    "url": "https://github.com/inukshukkanata-collab/coffre-fort-podcast/blob/main/derriere-lecran/sources/episode-001.md"
+   }
+  ]
+ }
+]

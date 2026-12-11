@@ -14,7 +14,7 @@ for e in sorted(eps, key=lambda e: e['num'], reverse=True):
     p = os.path.join(site, 'episodes', e['fichier']); d = dur(p); durees[e['num']] = d
     items.append(f'''<item><title>{html.escape(e["titre"])}</title><description>{html.escape(e["description"] + chr(10) + chr(10) + "Partager cet épisode : " + base + "/e/" + format(e["num"], "03d") + ".html")}</description>
 <enclosure url="{base}/episodes/{e["fichier"]}" length="{os.path.getsize(p)}" type="audio/mpeg"/>
-<guid isPermaLink="false">coffre-fort-{e["num"]:03d}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
+<guid isPermaLink="false">{e.get("guid", "coffre-fort-%03d" % e["num"])}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
 <content:encoded><![CDATA[<p>{html.escape(e["description"])}</p><p><a href="{base}/e/{e["num"]:03d}.html">Partager cet épisode</a></p>]]></content:encoded>
 <itunes:duration>{d//60}:{d%60:02d}</itunes:duration><itunes:episode>{e["num"]}</itunes:episode><itunes:explicit>false</itunes:explicit></item>''')
 feed = f'''<?xml version="1.0" encoding="UTF-8"?>
