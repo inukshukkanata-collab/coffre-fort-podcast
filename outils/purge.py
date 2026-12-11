@@ -31,8 +31,11 @@ def charger(cle):
 
 
 def ecrire(cle, p, eps):
+    # Garde l'indentation actuelle du fichier (les tâches de production peuvent la changer).
+    lignes = open(p, encoding='utf-8').read().splitlines()
+    indent = len(lignes[1]) - len(lignes[1].lstrip(' ')) if len(lignes) > 1 and lignes[1].strip() else EM[cle]['indent']
     with open(p, 'w', encoding='utf-8') as f:
-        json.dump(eps, f, ensure_ascii=False, indent=EM[cle]['indent'])
+        json.dump(eps, f, ensure_ascii=False, indent=indent)
         f.write('\n')
 
 
