@@ -25,7 +25,7 @@ for e in sorted(eps, key=lambda e: e['num'], reverse=True):
 <description>{html.escape(txt)}</description><content:encoded>{cdata(rich)}</content:encoded>
 <itunes:summary>{html.escape(e["description"])}</itunes:summary>
 <enclosure url="{base}/episodes/{e["fichier"]}" length="{os.path.getsize(p)}" type="audio/mpeg"/>
-<guid isPermaLink="false">{e.get("guid", "productivia-r3-%03d" % e["num"])}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
+<guid isPermaLink="false">{e.get("guid", "productivia-r4-%03d" % e["num"])}</guid><pubDate>{format_datetime(datetime.fromisoformat(e["date"]))}</pubDate>
 <itunes:duration>{d}</itunes:duration><itunes:episode>{e["num"]}</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item>''')
 desc = ("Chaque matin, jusqu'à cinq nouveaux outils ou fonctionnalités d'IA pour la productivité personnelle, "
         "en priorité Claude Pro et Copilot dans Microsoft 365 Premium, présentés à travers des cas pratiques complets "

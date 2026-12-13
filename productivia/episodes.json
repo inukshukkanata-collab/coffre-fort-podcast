@@ -282,7 +282,8 @@
         "titre": "Microsoft Canada, comparer les offres Microsoft 365",
         "url": "https://www.microsoft.com/en-ca/microsoft-365/buy/compare-all-microsoft-365-products"
       }
-    ]
+    ],
+    "supprime": "2026-12-13"
   },
   {
     "num": 6,
@@ -327,7 +328,8 @@
         "titre": "Anthropic, Share project threads by link (13 nov. 2026)",
         "url": "https://claude.com/changelog/share-threads-by-link"
       }
-    ]
+    ],
+    "supprime": "2026-12-13"
   },
   {
     "num": 7,
@@ -368,7 +370,8 @@
         "titre": "Anthropic, Claude Sonnet 4.6 leaves the model selector December 8",
         "url": "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector"
       }
-    ]
+    ],
+    "supprime": "2026-12-13"
   },
   {
     "num": 8,
@@ -425,6 +428,7 @@
         "titre": "Microsoft, Copilot app updates for personal, work, and school accounts",
         "url": "https://support.microsoft.com/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
       }
-    ]
+    ],
+    "supprime": "2026-12-13"
   }
 ]
