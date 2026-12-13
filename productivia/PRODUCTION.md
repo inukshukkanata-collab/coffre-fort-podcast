@@ -61,25 +61,25 @@ Application pratique :
 ## 4. Audio (voix Gemini 3.8 uniquement)
 ```
 cd <dépôt>/productivia
-TTS_ENGINE=gemini GEMINI_TTS_MODELS=gemini-3.8-flash-tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/productivia-r3-NNN.mp3 "Productiv'IA, épisode N : <titre>" N
-ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/productivia-r3-NNN.mp3
+TTS_ENGINE=gemini GEMINI_TTS_MODELS=gemini-3.8-flash-tts python3 outils/gen_audio.py scripts/episode-NNN.md episodes/productivia-r4-NNN.mp3 "Productiv'IA, épisode N : <titre>" N
+ffprobe -v error -show_entries format=duration -of default=nw=1 episodes/productivia-r4-NNN.mp3
 ```
 - Règle stricte de l'auditeur : uniquement les voix Gemini 3.8 de l'émission (ANTOINE = Puck, CAMILLE = Kore), identiques dans tout l'épisode et d'un épisode à l'autre, en français de France (`GEMINI_TTS_LANG=fr-FR`, réglé par défaut dans `gen_audio.py`), via le module partagé `../outils/gemini_tts.py`. Aucun repli (ni Gemini 3.1, ni Supertonic, ni Piper). La dernière ligne affichée doit être `moteur : gemini`. Si toutes les clés sont épuisées : ne pas publier et le signaler.
 - Les clés (GEMINI_API_KEY, GEMINI_API_KEY_2, …) tournent automatiquement ; ne jamais afficher ni écrire une clé. Quota partagé avec Coffre-Fort : éviter les régénérations inutiles.
 - Durée visée environ 20 min (19 à 21 min) ; sinon ajuster le script et régénérer une fois au plus. Habillage musical propre à l'émission (`outils/musique.py`, fa majeur).
 
 ## 5. Publication
-- Ajouter à `episodes.json` : `{"num": N, "titre": "Épisode N : <titre>", "description": "<2 à 3 phrases avec les éléments et leurs verdicts>", "date": "<AAAA-MM-JJ>T<HH:MM>:00-05:00", "fichier": "productivia-r3-NNN.mp3", "sources": [{"titre": "...", "url": "..."}]}` (-04:00 en heure d'été). Les sources officielles apparaissent dans la description de l'épisode.
+- Ajouter à `episodes.json` : `{"num": N, "titre": "Épisode N : <titre>", "description": "<2 à 3 phrases avec les éléments et leurs verdicts>", "date": "<AAAA-MM-JJ>T<HH:MM>:00-05:00", "fichier": "productivia-r4-NNN.mp3", "sources": [{"titre": "...", "url": "..."}]}` (-04:00 en heure d'été). Les sources officielles apparaissent dans la description de l'épisode.
 - Mettre à jour `outils-traites.md`.
 - `python3 outils/build_feed.py . https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia`
-  (régénère aussi les pages de partage `index.html` et `e/NNN.html` : les ajouter au commit avec `git add -A`). Fichiers MP3 nommés `productivia-r3-NNN.mp3` et GUID du flux préfixés `productivia-r3-` (relance du 4 décembre 2026) pour qu'Apple Podcasts ne serve jamais l'audio en cache d'un ancien épisode de même numéro. Ne jamais réutiliser un nom de fichier : un épisode refait prend un suffixe (`productivia-r3-NNNb.mp3`) et un champ `guid` nouveau dans `episodes.json`.
+  (régénère aussi les pages de partage `index.html` et `e/NNN.html` : les ajouter au commit avec `git add -A`). Fichiers MP3 nommés `productivia-r4-NNN.mp3` et GUID du flux préfixés `productivia-r4-` (relance du 4 décembre 2026, puis reprise à l'épisode 5 le 14 décembre 2026 après suppression des épisodes 5 à 8 : préfixe r4 pour ne jamais réutiliser les noms r3) pour qu'Apple Podcasts ne serve jamais l'audio en cache d'un ancien épisode de même numéro. Ne jamais réutiliser un nom de fichier : un épisode refait prend un suffixe (`productivia-r4-NNNb.mp3`) et un champ `guid` nouveau dans `episodes.json`.
 - Commit (« Productiv'IA, épisode N : <titre> ») et push sur `main` (`git pull --rebase origin main` avant). GitHub Pages publie en une à deux minutes. Vérifier que le MP3 et le flux répondent HTTP 200.
 
 ## 6. E-mail
 - Gmail `send_message` à inukshuk.kanata@gmail.com uniquement.
 - Objet : `Productiv'IA, épisode N : <titre>`
 - Corps en texte brut : une phrase d'intro avec la durée et ce qu'on découvre, le lien direct
-  `https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/episodes/productivia-r3-NNN.mp3`,
+  `https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/episodes/productivia-r4-NNN.mp3`,
   puis une ligne « Partager cet épisode : https://inukshukkanata-collab.github.io/coffre-fort-podcast/productivia/e/NNN.html »,
   « Au programme » avec un tiret par élément (nom, éditeur, verdict), puis les sources principales.
 - Pas de pièce jointe : envoyer le lien.
