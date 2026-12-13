@@ -430,5 +430,46 @@
       }
     ],
     "supprime": "2026-12-13"
+  },
+  {
+    "num": 9,
+    "titre": "Épisode 9 : Claude Duet prend les devants, des artefacts qu'on retouche sur place, et trois astuces pour les Fêtes",
+    "description": "Deux nouveautés de Claude : Claude Duet, l'assistant proactif sorti de son aperçu de recherche le 10 décembre 2026 et offert au Canada avec Claude Pro (À tester), et la modification d'un artefact directement depuis l'artefact, en bêta depuis le 30 novembre 2026 (À surveiller). Trois astuces : comparer deux soumissions PDF avec Claude Pro, organiser le réveillon dans une Page de Copilot, et répéter un appel difficile avec la voix de Copilot dans Microsoft 365 Premium (À tester).",
+    "date": "2026-12-13T14:53:00-05:00",
+    "fichier": "productivia-r4-009.mp3",
+    "sources": [
+      {
+        "titre": "Claude Duet is out of research preview (Anthropic, 10 déc. 2026)",
+        "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+      },
+      {
+        "titre": "Get started with Claude Duet (centre d'aide Anthropic)",
+        "url": "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet"
+      },
+      {
+        "titre": "Claude Duet : sécurité et confidentialité (Anthropic)",
+        "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security"
+      },
+      {
+        "titre": "Ask Claude from inside an artifact, now in beta (Anthropic, 30 nov. 2026)",
+        "url": "https://claude.com/changelog/ask-claude-inside-artifacts-beta"
+      },
+      {
+        "titre": "Upload files to Claude (centre d'aide Anthropic)",
+        "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude"
+      },
+      {
+        "titre": "Get started with Microsoft Copilot Pages (Microsoft)",
+        "url": "https://support.microsoft.com/microsoft-copilot/using-copilot-pages"
+      },
+      {
+        "titre": "Using Copilot Voice with Microsoft Copilot (Microsoft)",
+        "url": "https://support.microsoft.com/en-us/microsoft-copilot/using-copilot-voice-with-microsoft-copilot"
+      },
+      {
+        "titre": "AI credits and limits for Microsoft 365 subscriptions (Microsoft)",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions"
+      }
+    ]
   }
 ]

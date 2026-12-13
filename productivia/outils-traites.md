@@ -1,6 +1,6 @@
 # Outils déjà traités dans Productiv'IA
 
-Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents effacés). Une ligne par élément : épisode, date de la nouveauté, verdict. Les épisodes 5 à 8 de la première numérotation ont été supprimés le 13 décembre 2026 à la demande de l'auditeur ; la numérotation continue : le prochain épisode, le 14 décembre 2026, porte le numéro 9. Leurs éléments, marqués « (supprimé) », restent listés pour éviter les répétitions. Ne pas re-présenter un élément ni une astuce ; les « À SURVEILLER » sont à revérifier.
+Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents effacés). Une ligne par élément : épisode, date de la nouveauté, verdict. Les épisodes 5 à 8 de la première numérotation ont été supprimés le 13 décembre 2026 à la demande de l'auditeur ; la numérotation continue : l'épisode 9 a été produit le 13 décembre 2026, puis un épisode par jour (10, 11…). Leurs éléments, marqués « (supprimé) », restent listés pour éviter les répétitions. Ne pas re-présenter un élément ni une astuce ; les « À SURVEILLER » sont à revérifier.
 
 | Épisode | Élément (éditeur) | Offre | Nouveauté | Date | Verdict | À suivre |
 |---|---|---|---|---|---|---|
@@ -32,6 +32,8 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 8 (supprimé) | Mode vocal avec outils connectés et nouvelles langues dont le français (Anthropic) | Toutes offres (Free : Haiku et un outil) | Opus/Sonnet/Haiku en vocal, Gmail, Google Agenda, Google Docs, Slack, recherche web ; transcription conservée, audio supprimé | 2026-07-23 | À TESTER | Fin de la bêta des langues ; approbation avant action |
 | 8 (supprimé) | Reflect (bilan mensuel), rappels de pause et heures calmes (Anthropic) | Free, Pro, Max, Ultra (bêta) | Bilan d'usage (thèmes, heure de pointe, temps estimé) si mémoire activée ; rappels de pause ; heures calmes non bloquantes ; objectifs (Pro+) | 2026-07-09 | À TESTER | Effet des heures calmes sur notifications et tâches planifiées |
 | 8 (supprimé) | Claude Science dans Claude (Anthropic) | Pro, Max, Ultra (bêta), ordinateur | Plugins d'analyse : code exécuté, figures, tableaux, Reviewer ; plugins sciences de la vie | 2026-12-02 | À SURVEILLER | Fin de la bêta ; compatibilité avec la nouvelle version des projets |
+| 9 | Claude Duet, sortie de l'aperçu de recherche (Anthropic) | Pro, Max, Ultra, Team (153 pays dont le Canada) | Assistant proactif : surveille Gmail, Google Agenda, Drive ; approbation avant envoi ou paiement ; bilan du matin | 2026-12-10 | À TESTER | Langues prises en charge (français) ; Calendrier/Rappels Apple hors États-Unis |
+| 9 | Demander à Claude depuis un artefact (Anthropic) | Certains comptes Pro, Max, Ultra (bêta) | Icône de Claude dans l'artefact : pointer, demander, nouvelle version, Annuler | 2026-11-30 | À SURVEILLER | Fin du déploiement ; applications iOS et Android |
 
 ## Astuces déjà présentées (compléments quand il manque de nouveautés)
 | Épisode | Outil | Astuce / cas concret |
@@ -48,11 +50,14 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 7 (supprimé) | Compétences (Claude, toutes offres) | Créer en discutant une compétence de bilan de budget mensuel à partir d'un CSV téléchargé à la main |
 | 8 (supprimé) | Discuter avec un document dans Word (Copilot, Personnel, Famille, Premium) | Questions sur une police d'assurance auto avec passages cités avant le renouvellement |
 | 8 (supprimé) | Images dans Claude (toutes offres dont Pro) | Photos des reçus des Fêtes mises en tableau trié par date limite de retour, « à vérifier » au lieu de deviner |
+| 9 | Envoi de fichiers PDF (Claude Pro) | Comparer deux soumissions de rénovation ligne par ligne, page citée, « non précisé » au lieu de deviner |
+| 9 | Copilot Pages (Personnel, Famille, Premium) | Page vivante pour le réveillon : menu, épicerie par rayon, horaire, allergènes vérifiés à la main |
+| 9 | Copilot Voice (Premium : utilisation supérieure) | Jeu de rôle pour répéter un appel de négociation avec un fournisseur de cellulaire |
 
 ## Pistes pour les prochains épisodes (non traitées, à revérifier)
-- ChatGPT : Live Dictation (18 nov. 2026, toutes offres, mondial) — vérifier s'il fait mieux que la dictée de Claude ; verrouillage de conversations (oct. 2026).
+- ChatGPT : Live Dictation (18 nov. 2026, toutes offres, mondial ; help.openai.com illisible le 13 déc.) — vérifier s'il fait mieux que la dictée de Claude ; verrouillage de conversations (oct. 2026).
 - Claude : Claude Data (10 nov. 2026, offres payantes) si un connecteur grand public est confirmé ; Claude Motion (8 oct. 2026, Team/Enterprise seulement) ; page Plugins unique (20 nov. 2026, mineur). La connexion automatique (1er déc. 2026) exige un administrateur : offres organisation.
-- Claude Duet : États-Unis seulement (à revérifier pour le Canada). Personal Finance : banques américaines seulement.
+- Claude Duet : traité ép. 9 (offert au Canada). Personal Finance : banques américaines seulement.
 - Copilot Premium : nouveautés grand public de Word, Excel, PowerPoint, Outlook de moins de 6 mois ; aperçus audio OneDrive si le français arrive.
 - Perplexity : Computer inclus chaque semaine dans Pro (25 nov. 2026) — équivalent Cowork (écarté ép. 7 pour cette raison).
 - Claude : migration des styles en compétences (date non publiée) ; MCP elicitation (24 nov. 2026, Pro).
