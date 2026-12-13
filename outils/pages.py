@@ -36,6 +36,12 @@ EMISSIONS = {
                "Une experte et un ado qui défend son usage, chaque affirmation sourcée.",
         couleurs='--fond:#120a26;--carte:#1c1436;--bord:#2e2450;--accent:#ff6080;--texte:#eee;--doux:#b5aed0',
         autre=('Coffre-Fort', '../index.html')),
+    'localia': dict(
+        nom="Local'IA", cover='cover.jpg', noindex=True,
+        resume="Chaque matin, de quoi construire son assistant IA 100 % local sur Mac, au plus près de Claude, ChatGPT, "
+               "Gemini et Copilot, sans que ses données quittent le Mac. Sources officielles, prix au Canada.",
+        couleurs='--fond:#071a17;--carte:#0e2622;--bord:#1b3a34;--accent:#5fe0b5;--texte:#eee;--doux:#a3c4bc',
+        autre=('Coffre-Fort', '../index.html')),
 }
 
 esc = lambda s: html.escape(str(s), quote=True)
@@ -87,7 +93,7 @@ def carte(e, d, base, prefixe, cochable):
 
 
 def build_pages(site, base, cle, eps, durees, racine):
-    """site : dossier de l'émission ; base : son URL publique ; cle : 'coffre-fort', 'productivia', 'dealia' ou 'derriere-lecran' ;
+    """site : dossier de l'émission ; base : son URL publique ; cle : 'coffre-fort', 'productivia', 'dealia', 'derriere-lecran' ou 'localia' ;
     durees : {num: secondes} ; racine : chemin relatif du dossier vers la racine du dépôt ('' ou '../')."""
     em = EMISSIONS[cle]
     base = base.rstrip('/')
