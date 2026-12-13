@@ -1,6 +1,6 @@
 # Outils déjà traités dans Productiv'IA
 
-Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents effacés). Une ligne par élément : épisode, date de la nouveauté, verdict. Les épisodes 5 à 8 de la première numérotation ont été supprimés le 13 décembre 2026 à la demande de l'auditeur ; la numérotation reprend à 5 le 14 décembre 2026. Leurs éléments, marqués « (supprimé) », restent listés pour éviter les répétitions. Ne pas re-présenter un élément ni une astuce ; les « À SURVEILLER » sont à revérifier.
+Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents effacés). Une ligne par élément : épisode, date de la nouveauté, verdict. Les épisodes 5 à 8 de la première numérotation ont été supprimés le 13 décembre 2026 à la demande de l'auditeur ; la numérotation continue : le prochain épisode, le 14 décembre 2026, porte le numéro 9. Leurs éléments, marqués « (supprimé) », restent listés pour éviter les répétitions. Ne pas re-présenter un élément ni une astuce ; les « À SURVEILLER » sont à revérifier.
 
 | Épisode | Élément (éditeur) | Offre | Nouveauté | Date | Verdict | À suivre |
 |---|---|---|---|---|---|---|
