@@ -1,0 +1,51 @@
+[
+  {
+    "num": 1,
+    "titre": "Épisode 1 : le point de départ, ce que votre MacBook sait déjà faire, et ce qu'un Mac Studio changerait",
+    "description": "Premier épisode. Le modèle d'Apple déjà installé dans macOS 27 avec l'outil fm (à tester, sans l'option Private Cloud Compute) ; Qwen4-35B-A3B, le nouveau modèle ouvert du 4 décembre, trop gros pour 24 Go (pas prioritaire sur le portable, à surveiller pour un Mac Studio) ; la recherche web privée avec SearXNG et Open WebUI (à tester : la requête sort, vos données restent) ; et le matériel, Mac Studio M5 Max dès 3 499 $ CA et M5 Ultra dès 7 799 $ CA, avec LM Link pour relier deux Mac (à surveiller).",
+    "date": "2026-12-13T13:44:00-05:00",
+    "fichier": "localia-001.mp3",
+    "sources": [
+      {
+        "titre": "Apple, WWDC26 : Build AI-powered scripts with the fm CLI and Python SDK",
+        "url": "https://developer.apple.com/videos/play/wwdc2026/334/"
+      },
+      {
+        "titre": "Apple Newsroom, mises à jour logicielles disponibles (14 septembre 2026)",
+        "url": "https://www.apple.com/newsroom/2026/09/major-updates-for-apples-software-platforms-are-now-available/"
+      },
+      {
+        "titre": "Qwen, fiche du modèle Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+      },
+      {
+        "titre": "Hugging Face, Welcome Qwen 4 (4 décembre 2026)",
+        "url": "https://huggingface.co/blog/qwen4"
+      },
+      {
+        "titre": "Unsloth, Qwen4-35B-A3B en GGUF (tailles des fichiers)",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF"
+      },
+      {
+        "titre": "Open WebUI, SearXNG comme moteur de recherche web",
+        "url": "https://docs.openwebui.com/features/chat-conversations/web-search/providers/searxng"
+      },
+      {
+        "titre": "Ollama, recherche web",
+        "url": "https://docs.ollama.com/capabilities/web-search"
+      },
+      {
+        "titre": "Apple Canada, nouveau Mac Studio avec M5 Max et M5 Ultra (25 août 2026)",
+        "url": "https://www.apple.com/ca/newsroom/2026/08/apple-introduces-new-mac-studio-with-m5-max-and-m5-ultra/"
+      },
+      {
+        "titre": "Apple Canada, Mac mini et Mac Studio disponibles (22 septembre 2026)",
+        "url": "https://www.apple.com/ca/newsroom/2026/09/the-new-mac-mini-and-mac-studio-are-available-today/"
+      },
+      {
+        "titre": "LM Studio, LM Link et sa foire aux questions",
+        "url": "https://lmstudio.ai/docs/lmlink/basics/faq"
+      }
+    ]
+  }
+]
