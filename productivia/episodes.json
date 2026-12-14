@@ -471,5 +471,50 @@
         "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions"
       }
     ]
+  },
+  {
+    "num": 10,
+    "titre": "Épisode 10 : la nouvelle application Copilot avant le 31 décembre, des images cohérentes avec Gemini, et trois astuces pour préparer janvier",
+    "description": "Deux nouveautés : la nouvelle application Copilot pour les comptes personnels, avec migration de l'historique à faire avant le 31 décembre 2026 (À tester, urgent), et Nano Banana 3 dans l'application Gemini, lancé le 8 décembre 2026, pour des visuels au même style sur fond transparent (À tester). Trois astuces : planifier janvier avec le connecteur Google Agenda et rassembler les reçus de l'année avec le connecteur Google Drive dans Claude Pro, et apprendre une compétence avec le mode Étudier et apprendre de Copilot dans Microsoft 365 Premium (À tester).",
+    "date": "2026-12-14T05:30:00-05:00",
+    "fichier": "productivia-r4-010.mp3",
+    "sources": [
+      {
+        "titre": "Changes to the Microsoft Copilot app (Microsoft)",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app"
+      },
+      {
+        "titre": "Troubleshoot content in the updated Copilot app (Microsoft)",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/troubleshoot-content-copilot-app"
+      },
+      {
+        "titre": "Microsoft 365 Premium, prix au Canada (Microsoft)",
+        "url": "https://www.microsoft.com/en-ca/microsoft-365/premium"
+      },
+      {
+        "titre": "Nano Banana 3 in the Gemini app (Google, 8 déc. 2026)",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+      },
+      {
+        "titre": "Nano Banana 3 (Google, 8 déc. 2026)",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      },
+      {
+        "titre": "Offres Google AI au Canada (Google)",
+        "url": "https://gemini.google/ca/advanced/"
+      },
+      {
+        "titre": "Use Google Workspace connectors (centre d'aide Anthropic)",
+        "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+      },
+      {
+        "titre": "Conversation modes in Microsoft Copilot (Microsoft)",
+        "url": "https://support.microsoft.com/en-us/microsoft-copilot/conversation-modes-in-microsoft-copilot"
+      },
+      {
+        "titre": "AI credits and limits for Microsoft 365 subscriptions (Microsoft)",
+        "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/ai-credits-and-limits-for-microsoft-365-subscriptions"
+      }
+    ]
   }
 ]

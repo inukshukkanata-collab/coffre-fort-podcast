@@ -1,6 +1,6 @@
 # Outils déjà traités dans Productiv'IA
 
-Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents effacés). Une ligne par élément : épisode, date de la nouveauté, verdict. Les épisodes 5 à 8 de la première numérotation ont été supprimés le 13 décembre 2026 à la demande de l'auditeur ; la numérotation continue : l'épisode 9 a été produit le 13 décembre 2026, puis un épisode par jour (10, 11…). Leurs éléments, marqués « (supprimé) », restent listés pour éviter les répétitions. Ne pas re-présenter un élément ni une astuce ; les « À SURVEILLER » sont à revérifier.
+Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents effacés). Une ligne par élément : épisode, date de la nouveauté, verdict. Les épisodes 5 à 8 de la première numérotation ont été supprimés le 13 décembre 2026 à la demande de l'auditeur ; la numérotation continue : l'épisode 9 a été produit le 13 décembre 2026, l'épisode 10 le 14 décembre 2026, puis un épisode par jour (11, 12…). Leurs éléments, marqués « (supprimé) », restent listés pour éviter les répétitions. Ne pas re-présenter un élément ni une astuce ; les « À SURVEILLER » sont à revérifier.
 
 | Épisode | Élément (éditeur) | Offre | Nouveauté | Date | Verdict | À suivre |
 |---|---|---|---|---|---|---|
@@ -34,6 +34,8 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 8 (supprimé) | Claude Science dans Claude (Anthropic) | Pro, Max, Ultra (bêta), ordinateur | Plugins d'analyse : code exécuté, figures, tableaux, Reviewer ; plugins sciences de la vie | 2026-12-02 | À SURVEILLER | Fin de la bêta ; compatibilité avec la nouvelle version des projets |
 | 9 | Claude Duet, sortie de l'aperçu de recherche (Anthropic) | Pro, Max, Ultra, Team (153 pays dont le Canada) | Assistant proactif : surveille Gmail, Google Agenda, Drive ; approbation avant envoi ou paiement ; bilan du matin | 2026-12-10 | À TESTER | Langues prises en charge (français) ; Calendrier/Rappels Apple hors États-Unis |
 | 9 | Demander à Claude depuis un artefact (Anthropic) | Certains comptes Pro, Max, Ultra (bêta) | Icône de Claude dans l'artefact : pointer, demander, nouvelle version, Annuler | 2026-11-30 | À SURVEILLER | Fin du déploiement ; applications iOS et Android |
+| 10 | Nouvelle application Copilot pour les comptes personnels (Microsoft) | Gratuit ; limites plus élevées pour Microsoft 365 (Premium) | Word, Excel, Outlook, fichiers, courriel et agenda dans l'application ; Projets devenus Notebooks ; Tasks passé à Cowork ; migration avant le 31 déc. 2026 | Pages d'aide du 1er déc. 2026 (lancement non daté) | À TESTER (urgent avant le 31 déc.) | Export complet de l'historique ; régions |
+| 10 | Nano Banana 3 et nouvelle expérience d'images dans Gemini (Google) | Gratuit 18 ans et plus ; AI Pro/Ultra : 10 images | Galerie, styles personnalisés appelés par @nom, édition objet par objet, fonds transparents, calques | 2026-12-08 | À TESTER | Langues du texte dans l'image ; confidentialité des images envoyées ; équivalent Copilot (styles, fonds transparents) |
 
 ## Astuces déjà présentées (compléments quand il manque de nouveautés)
 | Épisode | Outil | Astuce / cas concret |
@@ -53,6 +55,9 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 9 | Envoi de fichiers PDF (Claude Pro) | Comparer deux soumissions de rénovation ligne par ligne, page citée, « non précisé » au lieu de deviner |
 | 9 | Copilot Pages (Personnel, Famille, Premium) | Page vivante pour le réveillon : menu, épicerie par rayon, horaire, allergènes vérifiés à la main |
 | 9 | Copilot Voice (Premium : utilisation supérieure) | Jeu de rôle pour répéter un appel de négociation avec un fournisseur de cellulaire |
+| 10 | Connecteur Google Agenda (Claude Pro) | Planifier janvier : créneaux libres, trois événements récurrents (sport, paperasse), liste exigée avant création, agenda précisé |
+| 10 | Connecteur Google Drive (Claude Pro) | Tableau des reçus de dons et de frais médicaux de l'année dans un dossier Drive, « à vérifier » au lieu de deviner, doublons signalés |
+| 10 | Mode Étudier et apprendre (Copilot, Personnel, Famille, Premium) | Apprendre les tableaux croisés dynamiques d'Excel pas à pas avec quiz final |
 
 ## Pistes pour les prochains épisodes (non traitées, à revérifier)
 - ChatGPT : Live Dictation (18 nov. 2026, toutes offres, mondial ; help.openai.com illisible le 13 déc.) — vérifier s'il fait mieux que la dictée de Claude ; verrouillage de conversations (oct. 2026).
@@ -64,3 +69,6 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 - Gemini : utilisation de l'ordinateur sur Mac (États-Unis seulement au 19 nov. 2026).
 - Copilot dans Excel : « Record a skill » (page du 2 déc. 2026, en déploiement) — vérifier l'inclusion dans Microsoft 365 Premium avant d'en parler.
 - Claude : intégration QuickBooks (8 déc. 2026, États-Unis seulement) — revérifier pour le Canada.
+- Claude : voix sur CarPlay et plusieurs comptes sur mobile (annoncés sur X le 29 oct. 2026 selon la presse) — à confirmer sur une page officielle d'Anthropic avant d'en parler.
+- ChatGPT : connexion 1Password (2 déc. 2026, Plus) — help.openai.com illisible le 14 déc.
+- Copilot : « Coaching by Copilot » dans Outlook — vérifier l'inclusion pour les comptes personnels ; aperçus audio OneDrive toujours en anglais seulement (14 déc. 2026).
