@@ -12,6 +12,28 @@
 <image><url>https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/cover.jpg</url><title>Local'IA</title><link>https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<item><title>Épisode 2 : le cerveau qui tient dans vingt-quatre gigaoctets, et comment le faire aller plus vite</title>
+<description>Qwen3.8-27B, le modèle dense de la mi-août qui tient dans 24 Go en version d&#x27;environ 14 Go (à tester) ; le décodage spéculatif avec les assistants MTP de LM Studio 0.4.22 (à tester, chronomètre en main) ; Splash, le moteur ultra-rapide d&#x27;Inco AI, qui exige 36 Go dans LM Studio (à surveiller sur le portable, critère d&#x27;achat pour un Mac Studio) ; et Molmo 3 d&#x27;Ai2, des yeux en 3D pour votre assistant, en anglais seulement (à tester).
+
+Partager cet épisode : https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/e/002.html
+
+Sources :
+- Qwen, fiche du modèle Qwen3.8-27B : https://huggingface.co/Qwen/Qwen3.8-27B
+- Unsloth, Qwen3.8-27B en GGUF (tailles des fichiers, fichier MTP) : https://huggingface.co/unsloth/Qwen3.8-27B-GGUF
+- Ollama, qwen3.8 : https://ollama.com/library/qwen3.8
+- LM Studio 0.4.22 : assistants DFlash, DSpark et MTP (28 août 2026) : https://lmstudio.ai/changelog/lmstudio-v0.4.22
+- LM Studio, documentation du décodage spéculatif : https://lmstudio.ai/docs/app/advanced/speculative-decoding
+- LM Studio, Splash Engine (18 septembre 2026) : https://lmstudio.ai/blog/splash-engine
+- LM Studio, journal des modifications : https://lmstudio.ai/changelog/lmstudio
+- Inco AI, Splash (README) : https://raw.githubusercontent.com/incoai/splash/main/README.md
+- Inco AI, Splash : performances sur Mac à 24 Go : https://raw.githubusercontent.com/incoai/splash/main/docs/performance.md
+- Ai2, Molmo 3 (3 décembre 2026) : https://allenai.org/blog/molmo3
+- Ai2, fiche du modèle Molmo3-8B : https://huggingface.co/allenai/Molmo3-8B
+- Ollama, molmo3 : https://ollama.com/library/molmo3</description><content:encoded><![CDATA[<p>Qwen3.8-27B, le modèle dense de la mi-août qui tient dans 24 Go en version d&#x27;environ 14 Go (à tester) ; le décodage spéculatif avec les assistants MTP de LM Studio 0.4.22 (à tester, chronomètre en main) ; Splash, le moteur ultra-rapide d&#x27;Inco AI, qui exige 36 Go dans LM Studio (à surveiller sur le portable, critère d&#x27;achat pour un Mac Studio) ; et Molmo 3 d&#x27;Ai2, des yeux en 3D pour votre assistant, en anglais seulement (à tester).</p><p><a href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/e/002.html">Partager cet épisode</a></p><p>Sources :</p><ul><li><a href="https://huggingface.co/Qwen/Qwen3.8-27B">Qwen, fiche du modèle Qwen3.8-27B</a></li><li><a href="https://huggingface.co/unsloth/Qwen3.8-27B-GGUF">Unsloth, Qwen3.8-27B en GGUF (tailles des fichiers, fichier MTP)</a></li><li><a href="https://ollama.com/library/qwen3.8">Ollama, qwen3.8</a></li><li><a href="https://lmstudio.ai/changelog/lmstudio-v0.4.22">LM Studio 0.4.22 : assistants DFlash, DSpark et MTP (28 août 2026)</a></li><li><a href="https://lmstudio.ai/docs/app/advanced/speculative-decoding">LM Studio, documentation du décodage spéculatif</a></li><li><a href="https://lmstudio.ai/blog/splash-engine">LM Studio, Splash Engine (18 septembre 2026)</a></li><li><a href="https://lmstudio.ai/changelog/lmstudio">LM Studio, journal des modifications</a></li><li><a href="https://raw.githubusercontent.com/incoai/splash/main/README.md">Inco AI, Splash (README)</a></li><li><a href="https://raw.githubusercontent.com/incoai/splash/main/docs/performance.md">Inco AI, Splash : performances sur Mac à 24 Go</a></li><li><a href="https://allenai.org/blog/molmo3">Ai2, Molmo 3 (3 décembre 2026)</a></li><li><a href="https://huggingface.co/allenai/Molmo3-8B">Ai2, fiche du modèle Molmo3-8B</a></li><li><a href="https://ollama.com/library/molmo3">Ollama, molmo3</a></li></ul>]]></content:encoded>
+<itunes:summary>Qwen3.8-27B, le modèle dense de la mi-août qui tient dans 24 Go en version d&#x27;environ 14 Go (à tester) ; le décodage spéculatif avec les assistants MTP de LM Studio 0.4.22 (à tester, chronomètre en main) ; Splash, le moteur ultra-rapide d&#x27;Inco AI, qui exige 36 Go dans LM Studio (à surveiller sur le portable, critère d&#x27;achat pour un Mac Studio) ; et Molmo 3 d&#x27;Ai2, des yeux en 3D pour votre assistant, en anglais seulement (à tester).</itunes:summary>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/episodes/localia-002.mp3" length="20073904" type="audio/mpeg"/>
+<guid isPermaLink="false">localia-002</guid><pubDate>Mon, 14 Dec 2026 06:01:00 -0500</pubDate>
+<itunes:duration>1254</itunes:duration><itunes:episode>2</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 1 : le point de départ, ce que votre MacBook sait déjà faire, et ce qu&#x27;un Mac Studio changerait</title>
 <description>Premier épisode. Le modèle d&#x27;Apple déjà installé dans macOS 27 avec l&#x27;outil fm (à tester, sans l&#x27;option Private Cloud Compute) ; Qwen4-35B-A3B, le nouveau modèle ouvert du 4 décembre, trop gros pour 24 Go (pas prioritaire sur le portable, à surveiller pour un Mac Studio) ; la recherche web privée avec SearXNG et Open WebUI (à tester : la requête sort, vos données restent) ; et le matériel, Mac Studio M5 Max dès 3 499 $ CA et M5 Ultra dès 7 799 $ CA, avec LM Link pour relier deux Mac (à surveiller).
 

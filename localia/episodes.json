@@ -47,5 +47,62 @@
         "url": "https://lmstudio.ai/docs/lmlink/basics/faq"
       }
     ]
+  },
+  {
+    "num": 2,
+    "titre": "Épisode 2 : le cerveau qui tient dans vingt-quatre gigaoctets, et comment le faire aller plus vite",
+    "description": "Qwen3.8-27B, le modèle dense de la mi-août qui tient dans 24 Go en version d'environ 14 Go (à tester) ; le décodage spéculatif avec les assistants MTP de LM Studio 0.4.22 (à tester, chronomètre en main) ; Splash, le moteur ultra-rapide d'Inco AI, qui exige 36 Go dans LM Studio (à surveiller sur le portable, critère d'achat pour un Mac Studio) ; et Molmo 3 d'Ai2, des yeux en 3D pour votre assistant, en anglais seulement (à tester).",
+    "date": "2026-12-14T06:01:00-05:00",
+    "fichier": "localia-002.mp3",
+    "sources": [
+      {
+        "titre": "Qwen, fiche du modèle Qwen3.8-27B",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+      },
+      {
+        "titre": "Unsloth, Qwen3.8-27B en GGUF (tailles des fichiers, fichier MTP)",
+        "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+      },
+      {
+        "titre": "Ollama, qwen3.8",
+        "url": "https://ollama.com/library/qwen3.8"
+      },
+      {
+        "titre": "LM Studio 0.4.22 : assistants DFlash, DSpark et MTP (28 août 2026)",
+        "url": "https://lmstudio.ai/changelog/lmstudio-v0.4.22"
+      },
+      {
+        "titre": "LM Studio, documentation du décodage spéculatif",
+        "url": "https://lmstudio.ai/docs/app/advanced/speculative-decoding"
+      },
+      {
+        "titre": "LM Studio, Splash Engine (18 septembre 2026)",
+        "url": "https://lmstudio.ai/blog/splash-engine"
+      },
+      {
+        "titre": "LM Studio, journal des modifications",
+        "url": "https://lmstudio.ai/changelog/lmstudio"
+      },
+      {
+        "titre": "Inco AI, Splash (README)",
+        "url": "https://raw.githubusercontent.com/incoai/splash/main/README.md"
+      },
+      {
+        "titre": "Inco AI, Splash : performances sur Mac à 24 Go",
+        "url": "https://raw.githubusercontent.com/incoai/splash/main/docs/performance.md"
+      },
+      {
+        "titre": "Ai2, Molmo 3 (3 décembre 2026)",
+        "url": "https://allenai.org/blog/molmo3"
+      },
+      {
+        "titre": "Ai2, fiche du modèle Molmo3-8B",
+        "url": "https://huggingface.co/allenai/Molmo3-8B"
+      },
+      {
+        "titre": "Ollama, molmo3",
+        "url": "https://ollama.com/library/molmo3"
+      }
+    ]
   }
 ]
