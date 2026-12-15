@@ -36,6 +36,9 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 9 | Demander à Claude depuis un artefact (Anthropic) | Certains comptes Pro, Max, Ultra (bêta) | Icône de Claude dans l'artefact : pointer, demander, nouvelle version, Annuler | 2026-11-30 | À SURVEILLER | Fin du déploiement ; applications iOS et Android |
 | 10 | Nouvelle application Copilot pour les comptes personnels (Microsoft) | Gratuit ; limites plus élevées pour Microsoft 365 (Premium) | Word, Excel, Outlook, fichiers, courriel et agenda dans l'application ; Projets devenus Notebooks ; Tasks passé à Cowork ; migration avant le 31 déc. 2026 | Pages d'aide du 1er déc. 2026 (lancement non daté) | À TESTER (urgent avant le 31 déc.) | Export complet de l'historique ; régions |
 | 10 | Nano Banana 3 et nouvelle expérience d'images dans Gemini (Google) | Gratuit 18 ans et plus ; AI Pro/Ultra : 10 images | Galerie, styles personnalisés appelés par @nom, édition objet par objet, fonds transparents, calques | 2026-12-08 | À TESTER | Langues du texte dans l'image ; confidentialité des images envoyées ; équivalent Copilot (styles, fonds transparents) |
+| 11 | Widgets de l'écran d'accueil créés par Claude (Anthropic) | Pro, Max, Ultra (bêta), iOS 26.4+ et Android 12+ | Widget personnel demandé dans une conversation : données saisies, un connecteur, site, tâche planifiée ; données locales | 2026-12-14 | À TESTER | Régions et langues ; fin de la bêta |
+| 11 | Déplacer une conversation dans un projet (Anthropic) | Pro, Max, Ultra individuels (bêta) | « Move to project » vers un projet privé, irréversible, nouvelle version des projets | 2026-12-14 | À TESTER | Fin du déploiement |
+| 11 | Fichier complet via le connecteur Microsoft 365 (Anthropic) | Pro, Max, Ultra (déploiement) | Claude demande le fichier entier et non le texte extrait ; copie dans la session | 2026-12-11 | À SURVEILLER | Comptes personnels confirmés ; taille maximale ; conservation de la copie |
 
 ## Astuces déjà présentées (compléments quand il manque de nouveautés)
 | Épisode | Outil | Astuce / cas concret |
@@ -58,6 +61,8 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 10 | Connecteur Google Agenda (Claude Pro) | Planifier janvier : créneaux libres, trois événements récurrents (sport, paperasse), liste exigée avant création, agenda précisé |
 | 10 | Connecteur Google Drive (Claude Pro) | Tableau des reçus de dons et de frais médicaux de l'année dans un dossier Drive, « à vérifier » au lieu de deviner, doublons signalés |
 | 10 | Mode Étudier et apprendre (Copilot, Personnel, Famille, Premium) | Apprendre les tableaux croisés dynamiques d'Excel pas à pas avec quiz final |
+| 11 | Claude dans Excel (Claude Pro) | Calendrier d'entretien 2027 et fins de garantie à partir de deux onglets, « À préciser » au lieu de deviner |
+| 11 | Modifier avec Copilot (ex-mode Agent) dans Word (Personnel, Famille, Premium) | Notes en vrac réorganisées sur place en guide pour la personne qui garde la maison, ambiguïtés surlignées |
 
 ## Pistes pour les prochains épisodes (non traitées, à revérifier)
 - ChatGPT : Live Dictation (18 nov. 2026, toutes offres, mondial ; help.openai.com illisible le 13 déc.) — vérifier s'il fait mieux que la dictée de Claude ; verrouillage de conversations (oct. 2026).
@@ -67,7 +72,7 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 - Perplexity : Computer inclus chaque semaine dans Pro (25 nov. 2026) — équivalent Cowork (écarté ép. 7 pour cette raison).
 - Claude : migration des styles en compétences (date non publiée) ; MCP elicitation (24 nov. 2026, Pro).
 - Gemini : utilisation de l'ordinateur sur Mac (États-Unis seulement au 19 nov. 2026).
-- Copilot dans Excel : « Record a skill » (page du 2 déc. 2026, en déploiement) — vérifier l'inclusion dans Microsoft 365 Premium avant d'en parler.
+- Copilot dans Excel : « Record a skill » (page du 2 déc. 2026, en déploiement) — vérifier l'inclusion dans Microsoft 365 Premium avant d'en parler. Copilot « Skills » et Brand Kits : réservés à « Microsoft Copilot (Premium) » des organisations (15 déc.).
 - Claude : intégration QuickBooks (8 déc. 2026, États-Unis seulement) — revérifier pour le Canada.
 - Claude : voix sur CarPlay et plusieurs comptes sur mobile (annoncés sur X le 29 oct. 2026 selon la presse) — à confirmer sur une page officielle d'Anthropic avant d'en parler.
 - ChatGPT : connexion 1Password (2 déc. 2026, Plus) — help.openai.com illisible le 14 déc.
