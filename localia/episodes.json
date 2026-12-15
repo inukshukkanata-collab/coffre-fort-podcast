@@ -104,5 +104,50 @@
         "url": "https://ollama.com/library/molmo3"
       }
     ]
+  },
+  {
+    "num": 3,
+    "titre": "Épisode 3 : une interface en un clic, une mémoire par projet, et un bibliothécaire pour vos documents",
+    "description": "Open WebUI Desktop 0.1, l'interface qui s'installe sans Docker (à tester) ; Open WebUI 0.14 et sa mémoire par projet avec citations au paragraphe, mise à jour de sécurité recommandée (à tester) ; EmbeddingGemma 2 de Google, le bibliothécaire de vos documents en moins de 400 Mo (à tester) ; et le cache des conversations MLX sur disque d'Ollama 0.40.22 (à surveiller).",
+    "date": "2026-12-15T06:05:00-05:00",
+    "fichier": "localia-003.mp3",
+    "sources": [
+      {
+        "titre": "Open WebUI, billet de la version 0.13 et Open WebUI Desktop 0.1 (4 novembre 2026)",
+        "url": "https://openwebui.com/blog/v0-13-0-your-model-gets-a-computer"
+      },
+      {
+        "titre": "Open WebUI Desktop, dépôt et page des versions",
+        "url": "https://github.com/open-webui/desktop"
+      },
+      {
+        "titre": "Open WebUI 0.14.0, notes de version (7 décembre 2026)",
+        "url": "https://github.com/open-webui/open-webui/releases/tag/v0.14.0"
+      },
+      {
+        "titre": "Google, annonce d'EmbeddingGemma 2 (6 octobre 2026)",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/"
+      },
+      {
+        "titre": "Google, fiche du modèle EmbeddingGemma 2",
+        "url": "https://ai.google.dev/gemma/docs/embeddinggemma/model_card_2"
+      },
+      {
+        "titre": "Ollama, embeddinggemma-2",
+        "url": "https://ollama.com/library/embeddinggemma-2"
+      },
+      {
+        "titre": "Unsloth, EmbeddingGemma 2 en GGUF (tailles des fichiers)",
+        "url": "https://huggingface.co/unsloth/embeddinggemma-2-GGUF"
+      },
+      {
+        "titre": "Ollama 0.40.22, notes de version",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22"
+      },
+      {
+        "titre": "Ollama, FAQ : cache des conversations MLX et désactivation du nuage",
+        "url": "https://docs.ollama.com/faq"
+      }
+    ]
   }
 ]

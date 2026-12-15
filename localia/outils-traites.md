@@ -12,11 +12,15 @@
 | 2 | Décodage spéculatif DFlash / DSpark / MTP (LM Studio 0.4.22) | Moteur / vitesse | Assistants de rédaction, llama.cpp ≥ 2.29.1 ; fichier MTP Qwen3.8-27B 1,37 Go | 2026-08-28 | À TESTER | Présence de MTP dans la liste ; prise en charge MLX |
 | 2 | Splash (Inco AI) dans LM Studio 0.4.25+ | Moteur | Moteur réglé par modèle, ≈ 2× plus rapide (DÉ) ; LM Studio exige ≥ 36 Go ; version indépendante testée sur 24 Go | 2026-09-18 | À SURVEILLER (24 Go) / À TESTER (≥ 36 Go) | Baisse du seuil mémoire ; nouveaux modèles pris en charge |
 | 2 | Molmo 3 (Ai2) | Vision | Vision 3D, pointage, 4B (4,5 Go) et 8B (7,4 Go) dans Ollama ; anglais seulement | 2026-12-03 | À TESTER | Version multilingue ; MLX |
+| 3 | Open WebUI Desktop 0.1 (Open WebUI) | Interface | Application Mac recentrée sur Open WebUI local, llama.cpp optionnel, AGPL-3.0, « aucune télémétrie » (DÉ) | 2026-11-03/04 | À TESTER | Emplacement des données ; maturité |
+| 3 | Open WebUI 0.14.0 | Mémoire / documents | Mémoire par projet (« Folder only »), citations au paragraphe et page PDF, reclassement, réindexation ; correctifs de sécurité | 2026-12-07 | À TESTER | Qualité de la mémoire avec Qwen3.8 ; licence à relire |
+| 3 | EmbeddingGemma 2 (Google) | Recherche dans ses documents (RAG) | Plongement multimodal 740M (texte 270M), Ollama `embeddinggemma-2:270m` 304–378 Mo, Apache 2.0 | 2026-10-06 | À TESTER | Qualité en français (non nommé) |
+| 3 | Ollama 0.40.22 : cache MLX sur disque | Moteur / mémoire de travail | Conversations MLX inactives rangées sur disque (24 h, 10 % du disque) ; OLLAMA_NO_CLOUD | 2026-12-05 (étiquette) / 12-11 (IN) | À SURVEILLER | Mesures sur M4 Pro ; extension aux GGUF |
 
 ## Pistes pour les prochains épisodes (non traitées)
 - Comparer Qwen3.8-27B (ép. 2) avec Gemma 4 12B / 26B-A4B en QAT (socle, mai 2026) pour le français.
-- Interfaces : Open WebUI 0.13, Jan, Msty, LM Studio (Splash traité ép. 2).
-- Mémoire à long terme et recherche dans ses documents (RAG local), embeddings (EmbeddingGemma 2 ?).
+- Interfaces : Jan, Msty ; AnythingLLM 1.21 (date à trouver, télémétrie par défaut) ; Open WebUI 0.13 (ordinateur, navigateur) pour l'épisode agents.
+- RAG : reclassement local (reranker) ; Qwen3-VL-Embedding ; recherche de photos avec EmbeddingGemma 2 multimodal.
 - Voix locale (reconnaissance et synthèse), lecture d'écran et de documents en français (Molmo 3 traité ép. 2).
 - Agents et MCP locaux : outils qui agissent sur le Mac, garde-fous.
 - Décodage spéculatif : mesures réelles MTP sur M4 Pro (traité ép. 2) ; DFlash 2.
