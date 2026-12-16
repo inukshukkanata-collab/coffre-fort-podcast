@@ -12,6 +12,28 @@
 <image><url>https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/cover.jpg</url><title>Local'IA</title><link>https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/</link></image>
 <itunes:category text="Technology"/>
 <itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<item><title>Épisode 4 : donner une voix à votre assistant, et des oreilles qui comprennent le français</title>
+<description>LFM3-Audio de Liquid AI, l&#x27;oreille et la bouche en français en moins de deux gigaoctets (à tester) ; Cohere Transcribe 2, la transcription locale annoncée comme la meilleure des modèles ouverts, avec sa version Nano (à tester) ; ZONOS3-Mini de Zyphra, une voix de synthèse rapide qui clone les voix, sans garde-fou (à surveiller) ; et le branchement de la dictée locale dans Open WebUI avec Ollama (à tester).
+
+Partager cet épisode : https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/e/004.html
+
+Sources :
+- Liquid AI, annonce de LFM3 (27 octobre 2026) : https://www.liquid.ai/blog/lfm3
+- Liquid AI, documentation de LFM3-Audio-2B : https://docs.liquid.ai/lfm/models/lfm3-audio-2b
+- LFM3-Audio-2B en GGUF (tailles des fichiers) : https://huggingface.co/LiquidAI/LFM3-Audio-2B-GGUF
+- Ollama, lfm3-audio : https://ollama.com/library/lfm3-audio
+- Cohere, annonce de Transcribe 2 et Transcribe 2 Nano (7 décembre 2026) : https://docs.cohere.com/changelog/transcribe-2
+- Cohere Transcribe 2, fiche du modèle : https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+- Zyphra, ZONOS3-Mini (9 novembre 2026) : https://zyphra.com/our-work/zonos3-mini
+- ZONOS3-Mini, dépôt officiel (serveur MLX) : https://github.com/Zyphra/ZONOS3-Mini
+- Ollama, transcription audio : https://docs.ollama.com/capabilities/audio
+- Ollama, synthèse vocale : https://docs.ollama.com/capabilities/speech
+- Ollama 0.40.11, notes de version (24 octobre 2026) : https://github.com/ollama/ollama/releases/tag/v0.40.11
+- Open WebUI, voix et reconnaissance vocale : https://docs.openwebui.com/features/voice/speech-to-text</description><content:encoded><![CDATA[<p>LFM3-Audio de Liquid AI, l&#x27;oreille et la bouche en français en moins de deux gigaoctets (à tester) ; Cohere Transcribe 2, la transcription locale annoncée comme la meilleure des modèles ouverts, avec sa version Nano (à tester) ; ZONOS3-Mini de Zyphra, une voix de synthèse rapide qui clone les voix, sans garde-fou (à surveiller) ; et le branchement de la dictée locale dans Open WebUI avec Ollama (à tester).</p><p><a href="https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/e/004.html">Partager cet épisode</a></p><p>Sources :</p><ul><li><a href="https://www.liquid.ai/blog/lfm3">Liquid AI, annonce de LFM3 (27 octobre 2026)</a></li><li><a href="https://docs.liquid.ai/lfm/models/lfm3-audio-2b">Liquid AI, documentation de LFM3-Audio-2B</a></li><li><a href="https://huggingface.co/LiquidAI/LFM3-Audio-2B-GGUF">LFM3-Audio-2B en GGUF (tailles des fichiers)</a></li><li><a href="https://ollama.com/library/lfm3-audio">Ollama, lfm3-audio</a></li><li><a href="https://docs.cohere.com/changelog/transcribe-2">Cohere, annonce de Transcribe 2 et Transcribe 2 Nano (7 décembre 2026)</a></li><li><a href="https://huggingface.co/CohereLabs/cohere-transcribe-2.0">Cohere Transcribe 2, fiche du modèle</a></li><li><a href="https://zyphra.com/our-work/zonos3-mini">Zyphra, ZONOS3-Mini (9 novembre 2026)</a></li><li><a href="https://github.com/Zyphra/ZONOS3-Mini">ZONOS3-Mini, dépôt officiel (serveur MLX)</a></li><li><a href="https://docs.ollama.com/capabilities/audio">Ollama, transcription audio</a></li><li><a href="https://docs.ollama.com/capabilities/speech">Ollama, synthèse vocale</a></li><li><a href="https://github.com/ollama/ollama/releases/tag/v0.40.11">Ollama 0.40.11, notes de version (24 octobre 2026)</a></li><li><a href="https://docs.openwebui.com/features/voice/speech-to-text">Open WebUI, voix et reconnaissance vocale</a></li></ul>]]></content:encoded>
+<itunes:summary>LFM3-Audio de Liquid AI, l&#x27;oreille et la bouche en français en moins de deux gigaoctets (à tester) ; Cohere Transcribe 2, la transcription locale annoncée comme la meilleure des modèles ouverts, avec sa version Nano (à tester) ; ZONOS3-Mini de Zyphra, une voix de synthèse rapide qui clone les voix, sans garde-fou (à surveiller) ; et le branchement de la dictée locale dans Open WebUI avec Ollama (à tester).</itunes:summary>
+<enclosure url="https://inukshukkanata-collab.github.io/coffre-fort-podcast/localia/episodes/localia-004.mp3" length="20797423" type="audio/mpeg"/>
+<guid isPermaLink="false">localia-004</guid><pubDate>Wed, 16 Dec 2026 05:58:00 -0500</pubDate>
+<itunes:duration>1299</itunes:duration><itunes:episode>4</itunes:episode><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item>
 <item><title>Épisode 3 : une interface en un clic, une mémoire par projet, et un bibliothécaire pour vos documents</title>
 <description>Open WebUI Desktop 0.1, l&#x27;interface qui s&#x27;installe sans Docker (à tester) ; Open WebUI 0.14 et sa mémoire par projet avec citations au paragraphe, mise à jour de sécurité recommandée (à tester) ; EmbeddingGemma 2 de Google, le bibliothécaire de vos documents en moins de 400 Mo (à tester) ; et le cache des conversations MLX sur disque d&#x27;Ollama 0.40.22 (à surveiller).
 

@@ -149,5 +149,62 @@
         "url": "https://docs.ollama.com/faq"
       }
     ]
+  },
+  {
+    "num": 4,
+    "titre": "Épisode 4 : donner une voix à votre assistant, et des oreilles qui comprennent le français",
+    "description": "LFM3-Audio de Liquid AI, l'oreille et la bouche en français en moins de deux gigaoctets (à tester) ; Cohere Transcribe 2, la transcription locale annoncée comme la meilleure des modèles ouverts, avec sa version Nano (à tester) ; ZONOS3-Mini de Zyphra, une voix de synthèse rapide qui clone les voix, sans garde-fou (à surveiller) ; et le branchement de la dictée locale dans Open WebUI avec Ollama (à tester).",
+    "date": "2026-12-16T05:58:00-05:00",
+    "fichier": "localia-004.mp3",
+    "sources": [
+      {
+        "titre": "Liquid AI, annonce de LFM3 (27 octobre 2026)",
+        "url": "https://www.liquid.ai/blog/lfm3"
+      },
+      {
+        "titre": "Liquid AI, documentation de LFM3-Audio-2B",
+        "url": "https://docs.liquid.ai/lfm/models/lfm3-audio-2b"
+      },
+      {
+        "titre": "LFM3-Audio-2B en GGUF (tailles des fichiers)",
+        "url": "https://huggingface.co/LiquidAI/LFM3-Audio-2B-GGUF"
+      },
+      {
+        "titre": "Ollama, lfm3-audio",
+        "url": "https://ollama.com/library/lfm3-audio"
+      },
+      {
+        "titre": "Cohere, annonce de Transcribe 2 et Transcribe 2 Nano (7 décembre 2026)",
+        "url": "https://docs.cohere.com/changelog/transcribe-2"
+      },
+      {
+        "titre": "Cohere Transcribe 2, fiche du modèle",
+        "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+      },
+      {
+        "titre": "Zyphra, ZONOS3-Mini (9 novembre 2026)",
+        "url": "https://zyphra.com/our-work/zonos3-mini"
+      },
+      {
+        "titre": "ZONOS3-Mini, dépôt officiel (serveur MLX)",
+        "url": "https://github.com/Zyphra/ZONOS3-Mini"
+      },
+      {
+        "titre": "Ollama, transcription audio",
+        "url": "https://docs.ollama.com/capabilities/audio"
+      },
+      {
+        "titre": "Ollama, synthèse vocale",
+        "url": "https://docs.ollama.com/capabilities/speech"
+      },
+      {
+        "titre": "Ollama 0.40.11, notes de version (24 octobre 2026)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.11"
+      },
+      {
+        "titre": "Open WebUI, voix et reconnaissance vocale",
+        "url": "https://docs.openwebui.com/features/voice/speech-to-text"
+      }
+    ]
   }
 ]
