@@ -39,6 +39,8 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 11 | Widgets de l'écran d'accueil créés par Claude (Anthropic) | Pro, Max, Ultra (bêta), iOS 26.4+ et Android 12+ | Widget personnel demandé dans une conversation : données saisies, un connecteur, site, tâche planifiée ; données locales | 2026-12-14 | À TESTER | Régions et langues ; fin de la bêta |
 | 11 | Déplacer une conversation dans un projet (Anthropic) | Pro, Max, Ultra individuels (bêta) | « Move to project » vers un projet privé, irréversible, nouvelle version des projets | 2026-12-14 | À TESTER | Fin du déploiement |
 | 11 | Fichier complet via le connecteur Microsoft 365 (Anthropic) | Pro, Max, Ultra (déploiement) | Claude demande le fichier entier et non le texte extrait ; copie dans la session | 2026-12-11 | À SURVEILLER | Comptes personnels confirmés ; taille maximale ; conservation de la copie |
+| 12 | Agent Gemini, appels aux commerces (Google) | Gratuit (É.-U., Canada, Australie, Corée du Sud ; appels É.-U., Canada, Australie, N.-Z.) | Onglet Agent : résumé du matin, alertes, Gmail/Agenda/Drive/web, appels pour devis ou réservations, confirmation avant actions importantes | 2026-12-14 | À TESTER (appel sans enjeu) / À SURVEILLER (français) | Français ; page d'aide des appels mise à jour pour le Canada ; limite d'appels |
+| 12 | Gemini Live avec Gemini 4 Live (Google) | Gratuit, mondial sauf R.-U. et EEE | Caméra ou écran menant à une action (document Google), tâches qui continuent après l'appel | 2026-12-14 | À TESTER | Actions en français ; confidentialité des images |
 
 ## Astuces déjà présentées (compléments quand il manque de nouveautés)
 | Épisode | Outil | Astuce / cas concret |
@@ -63,6 +65,9 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 | 10 | Mode Étudier et apprendre (Copilot, Personnel, Famille, Premium) | Apprendre les tableaux croisés dynamiques d'Excel pas à pas avec quiz final |
 | 11 | Claude dans Excel (Claude Pro) | Calendrier d'entretien 2027 et fins de garantie à partir de deux onglets, « À préciser » au lieu de deviner |
 | 11 | Modifier avec Copilot (ex-mode Agent) dans Word (Personnel, Famille, Premium) | Notes en vrac réorganisées sur place en guide pour la personne qui garde la maison, ambiguïtés surlignées |
+| 12 | Claude dans PowerPoint (Claude Pro) | Présentation de réunion de famille de janvier : graphique natif du temps des tâches, frise des activités, « à estimer » au lieu de deviner |
+| 12 | Connecteur Gmail (Claude Pro) | Inventaire des abonnements des 12 derniers mois avec citations, « non trouvé » au lieu de deviner, comparé au relevé |
+| 12 | Mode Plan de Copilot dans Excel (Personnel, Famille, Premium) | Onglet Budget janvier à partir de l'onglet Décembre, plan relu et une étape refusée avant modification |
 
 ## Pistes pour les prochains épisodes (non traitées, à revérifier)
 - ChatGPT : Live Dictation (18 nov. 2026, toutes offres, mondial ; help.openai.com illisible le 13 déc.) — vérifier s'il fait mieux que la dictée de Claude ; verrouillage de conversations (oct. 2026).
@@ -77,3 +82,6 @@ Série relancée à zéro le 4 décembre 2026 (tous les épisodes précédents e
 - Claude : voix sur CarPlay et plusieurs comptes sur mobile (annoncés sur X le 29 oct. 2026 selon la presse) — à confirmer sur une page officielle d'Anthropic avant d'en parler.
 - ChatGPT : connexion 1Password (2 déc. 2026, Plus) — help.openai.com illisible le 14 déc.
 - Copilot : « Coaching by Copilot » dans Outlook — vérifier l'inclusion pour les comptes personnels ; aperçus audio OneDrive toujours en anglais seulement (14 déc. 2026).
+- ChatGPT (repérage presse, 11-15 déc. 2026) : adresse courriel des « dots » (Plus), Skydive pour Mac (Pro), fusion Chat/Work — help.openai.com refusé le 16 déc.
+- Claude : profils Claude (Max/Ultra seulement au 15 déc.) — revérifier une arrivée sur Pro.
+- Copilot dans Excel/PowerPoint : « Record a skill » — toujours sans mention de Premium (16 déc.).

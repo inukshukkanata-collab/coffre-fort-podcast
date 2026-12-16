@@ -561,5 +561,46 @@
     "url": "https://www.microsoft.com/en-ca/microsoft-365/premium"
    }
   ]
+ },
+ {
+  "num": 12,
+  "titre": "Épisode 12 : un agent Gemini qui appelle les commerces, Gemini Live qui continue après l'appel, et trois astuces pour bien commencer janvier",
+  "description": "Deux nouveautés gratuites de Google du 14 décembre 2026 : l'agent Gemini, qui peut appeler des commerces pour un prix ou une réservation (annoncé au Canada ; À tester, français À surveiller), et Gemini Live avec Gemini 4 Live, qui écrit le résultat dans un document Google après l'appel (À tester). Trois astuces : Claude dans PowerPoint pour la réunion de famille (Claude Pro, À tester), l'inventaire des abonnements avec le connecteur Gmail (Claude Pro, À tester) et le mode Plan de Copilot dans Excel pour le budget de janvier (Microsoft 365 Premium, À tester).",
+  "date": "2026-12-16T05:30:00-05:00",
+  "fichier": "productivia-r4-012.mp3",
+  "sources": [
+   {
+    "titre": "The new proactive Gemini agent (Google, 14 déc. 2026)",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+   },
+   {
+    "titre": "Ask Gemini to make phone calls to businesses (aide Gemini)",
+    "url": "https://support.google.com/gemini/answer/18961634?hl=en"
+   },
+   {
+    "titre": "Claude for PowerPoint (documentation Anthropic)",
+    "url": "https://claude.com/docs/office-agents/powerpoint"
+   },
+   {
+    "titre": "Connecteur Gmail (documentation Anthropic)",
+    "url": "https://claude.com/docs/connectors/google/gmail"
+   },
+   {
+    "titre": "Connecteurs Google Workspace (centre d'aide Anthropic)",
+    "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors"
+   },
+   {
+    "titre": "Copilot in Excel, modes (Microsoft)",
+    "url": "https://support.microsoft.com/office/agent-mode-in-excel-a2fd6fe4-97ac-416b-b89a-22f4d1357c7a"
+   },
+   {
+    "titre": "Copilot dans Microsoft 365 Personnel, Famille et Premium (Microsoft)",
+    "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/copilot-in-microsoft-365-personal-family-and-premium"
+   },
+   {
+    "titre": "Microsoft 365 Premium, prix au Canada (Microsoft)",
+    "url": "https://www.microsoft.com/en-ca/microsoft-365/premium"
+   }
+  ]
  }
 ]
